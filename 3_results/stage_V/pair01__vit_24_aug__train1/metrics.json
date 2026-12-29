@@ -1,0 +1,108 @@
+{
+ "config": {
+  "protocol": "stage_V",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "d36dc904028169f3",
+  "source_hash": "4c73ac4e39544bfe",
+  "mode": "complete",
+  "pair": 1,
+  "train": 1,
+  "config": "vit_24_aug",
+  "net": "DeiT-S/16",
+  "n_classes": 24,
+  "augment": true,
+  "seed": 3001,
+  "epochs": 15,
+  "batch": 32,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "deit_small_patch16_224-cd65a155",
+  "epoch_chosen_by": "last epoch",
+  "source_hash_cd": "7778beb2a1ae73e8",
+  "variant": "full_network"
+ },
+ "n_train_images": 22493,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6880673205969635,
+   "secs": 71.01
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.15490060015199172,
+   "secs": 70.76
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.09763850359347909,
+   "secs": 70.71
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.07199624865930512,
+   "secs": 70.73
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.06814932701284844,
+   "secs": 70.56
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.04968003391853854,
+   "secs": 70.31
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.02973369167108934,
+   "secs": 70.28
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.02989542818703319,
+   "secs": 70.2
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.022017761699907334,
+   "secs": 70.06
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.012144207885508825,
+   "secs": 69.86
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.008056509019385892,
+   "secs": 69.77
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.005093245128302069,
+   "secs": 69.82
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.004610966518902235,
+   "secs": 69.85
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.003203855573969367,
+   "secs": 69.84
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.0024594123062569987,
+   "secs": 69.99
+  }
+ ],
+ "test_share_right": 0.98691,
+ "seconds_whole_run": 1060.5,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

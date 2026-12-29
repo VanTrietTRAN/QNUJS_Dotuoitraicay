@@ -1,0 +1,222 @@
+{
+ "note": "Exploratory, written after all results were known. Gain in Macro-F1 of the two 24-class networks in experiment 2: [estimate, lower, upper limit of the 95% interval], percentage points.",
+ "tally": {
+  "run": 94,
+  "image": 83,
+  "four_nets_same_label": 68,
+  "same_produce_opposite_freshness": 53,
+  "with_relatives_all_four_give_original_label": 73
+ },
+ "orig": {
+  "est": [
+   1.723,
+   1.341,
+   2.19
+  ],
+  "t": [
+   1.723,
+   1.191,
+   2.255
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_94": {
+  "est": [
+   1.197,
+   0.948,
+   1.491
+  ],
+  "t": [
+   1.197,
+   0.954,
+   1.44
+  ],
+  "n_pairs_positive": 10
+ },
+ "wrong_labels_left_out": {
+  "est": [
+   1.567,
+   1.223,
+   1.984
+  ],
+  "t": [
+   1.567,
+   1.057,
+   2.076
+  ],
+  "n_pairs_positive": 10
+ },
+ "corrected_label": {
+  "est": [
+   1.424,
+   1.04,
+   1.866
+  ],
+  "t": [
+   1.424,
+   0.887,
+   1.961
+  ],
+  "n_pairs_positive": 10
+ },
+ "threshold_092": {
+  "n_images": [
+   10790,
+   12538
+  ],
+  "est": [
+   1.894,
+   1.408,
+   2.496
+  ],
+  "t": [
+   1.894,
+   1.143,
+   2.645
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Apple": {
+  "est": [
+   1.688,
+   1.264,
+   2.214
+  ],
+  "t": [
+   1.688,
+   1.062,
+   2.313
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Banana": {
+  "est": [
+   1.832,
+   1.418,
+   2.324
+  ],
+  "t": [
+   1.832,
+   1.259,
+   2.404
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_BellPepper": {
+  "est": [
+   1.747,
+   1.354,
+   2.227
+  ],
+  "t": [
+   1.747,
+   1.22,
+   2.273
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Carrot": {
+  "est": [
+   1.824,
+   1.421,
+   2.313
+  ],
+  "t": [
+   1.824,
+   1.324,
+   2.324
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Cucumber": {
+  "est": [
+   1.58,
+   1.2,
+   2.052
+  ],
+  "t": [
+   1.58,
+   1.029,
+   2.131
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Mango": {
+  "est": [
+   1.748,
+   1.348,
+   2.231
+  ],
+  "t": [
+   1.748,
+   1.224,
+   2.272
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Okra": {
+  "est": [
+   1.148,
+   0.881,
+   1.447
+  ],
+  "t": [
+   1.148,
+   0.862,
+   1.434
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Orange": {
+  "est": [
+   1.705,
+   1.288,
+   2.201
+  ],
+  "t": [
+   1.705,
+   1.082,
+   2.328
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Potato": {
+  "est": [
+   1.645,
+   1.243,
+   2.127
+  ],
+  "t": [
+   1.645,
+   1.083,
+   2.208
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Strawberry": {
+  "est": [
+   1.866,
+   1.449,
+   2.38
+  ],
+  "t": [
+   1.866,
+   1.263,
+   2.468
+  ],
+  "n_pairs_positive": 10
+ },
+ "left_out_Tomato": {
+  "est": [
+   1.765,
+   1.346,
+   2.266
+  ],
+  "t": [
+   1.765,
+   1.161,
+   2.369
+  ],
+  "n_pairs_positive": 10
+ }
+}

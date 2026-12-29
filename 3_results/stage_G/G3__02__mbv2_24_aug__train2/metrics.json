@@ -1,0 +1,117 @@
+{
+ "config": {
+  "protocol": "stage_G",
+  "part": "G3",
+  "pair": 2,
+  "train": 2,
+  "config": "mbv2_24_aug",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "3d6fa0fd7ba32da6",
+  "source_hash": "ce6493bbbb354c97",
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "IMAGENET1K_V1",
+  "epoch_chosen_by": "last epoch",
+  "net": "MobileNetV2",
+  "variant": "full_network",
+  "n_classes": 24,
+  "augment": true,
+  "seed": 3002,
+  "epochs": 15,
+  "batch": 32,
+  "epoch_saved": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   11,
+   15
+  ]
+ },
+ "n_train_images": 22466,
+ "n_test_images": 6795,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.9817339430973471,
+   "secs": 49.32
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.24306977940276417,
+   "secs": 39.55
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.16239450638603892,
+   "secs": 39.64
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.1289953494829687,
+   "secs": 39.74
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.1063077674145097,
+   "secs": 39.62
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.08342992388150428,
+   "secs": 39.79
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.06978913969999109,
+   "secs": 40.21
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.05929911819005664,
+   "secs": 39.83
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.03742470066746695,
+   "secs": 39.77
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.03624000844766119,
+   "secs": 39.77
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.028560483910930683,
+   "secs": 39.92
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.019772755349402985,
+   "secs": 40.01
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.01734345506647545,
+   "secs": 39.97
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.016273155541811794,
+   "secs": 39.7
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.014551953811801722,
+   "secs": 39.8
+  }
+ ],
+ "test_share_right": 0.97837,
+ "seconds_whole_run": 633.2,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

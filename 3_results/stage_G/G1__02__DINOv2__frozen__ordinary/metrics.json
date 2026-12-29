@@ -1,0 +1,109 @@
+{
+ "config": {
+  "protocol": "stage_G",
+  "part": "G1",
+  "pair": 2,
+  "train": "ordinary",
+  "config": "DINOv2__frozen",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "3d6fa0fd7ba32da6",
+  "source_hash": "ce6493bbbb354c97",
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "IMAGENET1K_V1",
+  "epoch_chosen_by": "last epoch",
+  "net": "DINOv2",
+  "variant": "frozen",
+  "n_classes": 2,
+  "augment": false,
+  "seed": 1002,
+  "epochs": 15,
+  "batch": 32,
+  "dino_ref": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+ },
+ "n_train_images": 27186,
+ "n_test_images": 6795,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.12496388090952144,
+   "secs": 1.355
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.08360515149111675,
+   "secs": 1.285
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.07864270995698613,
+   "secs": 1.345
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.07405496581995329,
+   "secs": 1.304
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.07339885921866954,
+   "secs": 1.299
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.07244753607813995,
+   "secs": 1.418
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.06999509294047258,
+   "secs": 1.308
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.0686329982142693,
+   "secs": 1.284
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.07070153457460872,
+   "secs": 1.352
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.0689487034916869,
+   "secs": 1.308
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.06713699703403177,
+   "secs": 1.346
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.06770808637286885,
+   "secs": 1.353
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.06780260936810306,
+   "secs": 1.415
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.06716246988339586,
+   "secs": 1.338
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.06796303937602305,
+   "secs": 1.281
+  }
+ ],
+ "test_share_right": 0.97292,
+ "seconds_whole_run": 20.0,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

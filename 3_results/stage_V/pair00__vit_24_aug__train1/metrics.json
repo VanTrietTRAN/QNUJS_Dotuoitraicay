@@ -1,0 +1,108 @@
+{
+ "config": {
+  "protocol": "stage_V",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "d36dc904028169f3",
+  "source_hash": "4c73ac4e39544bfe",
+  "mode": "complete",
+  "pair": 0,
+  "train": 1,
+  "config": "vit_24_aug",
+  "net": "DeiT-S/16",
+  "n_classes": 24,
+  "augment": true,
+  "seed": 3000,
+  "epochs": 15,
+  "batch": 32,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "deit_small_patch16_224-cd65a155",
+  "epoch_chosen_by": "last epoch",
+  "source_hash_cd": "7778beb2a1ae73e8",
+  "variant": "full_network"
+ },
+ "n_train_images": 22635,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.682742477427104,
+   "secs": 70.87
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.15622368221228186,
+   "secs": 77.4
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.10528418033465871,
+   "secs": 77.3
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.06364267735600287,
+   "secs": 76.68
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.06651886100929147,
+   "secs": 76.76
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.05063060763026011,
+   "secs": 76.57
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.03074238757990253,
+   "secs": 75.91
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.02377641162573172,
+   "secs": 75.98
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.01478682834632828,
+   "secs": 75.94
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.01363604937216976,
+   "secs": 75.88
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.009366578173105464,
+   "secs": 75.89
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.00599236746405249,
+   "secs": 75.61
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.0044964422314852205,
+   "secs": 75.58
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.00351440584735942,
+   "secs": 75.32
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.002817485515239725,
+   "secs": 75.25
+  }
+ ],
+ "test_share_right": 0.98795,
+ "seconds_whole_run": 1147.1,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

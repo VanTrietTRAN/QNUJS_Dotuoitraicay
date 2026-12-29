@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these lists, please cite the paper and this repository."
+title: "Duplicate and near-duplicate images in fresh–rotten produce classification: code, splits, predictions and results"
+type: software
+date-released: 2026-12-29
+repository-code: "https://github.com/VanTrietTRAN/QNUJS_Dotuoitraicay"
+authors:
+  - family-names: "Tran"
+    given-names: "Van Triet"
+  - family-names: "Nguyen"
+    given-names: "Ngoc Anh"
+  - family-names: "Huynh"
+    given-names: "Phuong Linh"
+  - family-names: "Huynh"
+    given-names: "Huu Hung"
+license: MIT

@@ -1,0 +1,226 @@
+{
+ "split_hash": "5758812ea28d52e7",
+ "n_images": 33981,
+ "n_clusters": 8331,
+ "largest_cluster": 1147,
+ "pair": [
+  {
+   "pair": 0,
+   "repeat": 0,
+   "part": 0,
+   "test": 6807,
+   "train_per_side": 22635,
+   "cluster_train": [
+    6685,
+    6685
+   ],
+   "test_with_certain_related": 75.22,
+   "cluster_test": 3240,
+   "eligible_clusters": 1950,
+   "too_big_clusters": 44,
+   "possible_clusters_only": 244,
+   "multi_group_clusters": 27,
+   "lost_by_trimming": 10,
+   "scored_without": 1019,
+   "scored_X": 624,
+   "scored_T": 620
+  },
+  {
+   "pair": 1,
+   "repeat": 0,
+   "part": 1,
+   "test": 6800,
+   "train_per_side": 22493,
+   "cluster_train": [
+    6710,
+    6710
+   ],
+   "test_with_certain_related": 74.81,
+   "cluster_test": 3218,
+   "eligible_clusters": 1921,
+   "too_big_clusters": 42,
+   "possible_clusters_only": 263,
+   "multi_group_clusters": 32,
+   "lost_by_trimming": 8,
+   "scored_without": 1002,
+   "scored_T": 615,
+   "scored_X": 615
+  },
+  {
+   "pair": 2,
+   "repeat": 0,
+   "part": 2,
+   "test": 6795,
+   "train_per_side": 22466,
+   "cluster_train": [
+    6668,
+    6668
+   ],
+   "test_with_certain_related": 74.82,
+   "cluster_test": 3249,
+   "eligible_clusters": 1946,
+   "too_big_clusters": 43,
+   "possible_clusters_only": 238,
+   "multi_group_clusters": 28,
+   "lost_by_trimming": 4,
+   "scored_without": 1037,
+   "scored_T": 625,
+   "scored_X": 623
+  },
+  {
+   "pair": 3,
+   "repeat": 0,
+   "part": 3,
+   "test": 6790,
+   "train_per_side": 22649,
+   "cluster_train": [
+    6725,
+    6725
+   ],
+   "test_with_certain_related": 75.48,
+   "cluster_test": 3164,
+   "eligible_clusters": 1907,
+   "too_big_clusters": 43,
+   "possible_clusters_only": 234,
+   "multi_group_clusters": 33,
+   "lost_by_trimming": 6,
+   "scored_without": 990,
+   "scored_X": 613,
+   "scored_T": 611
+  },
+  {
+   "pair": 4,
+   "repeat": 0,
+   "part": 4,
+   "test": 6789,
+   "train_per_side": 22482,
+   "cluster_train": [
+    6695,
+    6695
+   ],
+   "test_with_certain_related": 75.21,
+   "cluster_test": 3232,
+   "eligible_clusters": 1953,
+   "too_big_clusters": 41,
+   "possible_clusters_only": 240,
+   "multi_group_clusters": 31,
+   "lost_by_trimming": 6,
+   "scored_without": 1008,
+   "scored_T": 624,
+   "scored_X": 624
+  },
+  {
+   "pair": 5,
+   "repeat": 1,
+   "part": 0,
+   "test": 6807,
+   "train_per_side": 22543,
+   "cluster_train": [
+    6691,
+    6691
+   ],
+   "test_with_certain_related": 75.13,
+   "cluster_test": 3256,
+   "eligible_clusters": 1980,
+   "too_big_clusters": 43,
+   "possible_clusters_only": 248,
+   "multi_group_clusters": 27,
+   "lost_by_trimming": 4,
+   "scored_without": 1001,
+   "scored_T": 637,
+   "scored_X": 635
+  },
+  {
+   "pair": 6,
+   "repeat": 1,
+   "part": 1,
+   "test": 6800,
+   "train_per_side": 22509,
+   "cluster_train": [
+    6654,
+    6654
+   ],
+   "test_with_certain_related": 75.56,
+   "cluster_test": 3296,
+   "eligible_clusters": 2005,
+   "too_big_clusters": 44,
+   "possible_clusters_only": 231,
+   "multi_group_clusters": 31,
+   "lost_by_trimming": 6,
+   "scored_without": 1029,
+   "scored_T": 645,
+   "scored_X": 645
+  },
+  {
+   "pair": 7,
+   "repeat": 1,
+   "part": 2,
+   "test": 6795,
+   "train_per_side": 22477,
+   "cluster_train": [
+    6719,
+    6719
+   ],
+   "test_with_certain_related": 75.29,
+   "cluster_test": 3234,
+   "eligible_clusters": 1977,
+   "too_big_clusters": 43,
+   "possible_clusters_only": 258,
+   "multi_group_clusters": 27,
+   "lost_by_trimming": 6,
+   "scored_without": 972,
+   "scored_T": 636,
+   "scored_X": 634
+  },
+  {
+   "pair": 8,
+   "repeat": 1,
+   "part": 3,
+   "test": 6790,
+   "train_per_side": 22455,
+   "cluster_train": [
+    6700,
+    6700
+   ],
+   "test_with_certain_related": 75.6,
+   "cluster_test": 3221,
+   "eligible_clusters": 1963,
+   "too_big_clusters": 43,
+   "possible_clusters_only": 232,
+   "multi_group_clusters": 27,
+   "lost_by_trimming": 4,
+   "scored_without": 999,
+   "scored_X": 631,
+   "scored_T": 629
+  },
+  {
+   "pair": 9,
+   "repeat": 1,
+   "part": 4,
+   "test": 6789,
+   "train_per_side": 22536,
+   "cluster_train": [
+    6700,
+    6700
+   ],
+   "test_with_certain_related": 74.77,
+   "cluster_test": 3240,
+   "eligible_clusters": 1939,
+   "too_big_clusters": 39,
+   "possible_clusters_only": 266,
+   "multi_group_clusters": 31,
+   "lost_by_trimming": 2,
+   "scored_without": 1004,
+   "scored_T": 626,
+   "scored_X": 626
+  }
+ ],
+ "checked": [
+  "both training sets have the same number of clusters in every group",
+  "both training sets have the same number of images in every group (kind, label)",
+  "no image is repeated; training images are not in the test part; scored images are in the test part",
+  "one scored image per cluster",
+  "control: no training set has an image of the same cluster",
+  "related images: the other training set has no image of the same cluster, this training set has certain relatives"
+ ]
+}

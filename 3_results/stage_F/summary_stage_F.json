@@ -1,0 +1,13 @@
+{
+ "plan_hash": "a5d1e9342a8bae94",
+ "package_hash": "bd1ea6036a60c50c",
+ "package_hash_f": "afe8f291c8e58f84",
+ "source_hash": "6031de35ec6b3b37",
+ "source_hash_stage_e": "a0d6bfb06a3d0ab4",
+ "sscd": "sscd_disc_mixup.torchscript.pt",
+ "sha256_sscd": "9f26bd4c848cc19b73d2ae92eea6e04886f61a7b764ceb7a13aeee62e6a6db56",
+ "edge": 320,
+ "n_directions": 24,
+ "n_gpu": 2,
+ "minute": 32.4
+}

@@ -1,0 +1,108 @@
+{
+ "config": {
+  "protocol": "stage_V",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "d36dc904028169f3",
+  "source_hash": "4c73ac4e39544bfe",
+  "mode": "complete",
+  "pair": 2,
+  "train": 1,
+  "config": "vit_24_aug",
+  "net": "DeiT-S/16",
+  "n_classes": 24,
+  "augment": true,
+  "seed": 3002,
+  "epochs": 15,
+  "batch": 32,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "deit_small_patch16_224-cd65a155",
+  "epoch_chosen_by": "last epoch",
+  "source_hash_cd": "7778beb2a1ae73e8",
+  "variant": "full_network"
+ },
+ "n_train_images": 22466,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6975165249710674,
+   "secs": 71.0
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.14899787369664158,
+   "secs": 70.63
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.10350629014747285,
+   "secs": 70.43
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.0678076297933544,
+   "secs": 70.18
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.05659806937427669,
+   "secs": 70.11
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.0503040097397178,
+   "secs": 69.91
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.03591088969338389,
+   "secs": 70.03
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.019164870622204108,
+   "secs": 69.82
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.019441277072593726,
+   "secs": 69.85
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.010421718290755683,
+   "secs": 69.77
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.00743550480839449,
+   "secs": 69.71
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.005801772493973532,
+   "secs": 69.7
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.003662875846265781,
+   "secs": 69.72
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.003045851874625302,
+   "secs": 69.65
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.0037131369363313936,
+   "secs": 69.78
+  }
+ ],
+ "test_share_right": 0.98455,
+ "seconds_whole_run": 1057.1,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

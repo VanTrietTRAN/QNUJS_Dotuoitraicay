@@ -1,0 +1,108 @@
+{
+ "config": {
+  "protocol": "stage_V",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "d36dc904028169f3",
+  "source_hash": "4c73ac4e39544bfe",
+  "mode": "complete",
+  "pair": 3,
+  "train": 1,
+  "config": "vit_24_aug",
+  "net": "DeiT-S/16",
+  "n_classes": 24,
+  "augment": true,
+  "seed": 3003,
+  "epochs": 15,
+  "batch": 32,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "deit_small_patch16_224-cd65a155",
+  "epoch_chosen_by": "last epoch",
+  "source_hash_cd": "7778beb2a1ae73e8",
+  "variant": "full_network"
+ },
+ "n_train_images": 22649,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6989237849215197,
+   "secs": 71.56
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.15072381351687714,
+   "secs": 71.24
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1012341729525862,
+   "secs": 70.92
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.07657637944142126,
+   "secs": 70.82
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.06353651703027728,
+   "secs": 70.79
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.0473314283846693,
+   "secs": 70.76
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.03450769925255392,
+   "secs": 70.59
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.027369159531912282,
+   "secs": 70.5
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.019216363406548715,
+   "secs": 70.26
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.009041743034495177,
+   "secs": 70.03
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.009298502864666693,
+   "secs": 70.15
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.007813703240640454,
+   "secs": 70.07
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.0035699476095281523,
+   "secs": 70.0
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.0029218219711773285,
+   "secs": 70.17
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.002331835728111875,
+   "secs": 70.15
+  }
+ ],
+ "test_share_right": 0.98527,
+ "seconds_whole_run": 1064.7,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

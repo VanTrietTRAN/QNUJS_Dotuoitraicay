@@ -1,0 +1,106 @@
+{
+ "config": {
+  "protocol": "stage_cd",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "3dc0741344d72c89",
+  "source_hash": "7778beb2a1ae73e8",
+  "mode": "complete",
+  "pair": 3,
+  "train": 2,
+  "config": "r18_2_aug",
+  "net": "ResNet18",
+  "n_classes": 2,
+  "augment": true,
+  "seed": 3003,
+  "epochs": 15,
+  "batch": 32,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "IMAGENET1K_V1",
+  "epoch_chosen_by": "last epoch"
+ },
+ "n_train_images": 22649,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.2431058973354232,
+   "secs": 29.29
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.10457387312215771,
+   "secs": 29.3
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0792697844344673,
+   "secs": 29.29
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.06326257160912181,
+   "secs": 29.25
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.057127747474019275,
+   "secs": 29.3
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.04138620694829242,
+   "secs": 29.29
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.033295735454310894,
+   "secs": 29.27
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.03310318191907617,
+   "secs": 29.27
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.02161250059070627,
+   "secs": 29.26
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.01747383111949272,
+   "secs": 29.21
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.011303207543655349,
+   "secs": 29.2
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.010682512558113423,
+   "secs": 29.2
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.008130575248519182,
+   "secs": 29.2
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.007572080932277639,
+   "secs": 29.19
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.006429827614879865,
+   "secs": 29.2
+  }
+ ],
+ "test_share_right": 0.98954,
+ "seconds_whole_run": 441.4,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

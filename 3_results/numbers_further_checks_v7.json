@@ -1,0 +1,340 @@
+{
+ "note": "exploratory, written after seeing the results",
+ "share_related_exp1_%": 45.4,
+ "exp1": {
+  "DINOv2__frozen": [
+   96.9343,
+   96.5582,
+   0.3761
+  ],
+  "DINOv2__finetune": [
+   98.7607,
+   98.1286,
+   0.6321
+  ],
+  "ResNet18__frozen": [
+   93.4306,
+   92.5801,
+   0.8505
+  ],
+  "ResNet18__finetune": [
+   98.0974,
+   97.4062,
+   0.6912
+  ],
+  "ResNet18__full_network": [
+   98.395,
+   97.6465,
+   0.7484
+  ],
+  "AVG4": 0.6375
+ },
+ "exp2": {
+  "DINOv2__frozen": [
+   100.0,
+   98.9903,
+   99.0574,
+   1.0097,
+   -0.0671
+  ],
+  "ResNet18__finetune": [
+   99.9327,
+   98.3172,
+   98.0492,
+   1.6155,
+   0.2679
+  ],
+  "ResNet18__full_network": [
+   100.0,
+   98.7215,
+   97.6423,
+   1.2785,
+   1.0791
+  ],
+  "AVG3": [
+   1.3012,
+   0.4266
+  ]
+ },
+ "exp3": {
+  "r18_2_plain": {
+   "score": [
+    97.8352,
+    96.379,
+    1.4562
+   ],
+   "errors_removed_%": 75.7,
+   "err": [
+    89,
+    366,
+    12538
+   ],
+   "share_related_%": 65.7
+  },
+  "r18_2_aug": {
+   "score": [
+    98.577,
+    97.7293,
+    0.8477
+   ],
+   "errors_removed_%": 83.4,
+   "err": [
+    32,
+    193,
+    12538
+   ],
+   "share_related_%": 65.7
+  },
+  "r18_24_aug": {
+   "score": [
+    96.6581,
+    94.5479,
+    2.1102
+   ],
+   "errors_removed_%": 89.4,
+   "err": [
+    40,
+    376,
+    12538
+   ],
+   "share_related_%": 65.7
+  },
+  "cnx_24_aug": {
+   "score": [
+    97.7262,
+    96.3897,
+    1.3365
+   ],
+   "errors_removed_%": 93.1,
+   "err": [
+    16,
+    232,
+    12538
+   ],
+   "share_related_%": 65.7
+  }
+ },
+ "exp3_only_same_name": {
+  "r18_2_plain": {
+   "score": [
+    97.3836,
+    96.5984,
+    0.7852
+   ],
+   "errors_removed_%": 74.5,
+   "err": [
+    37,
+    145,
+    7311
+   ],
+   "share_related_%": 52.4
+  },
+  "r18_2_aug": {
+   "score": [
+    98.2219,
+    97.7765,
+    0.4454
+   ],
+   "errors_removed_%": 91.0,
+   "err": [
+    6,
+    67,
+    7311
+   ],
+   "share_related_%": 52.4
+  },
+  "r18_24_aug": {
+   "score": [
+    92.8732,
+    92.0893,
+    0.7839
+   ],
+   "errors_removed_%": 95.3,
+   "err": [
+    7,
+    148,
+    7311
+   ],
+   "share_related_%": 52.4
+  },
+  "cnx_24_aug": {
+   "score": [
+    95.0523,
+    94.5789,
+    0.4734
+   ],
+   "errors_removed_%": 100.0,
+   "err": [
+    0,
+    83,
+    7311
+   ],
+   "share_related_%": 52.4
+  }
+ },
+ "share_balanced_resnet18_full_network": {
+  "exp1 as planned": 0.7484,
+  "exp1 with the cell shares of exp3": 0.9979,
+  "exp3 as planned": 1.4562,
+  "exp3 with the cell shares of exp1": 1.0076
+ },
+ "case_study_n_runs": 24,
+ "loss": {
+  "exp1 DINOv2 finetune|leaky": {
+   "epoch_1": 0.0929,
+   "epoch_12": 0.0071,
+   "epoch_15": 0.0063,
+   "drop_after_epoch_12_%_total": 0.9
+  },
+  "exp1 DINOv2 finetune|clean": {
+   "epoch_1": 0.0925,
+   "epoch_12": 0.0072,
+   "epoch_15": 0.007,
+   "drop_after_epoch_12_%_total": 0.23
+  },
+  "exp1 DINOv2 frozen|leaky": {
+   "epoch_1": 0.1416,
+   "epoch_12": 0.0725,
+   "epoch_15": 0.072,
+   "drop_after_epoch_12_%_total": 0.68
+  },
+  "exp1 DINOv2 frozen|clean": {
+   "epoch_1": 0.1426,
+   "epoch_12": 0.0727,
+   "epoch_15": 0.0726,
+   "drop_after_epoch_12_%_total": 0.07
+  },
+  "exp1 ResNet18 finetune|leaky": {
+   "epoch_1": 0.1307,
+   "epoch_12": 0.0092,
+   "epoch_15": 0.009,
+   "drop_after_epoch_12_%_total": 0.23
+  },
+  "exp1 ResNet18 finetune|clean": {
+   "epoch_1": 0.1249,
+   "epoch_12": 0.0104,
+   "epoch_15": 0.0091,
+   "drop_after_epoch_12_%_total": 1.12
+  },
+  "exp1 ResNet18 frozen|leaky": {
+   "epoch_1": 0.2774,
+   "epoch_12": 0.1545,
+   "epoch_15": 0.1521,
+   "drop_after_epoch_12_%_total": 1.93
+  },
+  "exp1 ResNet18 frozen|clean": {
+   "epoch_1": 0.2759,
+   "epoch_12": 0.156,
+   "epoch_15": 0.1532,
+   "drop_after_epoch_12_%_total": 2.22
+  },
+  "exp1 ResNet18 full_network|leaky": {
+   "epoch_1": 0.1212,
+   "epoch_12": 0.0136,
+   "epoch_15": 0.0116,
+   "drop_after_epoch_12_%_total": 1.82
+  },
+  "exp1 ResNet18 full_network|clean": {
+   "epoch_1": 0.1214,
+   "epoch_12": 0.0139,
+   "epoch_15": 0.0129,
+   "drop_after_epoch_12_%_total": 0.88
+  },
+  "exp3 cnx_24_aug|1": {
+   "epoch_1": 0.7935,
+   "epoch_12": 0.0052,
+   "epoch_15": 0.003,
+   "drop_after_epoch_12_%_total": 0.28
+  },
+  "exp3 cnx_24_aug|2": {
+   "epoch_1": 0.791,
+   "epoch_12": 0.005,
+   "epoch_15": 0.0029,
+   "drop_after_epoch_12_%_total": 0.27
+  },
+  "exp3 r18_24_aug|1": {
+   "epoch_1": 0.9663,
+   "epoch_12": 0.0158,
+   "epoch_15": 0.0105,
+   "drop_after_epoch_12_%_total": 0.56
+  },
+  "exp3 r18_24_aug|2": {
+   "epoch_1": 0.9607,
+   "epoch_12": 0.0161,
+   "epoch_15": 0.01,
+   "drop_after_epoch_12_%_total": 0.65
+  },
+  "exp3 r18_2_aug|1": {
+   "epoch_1": 0.2369,
+   "epoch_12": 0.0102,
+   "epoch_15": 0.0068,
+   "drop_after_epoch_12_%_total": 1.48
+  },
+  "exp3 r18_2_aug|2": {
+   "epoch_1": 0.2361,
+   "epoch_12": 0.0101,
+   "epoch_15": 0.0068,
+   "drop_after_epoch_12_%_total": 1.44
+  },
+  "exp3 r18_2_plain|1": {
+   "epoch_1": 0.124,
+   "epoch_12": 0.0129,
+   "epoch_15": 0.0114,
+   "drop_after_epoch_12_%_total": 1.34
+  },
+  "exp3 r18_2_plain|2": {
+   "epoch_1": 0.1232,
+   "epoch_12": 0.0134,
+   "epoch_15": 0.0128,
+   "drop_after_epoch_12_%_total": 0.55
+  }
+ },
+ "link_purity": {
+  "below 0.3": {
+   "pair": 286361,
+   "other_produce": 30952,
+   "other_produce_%": 10.81,
+   "same_kind_opposite_label": 18764,
+   "same_kind_opposite_label_%": 7.35
+  },
+  "0.5 upto 0.8": {
+   "pair": 23071,
+   "other_produce": 132,
+   "other_produce_%": 0.57,
+   "same_kind_opposite_label": 2520,
+   "same_kind_opposite_label_%": 10.99
+  },
+  "start 0.8": {
+   "pair": 17742,
+   "other_produce": 3,
+   "other_produce_%": 0.02,
+   "same_kind_opposite_label": 116,
+   "same_kind_opposite_label_%": 0.65
+  },
+  "start 0.92": {
+   "pair": 10436,
+   "other_produce": 3,
+   "other_produce_%": 0.03,
+   "same_kind_opposite_label": 56,
+   "same_kind_opposite_label_%": 0.54
+  }
+ },
+ "hash_link_confirmed_0.8": {
+  "all_items": [
+   7.62,
+   79002
+  ],
+  "same_kind_same_label": [
+   10.8,
+   55484
+  ],
+  "same_kind_other_label": [
+   0.48,
+   4607
+  ],
+  "other_produce": [
+   0.01,
+   18911
+  ]
+ }
+}

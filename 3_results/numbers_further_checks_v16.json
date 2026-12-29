@@ -1,0 +1,703 @@
+{
+ "note": "Exploratory, written after all results were known. Second experiment, 24 classes. [estimate, lower, upper limit of the 95% interval], percentage points.",
+ "delete": {
+  "remaining_images_per_split_[average,at_least]": {
+   "Apple|fresh": [
+    27.2,
+    20
+   ],
+   "Apple|rotten": [
+    22.7,
+    14
+   ],
+   "Banana|fresh": [
+    39.2,
+    34
+   ],
+   "Banana|rotten": [
+    17.0,
+    12
+   ],
+   "BellPepper|fresh": [
+    50.4,
+    42
+   ],
+   "BellPepper|rotten": [
+    68.5,
+    61
+   ],
+   "Carrot|fresh": [
+    41.3,
+    36
+   ],
+   "Carrot|rotten": [
+    69.1,
+    66
+   ],
+   "Cucumber|fresh": [
+    43.6,
+    40
+   ],
+   "Cucumber|rotten": [
+    46.9,
+    39
+   ],
+   "Mango|fresh": [
+    43.6,
+    38
+   ],
+   "Mango|rotten": [
+    21.8,
+    15
+   ],
+   "Okra|fresh": [
+    24.2,
+    15
+   ],
+   "Okra|rotten": [
+    4.3,
+    2
+   ],
+   "Orange|fresh": [
+    52.7,
+    43
+   ],
+   "Orange|rotten": [
+    44.0,
+    37
+   ],
+   "Potato|fresh": [
+    143.6,
+    132
+   ],
+   "Potato|rotten": [
+    60.8,
+    52
+   ],
+   "Strawberry|fresh": [
+    20.2,
+    17
+   ],
+   "Strawberry|rotten": [
+    19.8,
+    13
+   ],
+   "Tomato|fresh": [
+    80.8,
+    71
+   ],
+   "Tomato|rotten": [
+    64.4,
+    56
+   ]
+  },
+  "contribution_old_drop_%": {
+   "Okra|rotten": 29.26,
+   "Apple|rotten": 15.76,
+   "Potato|rotten": 9.76,
+   "Mango|rotten": 6.33,
+   "Cucumber|rotten": 4.47,
+   "Banana|rotten": 4.45,
+   "BellPepper|rotten": 3.89,
+   "Okra|fresh": 3.4,
+   "Cucumber|fresh": 3.0,
+   "Strawberry|rotten": 2.97,
+   "Carrot|fresh": 2.95,
+   "Tomato|rotten": 2.46,
+   "Apple|fresh": 2.12,
+   "Carrot|rotten": 1.65,
+   "Tomato|fresh": 1.57,
+   "BellPepper|fresh": 1.55,
+   "Banana|fresh": 1.08,
+   "Strawberry|fresh": 0.79,
+   "Orange|rotten": 0.77,
+   "Potato|fresh": 0.73,
+   "Orange|fresh": 0.59,
+   "Mango|fresh": 0.45
+  },
+  "22_cls": {
+   "drop": [
+    5.18,
+    4.36,
+    6.55
+   ],
+   "gain": [
+    2.11,
+    1.62,
+    2.67
+   ],
+   "drop_minus_gain": [
+    3.07,
+    2.16,
+    4.47
+   ],
+   "quotient": 2.45
+  },
+  "drop_okra": {
+   "drop": [
+    3.83,
+    3.19,
+    4.69
+   ],
+   "gain": [
+    1.5,
+    1.16,
+    1.88
+   ],
+   "drop_minus_gain": [
+    2.33,
+    1.58,
+    3.26
+   ],
+   "quotient": 2.56
+  },
+  "drop_okra_images_entirely": {
+   "drop": [
+    3.81,
+    3.17,
+    4.68
+   ],
+   "gain": [
+    1.41,
+    1.07,
+    1.79
+   ],
+   "drop_minus_gain": [
+    2.41,
+    1.65,
+    3.34
+   ],
+   "quotient": 2.71
+  },
+  "accuracy_(v13)": {
+   "drop": [
+    4.5383,
+    3.9467,
+    5.1922
+   ],
+   "gain": [
+    1.7548,
+    1.4011,
+    2.1264
+   ],
+   "quotient": 2.59
+  }
+ },
+ "source": {
+  "ratio_%": {
+   "related": {
+    "A": 56.32,
+    "B": 21.74,
+    "C": 21.93
+   },
+   "control": {
+    "A": 0.0,
+    "B": 19.58,
+    "C": 80.42
+   }
+  },
+  "right_without_relatives_%": {
+   "all": {
+    "related": [
+     97.58,
+     12538
+    ],
+    "control": [
+     93.81,
+     10061
+    ]
+   },
+   "A": {
+    "related": [
+     98.51,
+     7062
+    ],
+    "control": [
+     null,
+     0
+    ]
+   },
+   "B": {
+    "related": [
+     95.49,
+     2726
+    ],
+    "control": [
+     93.83,
+     1970
+    ]
+   },
+   "C": {
+    "related": [
+     97.25,
+     2750
+    ],
+    "control": [
+     93.81,
+     8091
+    ]
+   }
+  },
+  "same_dataset_B_balanced_by_class_related_minus_control": [
+   4.0,
+   1.73,
+   6.35
+  ],
+  "same_dataset_C_balanced_by_class_related_minus_control": [
+   4.35,
+   3.32,
+   5.35
+  ]
+ },
+ "produce": {
+  "Apple": {
+   "gain_F1": [
+    1.38,
+    0.83,
+    2.06
+   ],
+   "contribution_%": 7.29,
+   "F1_without_relatives": 97.81,
+   "errors_without_%": 1.94,
+   "errors_with_%": 0.09,
+   "of_which_right_produce_opposite_freshness_%": 0.9,
+   "certain_by_name_%": 90.53,
+   "fresh": {
+    "errors_without_relatives_%": 1.47,
+    "errors_with_relatives_%": 0.08,
+    "scored_run": 1187,
+    "distinct_images": 1006
+   },
+   "rotten": {
+    "errors_without_relatives_%": 2.26,
+    "errors_with_relatives_%": 0.09,
+    "scored_run": 1749,
+    "distinct_images": 1493
+   },
+   "images_in_all_three_sets": 5886,
+   "cluster": 790,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    10,
+    0
+   ]
+  },
+  "Banana": {
+   "gain_F1": [
+    0.29,
+    0.09,
+    0.55
+   ],
+   "contribution_%": 1.53,
+   "F1_without_relatives": 99.35,
+   "errors_without_%": 0.51,
+   "errors_with_%": 0.08,
+   "of_which_right_produce_opposite_freshness_%": 0.08,
+   "certain_by_name_%": 88.31,
+   "fresh": {
+    "errors_without_relatives_%": 0.11,
+    "errors_with_relatives_%": 0.06,
+    "scored_run": 887,
+    "distinct_images": 735
+   },
+   "rotten": {
+    "errors_without_relatives_%": 0.72,
+    "errors_with_relatives_%": 0.09,
+    "scored_run": 1662,
+    "distinct_images": 1397
+   },
+   "images_in_all_three_sets": 5692,
+   "cluster": 789,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    2,
+    0
+   ]
+  },
+  "BellPepper": {
+   "gain_F1": [
+    1.27,
+    0.36,
+    2.57
+   ],
+   "contribution_%": 6.71,
+   "F1_without_relatives": 93.16,
+   "errors_without_%": 4.33,
+   "errors_with_%": 1.05,
+   "of_which_right_produce_opposite_freshness_%": 2.11,
+   "certain_by_name_%": 29.27,
+   "fresh": {
+    "errors_without_relatives_%": 1.38,
+    "errors_with_relatives_%": 0.23,
+    "scored_run": 217,
+    "distinct_images": 188
+   },
+   "rotten": {
+    "errors_without_relatives_%": 7.38,
+    "errors_with_relatives_%": 1.9,
+    "scored_run": 210,
+    "distinct_images": 168
+   },
+   "images_in_all_three_sets": 3038,
+   "cluster": 750,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    4,
+    0
+   ]
+  },
+  "Carrot": {
+   "gain_F1": [
+    0.72,
+    0.08,
+    1.59
+   ],
+   "contribution_%": 3.78,
+   "F1_without_relatives": 92.5,
+   "errors_without_%": 3.65,
+   "errors_with_%": 2.08,
+   "of_which_right_produce_opposite_freshness_%": 3.3,
+   "certain_by_name_%": 0.0,
+   "fresh": {
+    "errors_without_relatives_%": 5.76,
+    "errors_with_relatives_%": 3.33,
+    "scored_run": 165,
+    "distinct_images": 121
+   },
+   "rotten": {
+    "errors_without_relatives_%": 0.81,
+    "errors_with_relatives_%": 0.41,
+    "scored_run": 123,
+    "distinct_images": 88
+   },
+   "images_in_all_three_sets": 1114,
+   "cluster": 687,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    6,
+    0
+   ]
+  },
+  "Cucumber": {
+   "gain_F1": [
+    2.69,
+    1.53,
+    4.26
+   ],
+   "contribution_%": 14.16,
+   "F1_without_relatives": 93.23,
+   "errors_without_%": 3.86,
+   "errors_with_%": 0.21,
+   "of_which_right_produce_opposite_freshness_%": 2.39,
+   "certain_by_name_%": 0.0,
+   "fresh": {
+    "errors_without_relatives_%": 2.56,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 450,
+    "distinct_images": 350
+   },
+   "rotten": {
+    "errors_without_relatives_%": 6.11,
+    "errors_with_relatives_%": 0.57,
+    "scored_run": 262,
+    "distinct_images": 198
+   },
+   "images_in_all_three_sets": 2084,
+   "cluster": 734,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    10,
+    2
+   ]
+  },
+  "Mango": {
+   "gain_F1": [
+    1.35,
+    0.57,
+    2.45
+   ],
+   "contribution_%": 7.13,
+   "F1_without_relatives": 95.71,
+   "errors_without_%": 1.81,
+   "errors_with_%": 0.0,
+   "of_which_right_produce_opposite_freshness_%": 0.0,
+   "certain_by_name_%": 0.0,
+   "fresh": {
+    "errors_without_relatives_%": 0.0,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 65,
+    "distinct_images": 48
+   },
+   "rotten": {
+    "errors_without_relatives_%": 2.37,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 211,
+    "distinct_images": 163
+   },
+   "images_in_all_three_sets": 1198,
+   "cluster": 473,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    0,
+    0
+   ]
+  },
+  "Okra": {
+   "gain_F1": [
+    6.64,
+    3.83,
+    10.32
+   ],
+   "contribution_%": 35.03,
+   "F1_without_relatives": 90.93,
+   "errors_without_%": 8.66,
+   "errors_with_%": 0.08,
+   "of_which_right_produce_opposite_freshness_%": 4.74,
+   "certain_by_name_%": 0.0,
+   "fresh": {
+    "errors_without_relatives_%": 3.21,
+    "errors_with_relatives_%": 0.13,
+    "scored_run": 374,
+    "distinct_images": 295
+   },
+   "rotten": {
+    "errors_without_relatives_%": 15.69,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 290,
+    "distinct_images": 216
+   },
+   "images_in_all_three_sets": 973,
+   "cluster": 333,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    18,
+    5
+   ]
+  },
+  "Orange": {
+   "gain_F1": [
+    1.22,
+    0.61,
+    2.01
+   ],
+   "contribution_%": 6.41,
+   "F1_without_relatives": 98.49,
+   "errors_without_%": 1.93,
+   "errors_with_%": 0.02,
+   "of_which_right_produce_opposite_freshness_%": 0.84,
+   "certain_by_name_%": 92.28,
+   "fresh": {
+    "errors_without_relatives_%": 0.36,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 1256,
+    "distinct_images": 1038
+   },
+   "rotten": {
+    "errors_without_relatives_%": 3.76,
+    "errors_with_relatives_%": 0.05,
+    "scored_run": 1077,
+    "distinct_images": 941
+   },
+   "images_in_all_three_sets": 4757,
+   "cluster": 962,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    15,
+    3
+   ]
+  },
+  "Potato": {
+   "gain_F1": [
+    2.16,
+    1.29,
+    3.23
+   ],
+   "contribution_%": 11.4,
+   "F1_without_relatives": 93.37,
+   "errors_without_%": 4.17,
+   "errors_with_%": 0.15,
+   "of_which_right_produce_opposite_freshness_%": 3.19,
+   "certain_by_name_%": 0.0,
+   "fresh": {
+    "errors_without_relatives_%": 2.5,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 200,
+    "distinct_images": 152
+   },
+   "rotten": {
+    "errors_without_relatives_%": 4.6,
+    "errors_with_relatives_%": 0.19,
+    "scored_run": 772,
+    "distinct_images": 600
+   },
+   "images_in_all_three_sets": 2512,
+   "cluster": 1344,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    11,
+    5
+   ]
+  },
+  "Strawberry": {
+   "gain_F1": [
+    0.28,
+    0.0,
+    0.78
+   ],
+   "contribution_%": 1.47,
+   "F1_without_relatives": 98.69,
+   "errors_without_%": 0.39,
+   "errors_with_%": 0.0,
+   "of_which_right_produce_opposite_freshness_%": 0.0,
+   "certain_by_name_%": 0.0,
+   "fresh": {
+    "errors_without_relatives_%": 0.0,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 81,
+    "distinct_images": 69
+   },
+   "rotten": {
+    "errors_without_relatives_%": 0.58,
+    "errors_with_relatives_%": 0.0,
+    "scored_run": 173,
+    "distinct_images": 137
+   },
+   "images_in_all_three_sets": 1199,
+   "cluster": 339,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    0,
+    0
+   ]
+  },
+  "Tomato": {
+   "gain_F1": [
+    0.96,
+    0.4,
+    1.65
+   ],
+   "contribution_%": 5.09,
+   "F1_without_relatives": 96.92,
+   "errors_without_%": 2.53,
+   "errors_with_%": 0.8,
+   "of_which_right_produce_opposite_freshness_%": 0.93,
+   "certain_by_name_%": 11.0,
+   "fresh": {
+    "errors_without_relatives_%": 0.87,
+    "errors_with_relatives_%": 0.17,
+    "scored_run": 572,
+    "distinct_images": 447
+   },
+   "rotten": {
+    "errors_without_relatives_%": 4.23,
+    "errors_with_relatives_%": 1.44,
+    "scored_run": 555,
+    "distinct_images": 451
+   },
+   "images_in_all_three_sets": 4844,
+   "cluster": 1105,
+   "label_check_[always_wrong,wrong_freshness_label]": [
+    7,
+    1
+   ]
+  },
+  "total": 1.72
+ },
+ "long": {
+  "training_set_shrinks_%": 9.91,
+  "selected_epoch": {
+   "each_run": [
+    31,
+    26,
+    27,
+    39,
+    25,
+    37,
+    39,
+    40,
+    37,
+    35,
+    29,
+    35,
+    45,
+    42,
+    43,
+    44,
+    34,
+    33,
+    37,
+    45
+   ],
+   "med": 37.0,
+   "validation_score_best_and_last": [
+    91.85,
+    91.25
+   ]
+  },
+  "good": {
+   "score_[having,without]": [
+    96.27,
+    93.74
+   ],
+   "without_relatives_45_minus_15": [
+    -0.8,
+    -1.34,
+    -0.28
+   ],
+   "with_relatives_45_minus_15": [
+    -0.39,
+    -0.67,
+    -0.12
+   ],
+   "by_pair_without_45_minus_15": [
+    -1.31,
+    -0.99,
+    -1.07,
+    -0.96,
+    -1.78,
+    -0.39,
+    -0.84,
+    -0.34,
+    -0.64,
+    0.26
+   ]
+  },
+  "last": {
+   "score_[having,without]": [
+    96.46,
+    93.96
+   ],
+   "without_relatives_45_minus_15": [
+    -0.58,
+    -1.08,
+    -0.07
+   ],
+   "with_relatives_45_minus_15": [
+    -0.2,
+    -0.54,
+    0.13
+   ],
+   "by_pair_without_45_minus_15": [
+    -0.97,
+    -0.61,
+    -0.48,
+    -0.69,
+    -0.95,
+    -0.16,
+    -0.93,
+    -0.44,
+    -1.14,
+    0.53
+   ]
+  },
+  "seed_2_minus_seed_1_without_relatives": [
+   -0.12,
+   -0.59,
+   0.35
+  ],
+  "right_%_[related_without_relatives,control]": {
+   "r18": [
+    97.0,
+    92.77
+   ],
+   "good": [
+    96.53,
+    91.63
+   ],
+   "last": [
+    96.63,
+    91.98
+   ]
+  }
+ }
+}

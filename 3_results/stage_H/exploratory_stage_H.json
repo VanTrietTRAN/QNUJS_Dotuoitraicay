@@ -1,0 +1,76 @@
+{
+ "note": "Exploratory, made after the results were known. No confidence intervals.",
+ "B": {
+  "GAIN_[macro_f1,accuracy]": [
+   5.628,
+   4.794
+  ],
+  "wrong_images_per_run": 4,
+  "share_of_%_n_errors_when_without": 3.6,
+  "right_with_relatives_%": 100.0,
+  "only_freshness_confused_%": 77.5,
+  "by_class": {
+   "Fresh Potato": 2,
+   "Rotten Cucumber": 2
+  },
+  "gain_without_those_images": [
+   5.443,
+   4.628
+  ],
+  "gain_accuracy_by_class": {
+   "Fresh Apple": 3.0,
+   "Fresh Banana": 0.08,
+   "Fresh Cucumber": 4.51,
+   "Fresh Okra": 7.05,
+   "Fresh Orange": 1.77,
+   "Fresh Potato": 4.7,
+   "Fresh Tomato": 1.86,
+   "Rotten Apple": 3.18,
+   "Rotten Banana": 0.98,
+   "Rotten Cucumber": 15.25,
+   "Rotten Okra": 20.41,
+   "Rotten Orange": 4.62,
+   "Rotten Potato": 6.89,
+   "Rotten Tomato": 4.14
+  },
+  "gain_drop_each_produce": {
+   "Apple": 5.946,
+   "Banana": 6.428,
+   "Cucumber": 4.514,
+   "Okra": 4.026,
+   "Orange": 6.03,
+   "Potato": 5.303,
+   "Tomato": 5.955
+  },
+  "share_of_train_images_per_half": 0.683
+ },
+ "A": {
+  "GAIN_[macro_f1,accuracy]": [
+   1.192,
+   1.223
+  ],
+  "wrong_images_per_run": 0,
+  "share_of_%_n_errors_when_without": 0.0,
+  "right_with_relatives_%": null,
+  "only_freshness_confused_%": null,
+  "by_class": {},
+  "gain_without_those_images": [
+   1.192,
+   1.223
+  ],
+  "gain_accuracy_by_class": {
+   "Fresh Apple": 1.09,
+   "Fresh Banana": 0.09,
+   "Fresh Orange": 0.85,
+   "Rotten Apple": 1.94,
+   "Rotten Banana": 0.0,
+   "Rotten Orange": 3.1
+  },
+  "gain_drop_each_produce": {
+   "Apple": 0.774,
+   "Banana": 1.765,
+   "Orange": 0.763
+  },
+  "share_of_train_images_per_half": 0.577
+ }
+}

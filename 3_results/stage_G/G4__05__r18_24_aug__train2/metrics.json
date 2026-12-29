@@ -1,0 +1,117 @@
+{
+ "config": {
+  "protocol": "stage_G",
+  "part": "G4",
+  "pair": 5,
+  "train": 2,
+  "config": "r18_24_aug",
+  "package_hash": "bd1ea6036a60c50c",
+  "split_hash": "5758812ea28d52e7",
+  "plan_hash": "3d6fa0fd7ba32da6",
+  "source_hash": "ce6493bbbb354c97",
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "weights": "IMAGENET1K_V1",
+  "epoch_chosen_by": "last epoch",
+  "net": "ResNet18",
+  "variant": "full_network",
+  "n_classes": 24,
+  "augment": true,
+  "seed": 4005,
+  "epochs": 15,
+  "batch": 32,
+  "epoch_saved": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   11,
+   15
+  ]
+ },
+ "n_train_images": 22543,
+ "n_test_images": 6807,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.959271326603602,
+   "secs": 29.33
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.23327870105187865,
+   "secs": 29.12
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1651689249954254,
+   "secs": 29.1
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.1370881828616422,
+   "secs": 29.1
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.11288883588447633,
+   "secs": 29.06
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.08637214568927994,
+   "secs": 29.09
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.06733425620792763,
+   "secs": 29.07
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.04893811986571497,
+   "secs": 29.09
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.040766651488786707,
+   "secs": 29.11
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.027857952848098635,
+   "secs": 29.07
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.0228880536337846,
+   "secs": 29.08
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.015321594923278567,
+   "secs": 29.08
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.011806770801565341,
+   "secs": 29.08
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.010949992130924095,
+   "secs": 29.05
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.010630153887327829,
+   "secs": 29.07
+  }
+ ],
+ "test_share_right": 0.98237,
+ "seconds_whole_run": 453.7,
+ "torch": "2.11.0+cu130",
+ "device_name": "Tesla T4"
+}

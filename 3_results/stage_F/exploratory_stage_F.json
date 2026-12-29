@@ -1,0 +1,19 @@
+{
+ "note": "Exploratory, made after the results were known. Mean values only, no confidence intervals.",
+ "experiment_1": {
+  "all_items_image": 0.6375,
+  "checked_images_old_weight": 0.9423,
+  "share_related_before": 45.4,
+  "share_related_after_filter": 58.7,
+  "checked_images_same_share_as_before": 0.7496,
+  "only_drop_missed_related_images": 0.6758
+ },
+ "experiment_3": {
+  "all_items_image": 1.7233,
+  "checked_images_old_weight": 1.8972,
+  "share_related_before": 65.7,
+  "share_related_after_filter": 67.8,
+  "checked_images_same_share_as_before": 1.8364,
+  "only_drop_missed_related_images": 1.8127
+ }
+}

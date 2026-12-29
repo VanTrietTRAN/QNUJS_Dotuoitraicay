@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DG37 - Label check</title>
+<style>
+:root{--text:#1c1c1a;--muted:#66645e;--ground:#f6f5f1;--card:#fff;--line:#d9d6cd;--accent:#1f5f4a;--tint:#e4efe9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:16px}
+h1{font-size:24px;line-height:1.25;margin:12px 0}
+h2{font-size:16px;margin:0 0 8px}
+p,li{max-width:68ch}
+button,input[type=text]{font:inherit;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:10px 14px;min-height:44px}
+button{cursor:pointer}
+button:hover:not(:disabled){border-color:var(--accent)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.main_button{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+.head{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.progress{height:6px;background:var(--line);border-radius:3px;margin:8px 0 12px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--accent)}
+.frame{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:start}
+.picture{background:var(--card);border:1px solid var(--line);border-radius:8px;aspect-ratio:1;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.picture img{width:100%;height:100%;object-fit:contain}
+.group{margin-bottom:18px}
+.buttons{display:grid;gap:8px;grid-template-columns:repeat(3,1fr)}
+.buttons button{padding:8px 6px}
+.buttons button[aria-pressed=true]{background:var(--tint);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.small{color:var(--muted);font-size:14px}
+.note{background:var(--tint);border-radius:8px;padding:10px 14px}
+[hidden]{display:none!important}
+@media(max-width:720px){main{padding:10px}.frame{grid-template-columns:minmax(0,1fr);gap:12px}.picture{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<main>
+<section id="intro">
+<h1>Look at <span id="total">123</span> images of fruit and vegetables</h1>
+<p>The page shows one image at a time. Answer two questions: <b>what is it</b>, and <b>is it fresh or rotten</b>.</p>
+<ul>
+<li><b>Fresh:</b> looks fit to eat, with no rotten, mouldy or mushy spot.</li>
+<li><b>Rotten:</b> has rotten, mouldy, mushy or black spots, or is badly wilted.</li>
+<li><b>Not sure:</b> you still cannot tell after a careful look. Choose this and do not guess.</li>
+</ul>
+<p>Images may be rotated, mirrored or have added noise; judge the item in the image. You can answer only after looking at an image for at least 3 seconds.</p>
+<p>The two viewers work separately and do not talk before both have finished. You may take a break; the page remembers your place on this computer.</p>
+<p class="small">One of the datasets states no licence. Send this file only to members of the group and do not post it online.</p>
+<div class="row">
+<label for="name">Your name, one word without accents:</label>
+<input type="text" id="name" autocomplete="off" maxlength="20" placeholder="for example: viewer1">
+</div>
+<div class="row"><label><input type="checkbox" id="seen"> I have already seen the labels of these images (for example in the appendix of the comments)</label></div>
+<div class="row"><button class="main_button" id="start">Start</button></div>
+<p class="small" id="message" role="alert"></p>
+<div class="row"><button id="load">Load an unfinished file</button><input type="file" id="file" accept=".csv" hidden><span class="small">Only needed on another computer.</span></div>
+</section>
+<section id="work" hidden>
+<div class="head"><b id="counter"></b><span class="small" id="left"></span><button id="save">Download unfinished work</button></div>
+<div class="progress"><i id="progress"></i></div>
+<div class="frame">
+<div class="picture"><img id="a" alt="Image to judge"></div>
+<div>
+<div class="group"><h2>What is it?</h2><div class="buttons" id="category"></div></div>
+<div class="group"><h2>Fresh or rotten?</h2><div class="buttons" id="state"></div></div>
+<div class="row"><button id="back">← Previous image</button><button class="main_button" id="next">Next image →</button></div>
+<p class="small" id="hint"></p>
+</div>
+</div>
+</section>
+<section id="done" hidden>
+<h1>All images done</h1>
+<p>Press the button below to download the results, then copy the file into the folder <b>3_results/label_check</b>.</p>
+<div class="row"><button class="main_button" id="download">Download the results</button><button id="again">Look at the images again</button></div>
+<p class="note" id="summary"></p>
+</section>
+</main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("data").textContent),$=i=>document.getElementById(i),N=D.image.length,WAIT=3000;
+const KINDS=[["Apple","Apple"],["Banana","Banana"],["BellPepper","Bell pepper"],["BitterGourd","Bitter gourd"],["Carrot","Carrot"],["Cucumber","Cucumber"],["Mango","Mango"],["Okra","Okra"],["Orange","Orange"],["Potato","Potato"],["Strawberry","Strawberry"],["Tomato","Tomato"],["Unsure","Not sure"]],STATES=[["Fresh","Fresh"],["Rotten","Rotten"],["Unsure","Not sure"]];
+let viewer="",seen=0,order=[],answers={},at=0,openedAt=0,lastClick=0,timer=0,reviewing=false;
+$("total").textContent=N;
+for(const[g,list]of[["category",KINDS],["state",STATES]])for(const[v,c]of list){const b=document.createElement("button");b.dataset.v=v;b.textContent=c;b.onclick=()=>choose(g,v);$(g).append(b)}
+function random(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuffle(){const r=random(D.list_hash+"|"+viewer),a=D.image.map((_,i)=>i);for(let i=N-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const storageKey=()=>"dg37_label_"+D.list_hash+"_"+viewer,codeOf=k=>D.image[order[k]][0],complete=t=>!!(t&&t.category&&t.state),nDone=()=>Object.values(answers).filter(complete).length;
+function store(){try{localStorage.setItem(storageKey(),JSON.stringify({seen,answers}))}catch(e){}}
+function restore(){try{return JSON.parse(localStorage.getItem(storageKey())||"{}")}catch(e){return{}}}
+function show(i){for(const x of["intro","work","done"])$(x).hidden=x!==i;window.scrollTo(0,0)}
+function draw(){const t=answers[codeOf(at)]||{},left=Math.max(0,WAIT-(Date.now()-openedAt)),locked=left>0&&!t.category&&!t.state;
+for(const g of["category","state"])for(const b of $(g).children){b.disabled=locked;b.setAttribute("aria-pressed",String(t[g]===b.dataset.v))}
+$("left").textContent=`Done ${nDone()}, left ${N-nDone()}`;$("progress").style.width=100*nDone()/N+"%";$("back").disabled=at===0;$("next").disabled=!complete(t);
+$("next").textContent=nDone()===N&&(at===N-1||!reviewing)?"Finish":"Next image →";$("hint").textContent=locked?"Look at the image first…":complete(t)?"":"Answer both questions, then press Next image.";
+clearTimeout(timer);if(locked)timer=setTimeout(draw,left+20)}
+function display(){$("a").src=D.image[order[at]][1];$("counter").textContent=`Image ${at+1} of ${N}`;openedAt=lastClick=Date.now();draw()}
+function choose(g,v){const m=codeOf(at),t=answers[m]||(answers[m]={s:0}),g0=Date.now();t[g]=v;t.s=Math.round((t.s+(g0-lastClick)/1000)*10)/10;lastClick=g0;t.l=new Date().toISOString();store();draw()}
+function forward(){if(!complete(answers[codeOf(at)]))return;if(nDone()===N&&(at===N-1||!reviewing))return finish();if(at<N-1)at++;else at=order.findIndex((_,k)=>!complete(answers[codeOf(k)]));display()}
+function finish(){const d={Fresh:0,Rotten:0,Unsure:0};for(const t of Object.values(answers))d[t.state]++;$("summary").textContent=`Your choices: fresh ${d.Fresh}, rotten ${d.Rotten}, not sure ${d.Unsure}.`;show("done")}
+function begin(){reviewing=false;viewer=$("name").value.trim().toLowerCase();if(!/^[a-z0-9]{2,20}$/.test(viewer)){$("message").textContent="The name needs 2 to 20 letters without accents or digits, without spaces.";$("name").focus();return}
+$("message").textContent="";order=shuffle();const old=restore();answers={...(old.answers||{}),...answers};seen=$("seen").checked||old.seen?1:0;store();const i=order.findIndex((_,k)=>!complete(answers[codeOf(k)]));if(i<0){at=N-1;finish();return}at=i;show("work");display()}
+function saveFile(){const h=["person,label_seen,plan_hash,list_hash,code,order,category,state,secs,time"];order.forEach((_,k)=>{const m=codeOf(k),t=answers[m];if(complete(t))h.push([viewer,seen,D.plan_hash,D.list_hash,m,k+1,t.category,t.state,t.s,t.l].join(","))});
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([h.join("\n")+"\n"],{type:"text/csv"}));a.download=`label_check_${viewer}${nDone()<N?"_unfinished":""}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function loadFile(t){const d=t.trim().split(/\r?\n/).slice(1).map(x=>x.split(",")),M=new Set(D.image.map(c=>c[0])),L=new Set(KINDS.map(x=>x[0])),T=new Set(STATES.map(x=>x[0]));if(!d.length||d.some(x=>x.length!==10||x[3]!==D.list_hash||!M.has(x[4])||!L.has(x[6])||!T.has(x[7]))){$("message").textContent="This file is not a result of this page.";return}
+answers={};for(const x of d)answers[x[4]]={category:x[6],state:x[7],s:+x[8],l:x[9]};$("name").value=d[0][0];$("seen").checked=d[0][1]==="1";begin()}
+$("start").onclick=()=>{answers={};begin()};$("name").onkeydown=e=>{if(e.key==="Enter"){answers={};begin()}};$("save").onclick=saveFile;$("download").onclick=saveFile;
+$("load").onclick=()=>$("file").click();$("file").onchange=async e=>{const f=e.target.files[0];if(f)loadFile(await f.text());e.target.value=""};
+$("back").onclick=()=>{if(at>0){at--;display()}};$("next").onclick=forward;$("again").onclick=()=>{reviewing=true;at=0;show("work");display()};
+</script>
+</body>
+</html>

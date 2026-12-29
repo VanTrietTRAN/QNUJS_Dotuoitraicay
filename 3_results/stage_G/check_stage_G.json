@@ -1,0 +1,271 @@
+{
+ "note": "Independent check with sklearn, mean values only.",
+ "a": {
+  "score": {
+   "image": {
+    "AVG4": 97.2225,
+    "ResNet18 full_network": 98.9743
+   },
+   "cluster": {
+    "AVG4": 96.6247,
+    "ResNet18 full_network": 98.5344
+   },
+   "scored": {
+    "AVG4": 96.6321,
+    "ResNet18 full_network": 98.6122
+   },
+   "without_relatives": {
+    "AVG4": 95.3008,
+    "ResNet18 full_network": 97.589
+   },
+   "paired": {
+    "AVG4": 97.3849,
+    "ResNet18 full_network": 98.874
+   },
+   "clean": {
+    "AVG4": 96.1683,
+    "ResNet18 full_network": 97.6465
+   },
+   "leaky": {
+    "AVG4": 96.8057,
+    "ResNet18 full_network": 98.395
+   },
+   "rel": {
+    "AVG4": 98.1045,
+    "ResNet18 full_network": 99.7809
+   },
+   "rel_clean": {
+    "AVG4": 96.941,
+    "ResNet18 full_network": 98.0104
+   },
+   "rel_leaky": {
+    "AVG4": 98.1596,
+    "ResNet18 full_network": 99.4511
+   },
+   "dc": {
+    "AVG4": 95.3277,
+    "ResNet18 full_network": 97.61
+   },
+   "dc_clean": {
+    "AVG4": 95.4393,
+    "ResNet18 full_network": 97.276
+   },
+   "dc_leaky": {
+    "AVG4": 95.6046,
+    "ResNet18 full_network": 97.477
+   },
+   "with_relatives": {
+    "AVG4": 69.8219,
+    "ResNet18 full_network": 69.8219
+   }
+  },
+  "direct_minus_combined": {
+   "AVG4": -0.1624,
+   "ResNet18 full_network": 0.1003
+  },
+  "G": {
+   "AVG4": 1.0542,
+   "ResNet18 full_network": 1.3278
+  },
+  "R": {
+   "AVG4": 0.5978,
+   "ResNet18 full_network": 0.4399
+  },
+  "M": {
+   "AVG4": -0.0074,
+   "ResNet18 full_network": -0.0778
+  },
+  "Delta_ordinary": {
+   "AVG4": 0.4638,
+   "ResNet18 full_network": 0.9657
+  },
+  "Delta_old": {
+   "AVG4": 0.6374,
+   "ResNet18 full_network": 0.7485
+  },
+  "Delta_ordinary_control": {
+   "AVG4": -0.1116,
+   "ResNet18 full_network": 0.334
+  },
+  "Delta_ordinary_related": {
+   "AVG4": 1.1635,
+   "ResNet18 full_network": 1.7705
+  },
+  "Delta_old_related": {
+   "AVG4": 1.2186,
+   "ResNet18 full_network": 1.4407
+  },
+  "delete_from_test": {
+   "AVG4": 1.9217,
+   "ResNet18 full_network": 1.3853
+  }
+ },
+ "n_classes": 22,
+ "bcd": {
+  "MobileNetV2": {
+   "having": 96.6341,
+   "without": 94.4851,
+   "gain": 2.149,
+   "errors_removed": 85.42,
+   "n_pairs_positive": 10
+  },
+  "ResNet18 seed_id new": {
+   "having": 96.6396,
+   "without": 94.4296,
+   "gain": 2.21,
+   "errors_removed": 90.62,
+   "n_pairs_positive": 10
+  },
+  "ResNet18": {
+   "having": 96.6581,
+   "without": 94.5479,
+   "gain": 2.1102,
+   "errors_removed": 89.31,
+   "n_pairs_positive": 10
+  },
+  "ConvNeXt-Tiny": {
+   "having": 97.7262,
+   "without": 96.3897,
+   "gain": 1.3365,
+   "errors_removed": 93.09,
+   "n_pairs_positive": 10
+  },
+  "MobileNetV2 ep1": {
+   "having": 87.0214,
+   "without": 86.0473,
+   "gain": 0.9741,
+   "errors_removed": 18.08,
+   "n_pairs_positive": 10
+  },
+  "MobileNetV2 ep2": {
+   "having": 91.3957,
+   "without": 89.6604,
+   "gain": 1.7354,
+   "errors_removed": 39.26,
+   "n_pairs_positive": 10
+  },
+  "MobileNetV2 ep3": {
+   "having": 92.3084,
+   "without": 90.5792,
+   "gain": 1.7291,
+   "errors_removed": 43.41,
+   "n_pairs_positive": 10
+  },
+  "MobileNetV2 ep5": {
+   "having": 93.1749,
+   "without": 91.0071,
+   "gain": 2.1678,
+   "errors_removed": 55.47,
+   "n_pairs_positive": 10
+  },
+  "MobileNetV2 ep8": {
+   "having": 95.5634,
+   "without": 93.0201,
+   "gain": 2.5433,
+   "errors_removed": 76.29,
+   "n_pairs_positive": 10
+  },
+  "MobileNetV2 ep11": {
+   "having": 96.3004,
+   "without": 94.0599,
+   "gain": 2.2405,
+   "errors_removed": 84.38,
+   "n_pairs_positive": 10
+  },
+  "ResNet18 seed_id new ep1": {
+   "having": 86.1632,
+   "without": 84.4117,
+   "gain": 1.7516,
+   "errors_removed": 25.12,
+   "n_pairs_positive": 10
+  },
+  "ResNet18 seed_id new ep2": {
+   "having": 90.3385,
+   "without": 88.1883,
+   "gain": 2.1502,
+   "errors_removed": 40.97,
+   "n_pairs_positive": 10
+  },
+  "ResNet18 seed_id new ep3": {
+   "having": 91.6378,
+   "without": 89.3818,
+   "gain": 2.256,
+   "errors_removed": 49.51,
+   "n_pairs_positive": 10
+  },
+  "ResNet18 seed_id new ep5": {
+   "having": 93.107,
+   "without": 90.6035,
+   "gain": 2.5035,
+   "errors_removed": 62.08,
+   "n_pairs_positive": 10
+  },
+  "ResNet18 seed_id new ep8": {
+   "having": 95.0737,
+   "without": 92.5814,
+   "gain": 2.4924,
+   "errors_removed": 75.09,
+   "n_pairs_positive": 10
+  },
+  "ResNet18 seed_id new ep11": {
+   "having": 96.3519,
+   "without": 94.2851,
+   "gain": 2.0668,
+   "errors_removed": 85.04,
+   "n_pairs_positive": 10
+  }
+ },
+ "seed": {
+  "diff": 0.0998,
+  "sd_due_to_seed": 0.2449,
+  "mean_two_seeds": 2.1601
+ },
+ "rank": {
+  "ConvNeXt-Tiny - ResNet18": {
+   "having": [
+    1.0681,
+    10
+   ],
+   "without": [
+    1.8418,
+    10
+   ]
+  },
+  "ConvNeXt-Tiny - MobileNetV2": {
+   "having": [
+    1.092,
+    10
+   ],
+   "without": [
+    1.9046,
+    10
+   ]
+  },
+  "ResNet18 - MobileNetV2": {
+   "having": [
+    0.024,
+    5
+   ],
+   "without": [
+    0.0628,
+    5
+   ]
+  },
+  "ResNet18 seed_id new - MobileNetV2": {
+   "having": [
+    0.0055,
+    5
+   ],
+   "without": [
+    -0.0555,
+    5
+   ]
+  }
+ },
+ "d": {
+  "image": 97.8418,
+  "minus_score_without": 3.2939,
+  "delete_from_test": 5.9539,
+  "percent_test_remaining": 15.6146
+ }
+}

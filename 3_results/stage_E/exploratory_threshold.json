@@ -1,0 +1,1888 @@
+{
+ "note": "EXPLORATORY, written after seeing the results. See the head of exploratory_stage_E.py.",
+ "main_exploratory_threshold": 0.5,
+ "by_threshold": {
+  "0.5": {
+   "detector": {
+    "caught_dataset_A": {
+     "rotated_by_15": [
+      100.0,
+      785
+     ],
+     "rotated_by_30": [
+      100.0,
+      785
+     ],
+     "rotated_by_45": [
+      100.0,
+      785
+     ],
+     "rotated_by_60": [
+      100.0,
+      785
+     ],
+     "rotated_by_75": [
+      100.0,
+      785
+     ],
+     "saltandpepper": [
+      100.0,
+      785
+     ],
+     "translation": [
+      100.0,
+      785
+     ],
+     "vertical_flip": [
+      100.0,
+      785
+     ]
+    },
+    "caught_dataset_A_rotation_and_shift": [
+     100.0,
+     4710
+    ],
+    "caught_self_made": {
+     "B": {
+      "compare_only": [
+       85.96,
+       712
+      ],
+      "whole_pipeline": [
+       84.97,
+       712
+      ]
+     },
+     "C": {
+      "compare_only": [
+       95.92,
+       759
+      ],
+      "whole_pipeline": [
+       79.31,
+       759
+      ]
+     }
+    },
+    "confused_other_produce": [
+     0.17,
+     5170
+    ],
+    "confused_distant": [
+     2.4,
+     27718
+    ],
+    "close_shots_counted_as_same_image": [
+     7.06,
+     14720
+    ]
+   },
+   "ratio": {
+    "related_confirmed_in_leaky_train": [
+     96.82,
+     5530
+    ],
+    "only_confirmed_near_duplicate_in_leaky_train": [
+     88.92,
+     1589
+    ],
+    "related_missed_in_clean_train": [
+     25.62,
+     5530
+    ],
+    "control_in_leaky_train": [
+     54.37,
+     20116
+    ],
+    "control_in_clean_train": [
+     54.42,
+     20116
+    ],
+    "random_test_with_related": [
+     84.02,
+     67962
+    ],
+    "usable_opposite_images": [
+     82.13,
+     4063
+    ]
+   },
+   "new_clusters": {
+    "n_clusters": 8331,
+    "largest": 1147,
+    "two_label_clusters": 44,
+    "images_in_two_label_clusters": 2733
+   },
+   "gain": {
+    "all_items": {
+     "common": {
+      "AVG4": [
+       0.6375,
+       0.3887,
+       0.8974
+      ],
+      "DINOv2 frozen": [
+       0.3761,
+       0.0916,
+       0.6826
+      ],
+      "DINOv2 finetune": [
+       0.6321,
+       0.2987,
+       0.9806
+      ],
+      "ResNet18 frozen": [
+       0.8505,
+       0.4218,
+       1.3139
+      ],
+      "ResNet18 finetune": [
+       0.6912,
+       0.0621,
+       1.3705
+      ],
+      "ResNet18 full_network": [
+       0.7484,
+       0.2351,
+       1.3699
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.2186,
+       0.8038,
+       1.6523
+      ],
+      "DINOv2 frozen": [
+       0.6027,
+       0.0351,
+       1.212
+      ],
+      "DINOv2 finetune": [
+       1.3698,
+       0.799,
+       2.0263
+      ],
+      "ResNet18 frozen": [
+       1.3314,
+       0.6188,
+       2.1072
+      ],
+      "ResNet18 finetune": [
+       1.5706,
+       0.7988,
+       2.4213
+      ],
+      "ResNet18 full_network": [
+       1.4406,
+       0.6757,
+       2.3
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1653,
+       -0.0814,
+       0.4308
+      ],
+      "DINOv2 frozen": [
+       0.1964,
+       -0.0839,
+       0.4793
+      ],
+      "DINOv2 finetune": [
+       0.0365,
+       -0.2837,
+       0.3669
+      ],
+      "ResNet18 frozen": [
+       0.4527,
+       -0.0053,
+       0.9227
+      ],
+      "ResNet18 finetune": [
+       -0.0242,
+       -0.7606,
+       0.7689
+      ],
+      "ResNet18 full_network": [
+       0.2009,
+       -0.4032,
+       0.8983
+      ]
+     }
+    },
+    "none_missed": {
+     "common": {
+      "AVG4": [
+       0.9015,
+       0.558,
+       1.2811
+      ],
+      "DINOv2 frozen": [
+       0.5538,
+       0.1252,
+       1.0143
+      ],
+      "DINOv2 finetune": [
+       0.9865,
+       0.4651,
+       1.5434
+      ],
+      "ResNet18 frozen": [
+       1.0381,
+       0.4386,
+       1.6993
+      ],
+      "ResNet18 finetune": [
+       1.0274,
+       0.1848,
+       1.9173
+      ],
+      "ResNet18 full_network": [
+       1.1142,
+       0.3959,
+       1.914
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.5172,
+       1.0117,
+       2.0739
+      ],
+      "DINOv2 frozen": [
+       0.7175,
+       0.0098,
+       1.5059
+      ],
+      "DINOv2 finetune": [
+       1.7471,
+       1.0298,
+       2.5815
+      ],
+      "ResNet18 frozen": [
+       1.5339,
+       0.6558,
+       2.5305
+      ],
+      "ResNet18 finetune": [
+       2.0702,
+       1.0626,
+       3.1911
+      ],
+      "ResNet18 full_network": [
+       1.7883,
+       0.8383,
+       2.864
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1018,
+       -0.291,
+       0.4954
+      ],
+      "DINOv2 frozen": [
+       0.3595,
+       -0.1758,
+       0.9014
+      ],
+      "DINOv2 finetune": [
+       0.0109,
+       -0.6849,
+       0.6894
+      ],
+      "ResNet18 frozen": [
+       0.3643,
+       -0.393,
+       1.1067
+      ],
+      "ResNet18 finetune": [
+       -0.3274,
+       -1.401,
+       0.7599
+      ],
+      "ResNet18 full_network": [
+       0.2698,
+       -0.7372,
+       1.3124
+      ]
+     }
+    },
+    "checked": {
+     "common": {
+      "AVG4": [
+       0.8698,
+       0.5322,
+       1.231
+      ],
+      "DINOv2 frozen": [
+       0.5266,
+       0.1252,
+       0.951
+      ],
+      "DINOv2 finetune": [
+       0.8672,
+       0.3406,
+       1.4018
+      ],
+      "ResNet18 frozen": [
+       1.0507,
+       0.448,
+       1.7213
+      ],
+      "ResNet18 finetune": [
+       1.0346,
+       0.2316,
+       1.8879
+      ],
+      "ResNet18 full_network": [
+       1.1289,
+       0.4076,
+       1.9496
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.4955,
+       1.0077,
+       2.0307
+      ],
+      "DINOv2 frozen": [
+       0.6784,
+       0.0205,
+       1.3918
+      ],
+      "DINOv2 finetune": [
+       1.5715,
+       0.8907,
+       2.3571
+      ],
+      "ResNet18 frozen": [
+       1.5891,
+       0.672,
+       2.6274
+      ],
+      "ResNet18 finetune": [
+       2.1429,
+       1.1868,
+       3.2481
+      ],
+      "ResNet18 full_network": [
+       1.8544,
+       0.8863,
+       2.9665
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1018,
+       -0.291,
+       0.4954
+      ],
+      "DINOv2 frozen": [
+       0.3595,
+       -0.1758,
+       0.9014
+      ],
+      "DINOv2 finetune": [
+       0.0109,
+       -0.6849,
+       0.6894
+      ],
+      "ResNet18 frozen": [
+       0.3643,
+       -0.393,
+       1.1067
+      ],
+      "ResNet18 finetune": [
+       -0.3274,
+       -1.401,
+       0.7599
+      ],
+      "ResNet18 full_network": [
+       0.2698,
+       -0.7372,
+       1.3124
+      ]
+     }
+    },
+    "opposite_checked": {
+     "AVG4": [
+      1.2748,
+      0.7747,
+      1.846
+     ],
+     "DINOv2 frozen": [
+      1.037,
+      0.3786,
+      1.7807
+     ],
+     "DINOv2 finetune": [
+      1.1653,
+      0.4733,
+      2.0123
+     ],
+     "ResNet18 frozen": [
+      1.0472,
+      -0.084,
+      2.1623
+     ],
+     "ResNet18 finetune": [
+      1.8499,
+      0.9167,
+      2.935
+     ],
+     "ResNet18 full_network": [
+      2.2195,
+      1.2607,
+      3.3739
+     ]
+    }
+   },
+   "hash_link_confirmed": {
+    "all_items": [
+     15.02,
+     79002
+    ],
+    "same_kind_same_label": [
+     20.36,
+     55484
+    ],
+    "same_kind_other_label": [
+     9.81,
+     4607
+    ],
+    "other_produce": [
+     0.63,
+     18911
+    ]
+   },
+   "three_hundred_pairs": {
+    "H|": [
+     5,
+     30
+    ],
+    "K|same_image": [
+     10,
+     10
+    ],
+    "K|distinct": [
+     0,
+     10
+    ],
+    "L|": [
+     91,
+     110
+    ],
+    "N|": [
+     6,
+     40
+    ],
+    "S|-1.00": [
+     0,
+     10
+    ],
+    "S|0.90": [
+     7,
+     25
+    ],
+    "S|0.95": [
+     24,
+     35
+    ],
+    "S|0.98": [
+     29,
+     30
+    ]
+   },
+   "conclusion": {
+    "detector_good_enough": false,
+    "caught_whole_pipeline_lowest": 79.31,
+    "train_clean": "much is left"
+   }
+  },
+  "0.8": {
+   "detector": {
+    "caught_dataset_A": {
+     "rotated_by_15": [
+      100.0,
+      785
+     ],
+     "rotated_by_30": [
+      100.0,
+      785
+     ],
+     "rotated_by_45": [
+      99.75,
+      785
+     ],
+     "rotated_by_60": [
+      99.75,
+      785
+     ],
+     "rotated_by_75": [
+      99.87,
+      785
+     ],
+     "saltandpepper": [
+      100.0,
+      785
+     ],
+     "translation": [
+      99.75,
+      785
+     ],
+     "vertical_flip": [
+      100.0,
+      785
+     ]
+    },
+    "caught_dataset_A_rotation_and_shift": [
+     99.85,
+     4710
+    ],
+    "caught_self_made": {
+     "B": {
+      "compare_only": [
+       73.31,
+       712
+      ],
+      "whole_pipeline": [
+       72.75,
+       712
+      ]
+     },
+     "C": {
+      "compare_only": [
+       82.08,
+       759
+      ],
+      "whole_pipeline": [
+       69.04,
+       759
+      ]
+     }
+    },
+    "confused_other_produce": [
+     0.0,
+     5170
+    ],
+    "confused_distant": [
+     1.56,
+     27718
+    ],
+    "close_shots_counted_as_same_image": [
+     3.74,
+     14720
+    ]
+   },
+   "ratio": {
+    "related_confirmed_in_leaky_train": [
+     94.01,
+     5530
+    ],
+    "only_confirmed_near_duplicate_in_leaky_train": [
+     79.17,
+     1589
+    ],
+    "related_missed_in_clean_train": [
+     16.04,
+     5530
+    ],
+    "control_in_leaky_train": [
+     32.03,
+     20116
+    ],
+    "control_in_clean_train": [
+     32.07,
+     20116
+    ],
+    "random_test_with_related": [
+     75.17,
+     67962
+    ],
+    "usable_opposite_images": [
+     88.46,
+     4063
+    ]
+   },
+   "new_clusters": {
+    "n_clusters": 11605,
+    "largest": 328,
+    "two_label_clusters": 30,
+    "images_in_two_label_clusters": 471
+   },
+   "gain": {
+    "all_items": {
+     "common": {
+      "AVG4": [
+       0.6375,
+       0.3887,
+       0.8974
+      ],
+      "DINOv2 frozen": [
+       0.3761,
+       0.0916,
+       0.6826
+      ],
+      "DINOv2 finetune": [
+       0.6321,
+       0.2987,
+       0.9806
+      ],
+      "ResNet18 frozen": [
+       0.8505,
+       0.4218,
+       1.3139
+      ],
+      "ResNet18 finetune": [
+       0.6912,
+       0.0621,
+       1.3705
+      ],
+      "ResNet18 full_network": [
+       0.7484,
+       0.2351,
+       1.3699
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.2186,
+       0.8038,
+       1.6523
+      ],
+      "DINOv2 frozen": [
+       0.6027,
+       0.0351,
+       1.212
+      ],
+      "DINOv2 finetune": [
+       1.3698,
+       0.799,
+       2.0263
+      ],
+      "ResNet18 frozen": [
+       1.3314,
+       0.6188,
+       2.1072
+      ],
+      "ResNet18 finetune": [
+       1.5706,
+       0.7988,
+       2.4213
+      ],
+      "ResNet18 full_network": [
+       1.4406,
+       0.6757,
+       2.3
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1653,
+       -0.0814,
+       0.4308
+      ],
+      "DINOv2 frozen": [
+       0.1964,
+       -0.0839,
+       0.4793
+      ],
+      "DINOv2 finetune": [
+       0.0365,
+       -0.2837,
+       0.3669
+      ],
+      "ResNet18 frozen": [
+       0.4527,
+       -0.0053,
+       0.9227
+      ],
+      "ResNet18 finetune": [
+       -0.0242,
+       -0.7606,
+       0.7689
+      ],
+      "ResNet18 full_network": [
+       0.2009,
+       -0.4032,
+       0.8983
+      ]
+     }
+    },
+    "none_missed": {
+     "common": {
+      "AVG4": [
+       0.7942,
+       0.5053,
+       1.0967
+      ],
+      "DINOv2 frozen": [
+       0.4551,
+       0.1068,
+       0.8293
+      ],
+      "DINOv2 finetune": [
+       0.8045,
+       0.3884,
+       1.2415
+      ],
+      "ResNet18 frozen": [
+       1.0464,
+       0.5409,
+       1.6046
+      ],
+      "ResNet18 finetune": [
+       0.8707,
+       0.1424,
+       1.6602
+      ],
+      "ResNet18 full_network": [
+       0.8739,
+       0.2905,
+       1.5402
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.3786,
+       0.913,
+       1.88
+      ],
+      "DINOv2 frozen": [
+       0.6558,
+       0.0041,
+       1.3625
+      ],
+      "DINOv2 finetune": [
+       1.5998,
+       0.9619,
+       2.3293
+      ],
+      "ResNet18 frozen": [
+       1.3977,
+       0.6183,
+       2.2491
+      ],
+      "ResNet18 finetune": [
+       1.8611,
+       0.959,
+       2.8693
+      ],
+      "ResNet18 full_network": [
+       1.6148,
+       0.744,
+       2.6171
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.2112,
+       -0.0752,
+       0.5119
+      ],
+      "DINOv2 frozen": [
+       0.2648,
+       -0.1147,
+       0.6554
+      ],
+      "DINOv2 finetune": [
+       0.0169,
+       -0.4544,
+       0.4778
+      ],
+      "ResNet18 frozen": [
+       0.6891,
+       0.1112,
+       1.2908
+      ],
+      "ResNet18 finetune": [
+       -0.1258,
+       -1.0073,
+       0.7849
+      ],
+      "ResNet18 full_network": [
+       0.1522,
+       -0.5668,
+       0.9075
+      ]
+     }
+    },
+    "checked": {
+     "common": {
+      "AVG4": [
+       0.7689,
+       0.4882,
+       1.0657
+      ],
+      "DINOv2 frozen": [
+       0.4257,
+       0.1015,
+       0.7668
+      ],
+      "DINOv2 finetune": [
+       0.6874,
+       0.2671,
+       1.118
+      ],
+      "ResNet18 frozen": [
+       1.0726,
+       0.5629,
+       1.643
+      ],
+      "ResNet18 finetune": [
+       0.8898,
+       0.2011,
+       1.652
+      ],
+      "ResNet18 full_network": [
+       0.85,
+       0.2497,
+       1.5536
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.3758,
+       0.9208,
+       1.8587
+      ],
+      "DINOv2 frozen": [
+       0.6135,
+       0.0202,
+       1.2685
+      ],
+      "DINOv2 finetune": [
+       1.4197,
+       0.8059,
+       2.1376
+      ],
+      "ResNet18 frozen": [
+       1.4855,
+       0.6841,
+       2.3802
+      ],
+      "ResNet18 finetune": [
+       1.9845,
+       1.1322,
+       2.9769
+      ],
+      "ResNet18 full_network": [
+       1.6229,
+       0.6904,
+       2.6999
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.2112,
+       -0.0752,
+       0.5119
+      ],
+      "DINOv2 frozen": [
+       0.2648,
+       -0.1147,
+       0.6554
+      ],
+      "DINOv2 finetune": [
+       0.0169,
+       -0.4544,
+       0.4778
+      ],
+      "ResNet18 frozen": [
+       0.6891,
+       0.1112,
+       1.2908
+      ],
+      "ResNet18 finetune": [
+       -0.1258,
+       -1.0073,
+       0.7849
+      ],
+      "ResNet18 full_network": [
+       0.1522,
+       -0.5668,
+       0.9075
+      ]
+     }
+    },
+    "opposite_checked": {
+     "AVG4": [
+      1.1815,
+      0.7308,
+      1.69
+     ],
+     "DINOv2 frozen": [
+      0.9903,
+      0.3409,
+      1.716
+     ],
+     "DINOv2 finetune": [
+      1.0812,
+      0.4421,
+      1.8614
+     ],
+     "ResNet18 frozen": [
+      0.9182,
+      -0.0601,
+      1.8949
+     ],
+     "ResNet18 finetune": [
+      1.7362,
+      0.8763,
+      2.7389
+     ],
+     "ResNet18 full_network": [
+      2.0539,
+      1.1688,
+      3.1034
+     ]
+    }
+   }
+  },
+  "0.7": {
+   "detector": {
+    "caught_dataset_A": {
+     "rotated_by_15": [
+      100.0,
+      785
+     ],
+     "rotated_by_30": [
+      100.0,
+      785
+     ],
+     "rotated_by_45": [
+      99.87,
+      785
+     ],
+     "rotated_by_60": [
+      99.75,
+      785
+     ],
+     "rotated_by_75": [
+      100.0,
+      785
+     ],
+     "saltandpepper": [
+      100.0,
+      785
+     ],
+     "translation": [
+      99.87,
+      785
+     ],
+     "vertical_flip": [
+      100.0,
+      785
+     ]
+    },
+    "caught_dataset_A_rotation_and_shift": [
+     99.92,
+     4710
+    ],
+    "caught_self_made": {
+     "B": {
+      "compare_only": [
+       80.48,
+       712
+      ],
+      "whole_pipeline": [
+       79.63,
+       712
+      ]
+     },
+     "C": {
+      "compare_only": [
+       91.04,
+       759
+      ],
+      "whole_pipeline": [
+       76.02,
+       759
+      ]
+     }
+    },
+    "confused_other_produce": [
+     0.0,
+     5170
+    ],
+    "confused_distant": [
+     1.81,
+     27718
+    ],
+    "close_shots_counted_as_same_image": [
+     4.67,
+     14720
+    ]
+   },
+   "ratio": {
+    "related_confirmed_in_leaky_train": [
+     95.32,
+     5530
+    ],
+    "only_confirmed_near_duplicate_in_leaky_train": [
+     83.7,
+     1589
+    ],
+    "related_missed_in_clean_train": [
+     19.24,
+     5530
+    ],
+    "control_in_leaky_train": [
+     41.52,
+     20116
+    ],
+    "control_in_clean_train": [
+     41.59,
+     20116
+    ],
+    "random_test_with_related": [
+     78.91,
+     67962
+    ],
+    "usable_opposite_images": [
+     87.32,
+     4063
+    ]
+   },
+   "new_clusters": {
+    "n_clusters": 10420,
+    "largest": 737,
+    "two_label_clusters": 31,
+    "images_in_two_label_clusters": 935
+   },
+   "gain": {
+    "all_items": {
+     "common": {
+      "AVG4": [
+       0.6375,
+       0.3887,
+       0.8974
+      ],
+      "DINOv2 frozen": [
+       0.3761,
+       0.0916,
+       0.6826
+      ],
+      "DINOv2 finetune": [
+       0.6321,
+       0.2987,
+       0.9806
+      ],
+      "ResNet18 frozen": [
+       0.8505,
+       0.4218,
+       1.3139
+      ],
+      "ResNet18 finetune": [
+       0.6912,
+       0.0621,
+       1.3705
+      ],
+      "ResNet18 full_network": [
+       0.7484,
+       0.2351,
+       1.3699
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.2186,
+       0.8038,
+       1.6523
+      ],
+      "DINOv2 frozen": [
+       0.6027,
+       0.0351,
+       1.212
+      ],
+      "DINOv2 finetune": [
+       1.3698,
+       0.799,
+       2.0263
+      ],
+      "ResNet18 frozen": [
+       1.3314,
+       0.6188,
+       2.1072
+      ],
+      "ResNet18 finetune": [
+       1.5706,
+       0.7988,
+       2.4213
+      ],
+      "ResNet18 full_network": [
+       1.4406,
+       0.6757,
+       2.3
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1653,
+       -0.0814,
+       0.4308
+      ],
+      "DINOv2 frozen": [
+       0.1964,
+       -0.0839,
+       0.4793
+      ],
+      "DINOv2 finetune": [
+       0.0365,
+       -0.2837,
+       0.3669
+      ],
+      "ResNet18 frozen": [
+       0.4527,
+       -0.0053,
+       0.9227
+      ],
+      "ResNet18 finetune": [
+       -0.0242,
+       -0.7606,
+       0.7689
+      ],
+      "ResNet18 full_network": [
+       0.2009,
+       -0.4032,
+       0.8983
+      ]
+     }
+    },
+    "none_missed": {
+     "common": {
+      "AVG4": [
+       0.8331,
+       0.5246,
+       1.1604
+      ],
+      "DINOv2 frozen": [
+       0.4986,
+       0.1197,
+       0.8997
+      ],
+      "DINOv2 finetune": [
+       0.8801,
+       0.4283,
+       1.3616
+      ],
+      "ResNet18 frozen": [
+       1.0107,
+       0.4688,
+       1.6025
+      ],
+      "ResNet18 finetune": [
+       0.943,
+       0.1891,
+       1.7463
+      ],
+      "ResNet18 full_network": [
+       0.9594,
+       0.3251,
+       1.6892
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.4045,
+       0.9318,
+       1.9156
+      ],
+      "DINOv2 frozen": [
+       0.6809,
+       0.0248,
+       1.3954
+      ],
+      "DINOv2 finetune": [
+       1.664,
+       0.9996,
+       2.4291
+      ],
+      "ResNet18 frozen": [
+       1.3624,
+       0.5582,
+       2.2328
+      ],
+      "ResNet18 finetune": [
+       1.9106,
+       0.9864,
+       2.9311
+      ],
+      "ResNet18 full_network": [
+       1.6573,
+       0.7584,
+       2.696
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1964,
+       -0.1269,
+       0.5261
+      ],
+      "DINOv2 frozen": [
+       0.3092,
+       -0.1104,
+       0.7318
+      ],
+      "DINOv2 finetune": [
+       0.0126,
+       -0.5314,
+       0.5491
+      ],
+      "ResNet18 frozen": [
+       0.6052,
+       -0.0429,
+       1.2581
+      ],
+      "ResNet18 finetune": [
+       -0.1416,
+       -1.074,
+       0.8053
+      ],
+      "ResNet18 full_network": [
+       0.2069,
+       -0.6123,
+       1.0701
+      ]
+     }
+    },
+    "checked": {
+     "common": {
+      "AVG4": [
+       0.8087,
+       0.511,
+       1.1224
+      ],
+      "DINOv2 frozen": [
+       0.4903,
+       0.1355,
+       0.8619
+      ],
+      "DINOv2 finetune": [
+       0.759,
+       0.2964,
+       1.2333
+      ],
+      "ResNet18 frozen": [
+       1.0286,
+       0.4847,
+       1.6339
+      ],
+      "ResNet18 finetune": [
+       0.9569,
+       0.2355,
+       1.7298
+      ],
+      "ResNet18 full_network": [
+       0.9279,
+       0.2728,
+       1.6989
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.3963,
+       0.9377,
+       1.8832
+      ],
+      "DINOv2 frozen": [
+       0.6775,
+       0.0663,
+       1.345
+      ],
+      "DINOv2 finetune": [
+       1.4775,
+       0.8387,
+       2.2235
+      ],
+      "ResNet18 frozen": [
+       1.4267,
+       0.6175,
+       2.326
+      ],
+      "ResNet18 finetune": [
+       2.0035,
+       1.1132,
+       3.0283
+      ],
+      "ResNet18 full_network": [
+       1.6419,
+       0.6929,
+       2.7511
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1964,
+       -0.1269,
+       0.5261
+      ],
+      "DINOv2 frozen": [
+       0.3092,
+       -0.1104,
+       0.7318
+      ],
+      "DINOv2 finetune": [
+       0.0126,
+       -0.5314,
+       0.5491
+      ],
+      "ResNet18 frozen": [
+       0.6052,
+       -0.0429,
+       1.2581
+      ],
+      "ResNet18 finetune": [
+       -0.1416,
+       -1.074,
+       0.8053
+      ],
+      "ResNet18 full_network": [
+       0.2069,
+       -0.6123,
+       1.0701
+      ]
+     }
+    },
+    "opposite_checked": {
+     "AVG4": [
+      1.194,
+      0.7396,
+      1.7125
+     ],
+     "DINOv2 frozen": [
+      0.9999,
+      0.3425,
+      1.736
+     ],
+     "DINOv2 finetune": [
+      1.0916,
+      0.4455,
+      1.8829
+     ],
+     "ResNet18 frozen": [
+      0.9277,
+      -0.0672,
+      1.9299
+     ],
+     "ResNet18 finetune": [
+      1.7568,
+      0.8851,
+      2.7669
+     ],
+     "ResNet18 full_network": [
+      2.0727,
+      1.1795,
+      3.1374
+     ]
+    }
+   },
+   "hash_link_confirmed": {
+    "all_items": [
+     9.15,
+     79002
+    ],
+    "same_kind_same_label": [
+     12.74,
+     55484
+    ],
+    "same_kind_other_label": [
+     3.41,
+     4607
+    ],
+    "other_produce": [
+     0.03,
+     18911
+    ]
+   },
+   "three_hundred_pairs": {
+    "H|": [
+     4,
+     30
+    ],
+    "K|same_image": [
+     10,
+     10
+    ],
+    "K|distinct": [
+     0,
+     10
+    ],
+    "L|": [
+     85,
+     110
+    ],
+    "N|": [
+     5,
+     40
+    ],
+    "S|-1.00": [
+     0,
+     10
+    ],
+    "S|0.90": [
+     6,
+     25
+    ],
+    "S|0.95": [
+     15,
+     35
+    ],
+    "S|0.98": [
+     28,
+     30
+    ]
+   },
+   "conclusion": {
+    "detector_good_enough": false,
+    "caught_whole_pipeline_lowest": 76.02,
+    "train_clean": "part is left"
+   }
+  },
+  "0.88": {
+   "detector": {
+    "caught_dataset_A": {
+     "rotated_by_15": [
+      99.75,
+      785
+     ],
+     "rotated_by_30": [
+      99.36,
+      785
+     ],
+     "rotated_by_45": [
+      98.34,
+      785
+     ],
+     "rotated_by_60": [
+      98.47,
+      785
+     ],
+     "rotated_by_75": [
+      98.85,
+      785
+     ],
+     "saltandpepper": [
+      100.0,
+      785
+     ],
+     "translation": [
+      96.31,
+      785
+     ],
+     "vertical_flip": [
+      100.0,
+      785
+     ]
+    },
+    "caught_dataset_A_rotation_and_shift": [
+     98.51,
+     4710
+    ],
+    "caught_self_made": {
+     "B": {
+      "compare_only": [
+       49.16,
+       712
+      ],
+      "whole_pipeline": [
+       48.6,
+       712
+      ]
+     },
+     "C": {
+      "compare_only": [
+       56.79,
+       759
+      ],
+      "whole_pipeline": [
+       49.14,
+       759
+      ]
+     }
+    },
+    "confused_other_produce": [
+     0.0,
+     5170
+    ],
+    "confused_distant": [
+     1.31,
+     27718
+    ],
+    "close_shots_counted_as_same_image": [
+     2.7,
+     14720
+    ]
+   },
+   "ratio": {
+    "related_confirmed_in_leaky_train": [
+     91.77,
+     5530
+    ],
+    "only_confirmed_near_duplicate_in_leaky_train": [
+     71.37,
+     1589
+    ],
+    "related_missed_in_clean_train": [
+     12.68,
+     5530
+    ],
+    "control_in_leaky_train": [
+     20.37,
+     20116
+    ],
+    "control_in_clean_train": [
+     20.46,
+     20116
+    ],
+    "random_test_with_related": [
+     70.53,
+     67962
+    ],
+    "usable_opposite_images": [
+     89.98,
+     4063
+    ]
+   },
+   "new_clusters": {
+    "n_clusters": 12940,
+    "largest": 164,
+    "two_label_clusters": 22,
+    "images_in_two_label_clusters": 91
+   },
+   "gain": {
+    "all_items": {
+     "common": {
+      "AVG4": [
+       0.6375,
+       0.3887,
+       0.8974
+      ],
+      "DINOv2 frozen": [
+       0.3761,
+       0.0916,
+       0.6826
+      ],
+      "DINOv2 finetune": [
+       0.6321,
+       0.2987,
+       0.9806
+      ],
+      "ResNet18 frozen": [
+       0.8505,
+       0.4218,
+       1.3139
+      ],
+      "ResNet18 finetune": [
+       0.6912,
+       0.0621,
+       1.3705
+      ],
+      "ResNet18 full_network": [
+       0.7484,
+       0.2351,
+       1.3699
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.2186,
+       0.8038,
+       1.6523
+      ],
+      "DINOv2 frozen": [
+       0.6027,
+       0.0351,
+       1.212
+      ],
+      "DINOv2 finetune": [
+       1.3698,
+       0.799,
+       2.0263
+      ],
+      "ResNet18 frozen": [
+       1.3314,
+       0.6188,
+       2.1072
+      ],
+      "ResNet18 finetune": [
+       1.5706,
+       0.7988,
+       2.4213
+      ],
+      "ResNet18 full_network": [
+       1.4406,
+       0.6757,
+       2.3
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1653,
+       -0.0814,
+       0.4308
+      ],
+      "DINOv2 frozen": [
+       0.1964,
+       -0.0839,
+       0.4793
+      ],
+      "DINOv2 finetune": [
+       0.0365,
+       -0.2837,
+       0.3669
+      ],
+      "ResNet18 frozen": [
+       0.4527,
+       -0.0053,
+       0.9227
+      ],
+      "ResNet18 finetune": [
+       -0.0242,
+       -0.7606,
+       0.7689
+      ],
+      "ResNet18 full_network": [
+       0.2009,
+       -0.4032,
+       0.8983
+      ]
+     }
+    },
+    "none_missed": {
+     "common": {
+      "AVG4": [
+       0.73,
+       0.4637,
+       1.0095
+      ],
+      "DINOv2 frozen": [
+       0.4076,
+       0.0921,
+       0.7419
+      ],
+      "DINOv2 finetune": [
+       0.7409,
+       0.3575,
+       1.1439
+      ],
+      "ResNet18 frozen": [
+       0.9853,
+       0.5042,
+       1.5297
+      ],
+      "ResNet18 finetune": [
+       0.7863,
+       0.0893,
+       1.5338
+      ],
+      "ResNet18 full_network": [
+       0.8093,
+       0.2753,
+       1.4264
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.3592,
+       0.9115,
+       1.8371
+      ],
+      "DINOv2 frozen": [
+       0.6501,
+       0.0264,
+       1.322
+      ],
+      "DINOv2 finetune": [
+       1.5773,
+       0.9462,
+       2.3094
+      ],
+      "ResNet18 frozen": [
+       1.4243,
+       0.668,
+       2.2682
+      ],
+      "ResNet18 finetune": [
+       1.7849,
+       0.9228,
+       2.7502
+      ],
+      "ResNet18 full_network": [
+       1.5908,
+       0.7467,
+       2.5446
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1698,
+       -0.0985,
+       0.4598
+      ],
+      "DINOv2 frozen": [
+       0.1981,
+       -0.1376,
+       0.5529
+      ],
+      "DINOv2 finetune": [
+       0.0031,
+       -0.3876,
+       0.3912
+      ],
+      "ResNet18 frozen": [
+       0.5847,
+       0.0457,
+       1.1616
+      ],
+      "ResNet18 finetune": [
+       -0.1068,
+       -0.9167,
+       0.7431
+      ],
+      "ResNet18 full_network": [
+       0.1278,
+       -0.4821,
+       0.7782
+      ]
+     }
+    },
+    "checked": {
+     "common": {
+      "AVG4": [
+       0.6941,
+       0.4333,
+       0.9705
+      ],
+      "DINOv2 frozen": [
+       0.3846,
+       0.0945,
+       0.6928
+      ],
+      "DINOv2 finetune": [
+       0.6115,
+       0.2343,
+       1.0153
+      ],
+      "ResNet18 frozen": [
+       0.9898,
+       0.5134,
+       1.5391
+      ],
+      "ResNet18 finetune": [
+       0.7902,
+       0.1217,
+       1.5397
+      ],
+      "ResNet18 full_network": [
+       0.7864,
+       0.232,
+       1.4472
+      ]
+     },
+     "related": {
+      "AVG4": [
+       1.3534,
+       0.9116,
+       1.8277
+      ],
+      "DINOv2 frozen": [
+       0.6303,
+       0.0637,
+       1.2618
+      ],
+      "DINOv2 finetune": [
+       1.3802,
+       0.7611,
+       2.1135
+      ],
+      "ResNet18 frozen": [
+       1.4908,
+       0.6986,
+       2.4145
+      ],
+      "ResNet18 finetune": [
+       1.9125,
+       1.0858,
+       2.8759
+      ],
+      "ResNet18 full_network": [
+       1.6316,
+       0.7004,
+       2.6993
+      ]
+     },
+     "control": {
+      "AVG4": [
+       0.1698,
+       -0.0985,
+       0.4598
+      ],
+      "DINOv2 frozen": [
+       0.1981,
+       -0.1376,
+       0.5529
+      ],
+      "DINOv2 finetune": [
+       0.0031,
+       -0.3876,
+       0.3912
+      ],
+      "ResNet18 frozen": [
+       0.5847,
+       0.0457,
+       1.1616
+      ],
+      "ResNet18 finetune": [
+       -0.1068,
+       -0.9167,
+       0.7431
+      ],
+      "ResNet18 full_network": [
+       0.1278,
+       -0.4821,
+       0.7782
+      ]
+     }
+    },
+    "opposite_checked": {
+     "AVG4": [
+      1.2092,
+      0.7557,
+      1.71
+     ],
+     "DINOv2 frozen": [
+      0.9985,
+      0.3691,
+      1.6974
+     ],
+     "DINOv2 finetune": [
+      1.089,
+      0.469,
+      1.8526
+     ],
+     "ResNet18 frozen": [
+      0.9873,
+      -0.0246,
+      1.9745
+     ],
+     "ResNet18 finetune": [
+      1.7618,
+      0.8994,
+      2.7527
+     ],
+     "ResNet18 full_network": [
+      1.9894,
+      1.1185,
+      3.0353
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "package_hash_f": "afe8f291c8e58f84",
+ "image_list_hash": "3052163593d522b2b60f9b60c7b982026f8d3aa9f16fa44428a234f9c894af2c",
+ "n_pairs": 55813,
+ "pairs_by_score": {
+  "from_0.8": 17742,
+  "0.5_upto_0.8": 23071,
+  "0.3_upto_0.5": 5000,
+  "below_0.3": 10000
+ },
+ "candidates_sample": {
+  "1_same_original": 97158,
+  "2_hash_and_detector": 3604,
+  "3_missed_by_hash": 3984,
+  "4_consecutive_shots": 34,
+  "5_joined_wrongly_by_hash": 17522,
+  "6_suspect": 21331
+ }
+}

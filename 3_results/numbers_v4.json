@@ -1,0 +1,77 @@
+{
+ "A": {
+  "per_file": {
+   "file": 27198,
+   "image": 13599,
+   "byte_identical": 88.85,
+   "related": 100.0,
+   "sd": 0.0
+  },
+  "drop_byte_identical": {
+   "file": 13599,
+   "image": 13599,
+   "byte_identical": 0.0,
+   "related": 100.0,
+   "sd": 0.0
+  }
+ },
+ "B": {
+  "per_file": {
+   "file": 30357,
+   "image": 23070,
+   "byte_identical": 36.07,
+   "related": 96.4,
+   "sd": 0.22
+  },
+  "drop_byte_identical": {
+   "file": 23070,
+   "image": 23070,
+   "byte_identical": 0.0,
+   "related": 92.75,
+   "sd": 0.33
+  }
+ },
+ "C": {
+  "per_file": {
+   "file": 11995,
+   "image": 11766,
+   "byte_identical": 3.01,
+   "related": 25.21,
+   "sd": 0.7
+  },
+  "drop_byte_identical": {
+   "file": 11766,
+   "image": 11766,
+   "byte_identical": 0.0,
+   "related": 23.14,
+   "sd": 0.71
+  }
+ },
+ "ABC": {
+  "per_file": {
+   "file": 69550,
+   "image": 33981,
+   "byte_identical": 68.0,
+   "related": 83.67,
+   "sd": 0.26
+  },
+  "drop_byte_identical": {
+   "file": 33981,
+   "image": 33981,
+   "byte_identical": 0.0,
+   "related": 69.79,
+   "sd": 0.44
+  }
+ },
+ "common_images": {
+  "sriramr|sriramr": 13599,
+  "sriramr|swoyam2609": 13599,
+  "sriramr|muhriddin": 855,
+  "swoyam2609|sriramr": 13599,
+  "swoyam2609|swoyam2609": 23070,
+  "swoyam2609|muhriddin": 855,
+  "muhriddin|sriramr": 855,
+  "muhriddin|swoyam2609": 855,
+  "muhriddin|muhriddin": 11766
+ }
+}

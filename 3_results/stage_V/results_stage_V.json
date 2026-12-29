@@ -1,0 +1,450 @@
+{
+ "note": "By the plan of stage V. Macro-F1 points, [estimate, lower, upper limit of the 95% interval]. All networks are computed on exactly these splits.",
+ "split_way": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_classes_in_f1": 22,
+ "ratio_test_train": 0.3015,
+ "CONCLUSION": "the score of the vision transformer is raised as well",
+ "DeiT-S/16": {
+  "score_with_and_without": [
+   97.313,
+   95.808
+  ],
+  "score_on_related_images": [
+   99.717,
+   96.676
+  ],
+  "gain": {
+   "gap": [
+    1.5056,
+    1.0701,
+    2.0241
+   ],
+   "p": 0.0002,
+   "t_corrected": [
+    1.5056,
+    1.1967,
+    1.8145
+   ],
+   "by_pair": [
+    1.626,
+    1.393,
+    1.367,
+    1.423,
+    1.719
+   ]
+  },
+  "gain_on_related_images": [
+   3.0412,
+   2.0858,
+   4.3405
+  ],
+  "pooled_to_freshness": {
+   "score": [
+    98.909,
+    98.186
+   ],
+   "gain": [
+    0.7229,
+    0.464,
+    1.0241
+   ]
+  },
+  "control_train1_minus_train2": [
+   0.6125,
+   -0.7037,
+   2.2148
+  ],
+  "only_same_name": [
+   0.6379,
+   0.3297,
+   1.0382
+  ],
+  "percent_errors_removed": {
+   "removed": [
+    95.4887,
+    89.1892,
+    100.0
+   ],
+   "errors_when_seen": 0.097,
+   "errors_when_unseen": 2.147
+  },
+  "ordinary_score_paired": {
+   "per_image_test": 98.242,
+   "delete_images_with_related": 92.52,
+   "clean": 95.808,
+   "total_difference": 2.434,
+   "drop_on_deletion": 5.722
+  }
+ },
+ "ResNet18": {
+  "score_with_and_without": [
+   96.508,
+   94.641
+  ],
+  "score_on_related_images": [
+   99.027,
+   95.734
+  ],
+  "gain": {
+   "gap": [
+    1.8664,
+    1.3574,
+    2.4603
+   ],
+   "p": 0.0002,
+   "t_corrected": [
+    1.8664,
+    1.3913,
+    2.3416
+   ],
+   "by_pair": [
+    2.263,
+    1.834,
+    1.86,
+    1.611,
+    1.765
+   ]
+  },
+  "gain_on_related_images": [
+   3.2927,
+   2.2699,
+   4.4641
+  ],
+  "pooled_to_freshness": {
+   "score": [
+    98.68,
+    97.816
+   ],
+   "gain": [
+    0.8637,
+    0.5308,
+    1.2336
+   ]
+  },
+  "control_train1_minus_train2": [
+   -0.5404,
+   -2.1225,
+   0.9036
+  ],
+  "only_same_name": [
+   0.7699,
+   0.4356,
+   1.1664
+  ],
+  "percent_errors_removed": {
+   "removed": [
+    86.0963,
+    75.6405,
+    94.3399
+   ],
+   "errors_when_seen": 0.42,
+   "errors_when_unseen": 3.019
+  },
+  "ordinary_score_paired": {
+   "per_image_test": 97.733,
+   "delete_images_with_related": 91.621,
+   "clean": 94.641,
+   "total_difference": 3.091,
+   "drop_on_deletion": 6.111
+  }
+ },
+ "ConvNeXt-Tiny": {
+  "score_with_and_without": [
+   97.639,
+   96.442
+  ],
+  "score_on_related_images": [
+   99.501,
+   97.309
+  ],
+  "gain": {
+   "gap": [
+    1.1973,
+    0.7943,
+    1.6943
+   ],
+   "p": 0.0002,
+   "t_corrected": [
+    1.1973,
+    0.8531,
+    1.5414
+   ],
+   "by_pair": [
+    1.293,
+    1.456,
+    1.03,
+    1.08,
+    1.128
+   ]
+  },
+  "gain_on_related_images": [
+   2.1917,
+   1.4673,
+   3.1659
+  ],
+  "pooled_to_freshness": {
+   "score": [
+    98.968,
+    98.32
+   ],
+   "gain": [
+    0.6482,
+    0.3768,
+    0.9615
+   ]
+  },
+  "control_train1_minus_train2": [
+   -0.2265,
+   -2.2005,
+   1.2426
+  ],
+  "only_same_name": [
+   0.4662,
+   0.2003,
+   0.8208
+  ],
+  "percent_errors_removed": {
+   "removed": [
+    90.991,
+    79.6296,
+    98.5719
+   ],
+   "errors_when_seen": 0.161,
+   "errors_when_unseen": 1.792
+  },
+  "ordinary_score_paired": {
+   "per_image_test": 98.465,
+   "delete_images_with_related": 94.181,
+   "clean": 96.442,
+   "total_difference": 2.023,
+   "drop_on_deletion": 4.284
+  }
+ },
+ "MobileNetV2": {
+  "score_with_and_without": [
+   96.471,
+   94.476
+  ],
+  "score_on_related_images": [
+   98.831,
+   95.15
+  ],
+  "gain": {
+   "gap": [
+    1.9953,
+    1.4648,
+    2.6281
+   ],
+   "p": 0.0002,
+   "t_corrected": [
+    1.9953,
+    1.3897,
+    2.6009
+   ],
+   "by_pair": [
+    1.968,
+    2.268,
+    1.613,
+    1.791,
+    2.336
+   ]
+  },
+  "gain_on_related_images": [
+   3.6815,
+   2.6,
+   5.0141
+  ],
+  "pooled_to_freshness": {
+   "score": [
+    98.629,
+    97.75
+   ],
+   "gain": [
+    0.8787,
+    0.5741,
+    1.2296
+   ]
+  },
+  "control_train1_minus_train2": [
+   0.1278,
+   -1.1084,
+   1.4405
+  ],
+  "only_same_name": [
+   0.9177,
+   0.5371,
+   1.3674
+  ],
+  "percent_errors_removed": {
+   "removed": [
+    82.8431,
+    74.5452,
+    90.0
+   ],
+   "errors_when_seen": 0.565,
+   "errors_when_unseen": 3.294
+  },
+  "ordinary_score_paired": {
+   "per_image_test": 97.768,
+   "delete_images_with_related": 91.829,
+   "clean": 94.476,
+   "total_difference": 3.292,
+   "drop_on_deletion": 5.939
+  }
+ },
+ "diff_of_gains_[dev,t_below,t_above]": {
+  "DeiT-S/16 minus ResNet18": {
+   "t": [
+    -0.3608,
+    -0.8308,
+    0.1092
+   ],
+   "each_split": [
+    -0.637,
+    -0.441,
+    -0.492,
+    -0.188,
+    -0.046
+   ]
+  },
+  "DeiT-S/16 minus ConvNeXt-Tiny": {
+   "t": [
+    0.3083,
+    -0.153,
+    0.7697
+   ],
+   "each_split": [
+    0.333,
+    -0.063,
+    0.338,
+    0.343,
+    0.591
+   ]
+  },
+  "DeiT-S/16 minus MobileNetV2": {
+   "t": [
+    -0.4897,
+    -0.9921,
+    0.0127
+   ],
+   "each_split": [
+    -0.342,
+    -0.875,
+    -0.245,
+    -0.369,
+    -0.617
+   ]
+  }
+ },
+ "rank": {
+  "DeiT-S/16 minus ResNet18": {
+   "with_relatives": [
+    0.806,
+    5
+   ],
+   "without_any": [
+    1.166,
+    5
+   ]
+  },
+  "DeiT-S/16 minus ConvNeXt-Tiny": {
+   "with_relatives": [
+    -0.326,
+    0
+   ],
+   "without_any": [
+    -0.634,
+    0
+   ]
+  },
+  "DeiT-S/16 minus MobileNetV2": {
+   "with_relatives": [
+    0.842,
+    5
+   ],
+   "without_any": [
+    1.332,
+    5
+   ]
+  }
+ },
+ "run": [
+  {
+   "pair": 0,
+   "train": 1,
+   "minute": 19.118333333333332,
+   "loss": 0.002817485515239725,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 0,
+   "train": 2,
+   "minute": 17.726666666666667,
+   "loss": 0.0031018863220417083,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 1,
+   "train": 1,
+   "minute": 17.675,
+   "loss": 0.0024594123062569987,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 1,
+   "train": 2,
+   "minute": 19.08,
+   "loss": 0.0021701241718235084,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 2,
+   "train": 1,
+   "minute": 17.618333333333332,
+   "loss": 0.0037131369363313936,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 2,
+   "train": 2,
+   "minute": 19.075,
+   "loss": 0.0029237849580990094,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 3,
+   "train": 1,
+   "minute": 17.745,
+   "loss": 0.002331835728111875,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 3,
+   "train": 2,
+   "minute": 19.198333333333334,
+   "loss": 0.003474564177347096,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 4,
+   "train": 1,
+   "minute": 17.696666666666665,
+   "loss": 0.001791725908667472,
+   "machine": "Tesla T4"
+  },
+  {
+   "pair": 4,
+   "train": 2,
+   "minute": 18.948333333333334,
+   "loss": 0.0024261011388863694,
+   "machine": "Tesla T4"
+  }
+ ],
+ "mean_ResNet18_ConvNeXt_same_split": 1.532
+}

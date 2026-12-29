@@ -1,0 +1,171 @@
+{
+ "person": {
+  "person_1": {
+   "right_freshness_out_of_40_controls": 39,
+   "right_produce_out_of_40_controls": 34,
+   "passed": true,
+   "label_seen": false,
+   "median_seconds": 5.1,
+   "unsure_freshness": 1
+  },
+  "person_2": {
+   "right_freshness_out_of_40_controls": 36,
+   "right_produce_out_of_40_controls": 33,
+   "passed": true,
+   "label_seen": false,
+   "median_seconds": 5.1,
+   "unsure_freshness": 3
+  }
+ },
+ "n_viewers_ok": 2,
+ "agreement_freshness": {
+  "ratio_%": 87.0,
+  "kappa": 0.749
+ },
+ "label": {
+  "always_wrong": {
+   "n_images": 83,
+   "wrong_freshness": 16,
+   "wrong_produce_kind": 3,
+   "wrong_label": 19,
+   "right_label": 46,
+   "unclear": 18
+  },
+  "control": {
+   "n_images": 40,
+   "wrong_freshness": 0,
+   "wrong_produce_kind": 1,
+   "wrong_label": 1,
+   "right_label": 29,
+   "unclear": 10
+  }
+ },
+ "the_image_wrong_label": [
+  {
+   "code": "N032",
+   "group": "always_wrong",
+   "original_label": "Tomato/Rotten",
+   "viewer": "Tomato/Fresh"
+  },
+  {
+   "code": "N045",
+   "group": "always_wrong",
+   "original_label": "Orange/Rotten",
+   "viewer": "Orange/Fresh"
+  },
+  {
+   "code": "N047",
+   "group": "always_wrong",
+   "original_label": "Potato/Rotten",
+   "viewer": "Potato/Fresh"
+  },
+  {
+   "code": "N048",
+   "group": "always_wrong",
+   "original_label": "Okra/Rotten",
+   "viewer": "Okra/Fresh"
+  },
+  {
+   "code": "N053",
+   "group": "always_wrong",
+   "original_label": "Cucumber/Rotten",
+   "viewer": "Cucumber/Fresh"
+  },
+  {
+   "code": "N056",
+   "group": "always_wrong",
+   "original_label": "Potato/Rotten",
+   "viewer": "Potato/Fresh"
+  },
+  {
+   "code": "N059",
+   "group": "always_wrong",
+   "original_label": "Potato/Rotten",
+   "viewer": "Potato/Fresh"
+  },
+  {
+   "code": "N063",
+   "group": "always_wrong",
+   "original_label": "Okra/Rotten",
+   "viewer": "Okra/Fresh"
+  },
+  {
+   "code": "N065",
+   "group": "always_wrong",
+   "original_label": "Orange/Rotten",
+   "viewer": "Orange/Fresh"
+  },
+  {
+   "code": "N070",
+   "group": "always_wrong",
+   "original_label": "BellPepper/Rotten",
+   "viewer": "Cucumber/Rotten"
+  },
+  {
+   "code": "N074",
+   "group": "always_wrong",
+   "original_label": "Potato/Rotten",
+   "viewer": "Mango/Rotten"
+  },
+  {
+   "code": "N078",
+   "group": "always_wrong",
+   "original_label": "Cucumber/Rotten",
+   "viewer": "Cucumber/Fresh"
+  },
+  {
+   "code": "N079",
+   "group": "control",
+   "original_label": "Tomato/Rotten",
+   "viewer": "BellPepper/Rotten"
+  },
+  {
+   "code": "N080",
+   "group": "always_wrong",
+   "original_label": "Okra/Rotten",
+   "viewer": "Okra/Fresh"
+  },
+  {
+   "code": "N081",
+   "group": "always_wrong",
+   "original_label": "Okra/Rotten",
+   "viewer": "Okra/Fresh"
+  },
+  {
+   "code": "N091",
+   "group": "always_wrong",
+   "original_label": "Potato/Rotten",
+   "viewer": "Potato/Fresh"
+  },
+  {
+   "code": "N093",
+   "group": "always_wrong",
+   "original_label": "Okra/Rotten",
+   "viewer": "BellPepper/Rotten"
+  },
+  {
+   "code": "N096",
+   "group": "always_wrong",
+   "original_label": "Potato/Rotten",
+   "viewer": "Potato/Fresh"
+  },
+  {
+   "code": "N108",
+   "group": "always_wrong",
+   "original_label": "Okra/Rotten",
+   "viewer": "Okra/Fresh"
+  },
+  {
+   "code": "N110",
+   "group": "always_wrong",
+   "original_label": "Orange/Rotten",
+   "viewer": "Orange/Fresh"
+  }
+ ],
+ "gain_24_classes": {
+  "inside_paper": 1.723,
+  "drop_wrong_label_images": 1.567,
+  "correct_labels_then_rescore": 1.424,
+  "drop_every_run_of_83_images": 1.155
+ }
+}

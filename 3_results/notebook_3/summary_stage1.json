@@ -1,0 +1,400 @@
+{
+ "version": {
+  "python": "3.13.18",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "pillow": "13.0.0"
+ },
+ "n_files": {
+  "swoyam2609": 30357,
+  "sriramr": 27198,
+  "muhriddin": 12000
+ },
+ "n_images_each_dataset": {
+  "muhriddin": 11768,
+  "sriramr": 13599,
+  "swoyam2609": 23070
+ },
+ "union_distinct_images": 33983,
+ "images_with_two_labels": [
+  "503d881f7cf8488e6681a51ea340ce70c0db15004ec023ebf6ba9846c0effc7a",
+  "9d5754372d08d38115fcf99fe1ef0ff945e6c02c0db86cc6cb10221fbbe92d6d"
+ ],
+ "unreadable_images": [],
+ "threshold": [
+  5,
+  8
+ ],
+ "n_images": 33981,
+ "n_clusters": 12530,
+ "largest_cluster": 1307,
+ "split": {
+  "abc": [
+   {
+    "pair": 0,
+    "repeat": 0,
+    "part": 0,
+    "random_test": 6807,
+    "train_per_side": 23328,
+    "leaky_train_clusters": 9880,
+    "clean_train_clusters": 9880,
+    "random_test_clusters": 3815,
+    "related_clusters": 1678,
+    "too_big_clusters": 27,
+    "multi_group_clusters": 40,
+    "scored_related": 553,
+    "scored_control": 2097
+   },
+   {
+    "pair": 1,
+    "repeat": 0,
+    "part": 1,
+    "random_test": 6800,
+    "train_per_side": 23549,
+    "leaky_train_clusters": 10006,
+    "clean_train_clusters": 10006,
+    "random_test_clusters": 3696,
+    "related_clusters": 1683,
+    "too_big_clusters": 27,
+    "multi_group_clusters": 43,
+    "scored_related": 554,
+    "scored_control": 1970
+   },
+   {
+    "pair": 2,
+    "repeat": 0,
+    "part": 2,
+    "random_test": 6795,
+    "train_per_side": 23408,
+    "leaky_train_clusters": 9962,
+    "clean_train_clusters": 9962,
+    "random_test_clusters": 3734,
+    "related_clusters": 1674,
+    "too_big_clusters": 28,
+    "multi_group_clusters": 42,
+    "scored_related": 549,
+    "scored_control": 2018
+   },
+   {
+    "pair": 3,
+    "repeat": 0,
+    "part": 3,
+    "random_test": 6790,
+    "train_per_side": 23372,
+    "leaky_train_clusters": 9985,
+    "clean_train_clusters": 9985,
+    "random_test_clusters": 3718,
+    "related_clusters": 1678,
+    "too_big_clusters": 28,
+    "multi_group_clusters": 48,
+    "scored_related": 552,
+    "scored_control": 1992
+   },
+   {
+    "pair": 4,
+    "repeat": 0,
+    "part": 4,
+    "random_test": 6789,
+    "train_per_side": 23642,
+    "leaky_train_clusters": 9994,
+    "clean_train_clusters": 9994,
+    "random_test_clusters": 3709,
+    "related_clusters": 1681,
+    "too_big_clusters": 28,
+    "multi_group_clusters": 44,
+    "scored_related": 551,
+    "scored_control": 1984
+   },
+   {
+    "pair": 5,
+    "repeat": 1,
+    "part": 0,
+    "random_test": 6807,
+    "train_per_side": 23437,
+    "leaky_train_clusters": 9909,
+    "clean_train_clusters": 9909,
+    "random_test_clusters": 3799,
+    "related_clusters": 1691,
+    "too_big_clusters": 28,
+    "multi_group_clusters": 44,
+    "scored_related": 556,
+    "scored_control": 2064
+   },
+   {
+    "pair": 6,
+    "repeat": 1,
+    "part": 1,
+    "random_test": 6800,
+    "train_per_side": 23427,
+    "leaky_train_clusters": 9921,
+    "clean_train_clusters": 9921,
+    "random_test_clusters": 3781,
+    "related_clusters": 1688,
+    "too_big_clusters": 25,
+    "multi_group_clusters": 40,
+    "scored_related": 555,
+    "scored_control": 2053
+   },
+   {
+    "pair": 7,
+    "repeat": 1,
+    "part": 2,
+    "random_test": 6795,
+    "train_per_side": 23499,
+    "leaky_train_clusters": 9954,
+    "clean_train_clusters": 9954,
+    "random_test_clusters": 3733,
+    "related_clusters": 1664,
+    "too_big_clusters": 29,
+    "multi_group_clusters": 41,
+    "scored_related": 547,
+    "scored_control": 2028
+   },
+   {
+    "pair": 8,
+    "repeat": 1,
+    "part": 3,
+    "random_test": 6790,
+    "train_per_side": 23337,
+    "leaky_train_clusters": 10022,
+    "clean_train_clusters": 10022,
+    "random_test_clusters": 3693,
+    "related_clusters": 1703,
+    "too_big_clusters": 27,
+    "multi_group_clusters": 40,
+    "scored_related": 558,
+    "scored_control": 1950
+   },
+   {
+    "pair": 9,
+    "repeat": 1,
+    "part": 4,
+    "random_test": 6789,
+    "train_per_side": 23349,
+    "leaky_train_clusters": 10015,
+    "clean_train_clusters": 10015,
+    "random_test_clusters": 3694,
+    "related_clusters": 1690,
+    "too_big_clusters": 27,
+    "multi_group_clusters": 44,
+    "scored_related": 555,
+    "scored_control": 1960
+   }
+  ],
+  "A": [
+   {
+    "part": 0,
+    "test_shots": 163,
+    "train_shots_per_side": 930,
+    "close_shots_within_other_shot": 245,
+    "train_images_per_side": 8207
+   },
+   {
+    "part": 1,
+    "test_shots": 163,
+    "train_shots_per_side": 935,
+    "close_shots_within_other_shot": 244,
+    "train_images_per_side": 8252
+   },
+   {
+    "part": 2,
+    "test_shots": 160,
+    "train_shots_per_side": 953,
+    "close_shots_within_other_shot": 232,
+    "train_images_per_side": 8417
+   },
+   {
+    "part": 3,
+    "test_shots": 160,
+    "train_shots_per_side": 918,
+    "close_shots_within_other_shot": 256,
+    "train_images_per_side": 8102
+   },
+   {
+    "part": 4,
+    "test_shots": 150,
+    "train_shots_per_side": 994,
+    "close_shots_within_other_shot": 246,
+    "train_images_per_side": 8796
+   },
+   {
+    "part": 5,
+    "test_shots": 150,
+    "train_shots_per_side": 1022,
+    "close_shots_within_other_shot": 209,
+    "train_images_per_side": 9048
+   },
+   {
+    "part": 6,
+    "test_shots": 145,
+    "train_shots_per_side": 963,
+    "close_shots_within_other_shot": 252,
+    "train_images_per_side": 8522
+   },
+   {
+    "part": 7,
+    "test_shots": 140,
+    "train_shots_per_side": 1004,
+    "close_shots_within_other_shot": 231,
+    "train_images_per_side": 8896
+   },
+   {
+    "part": 8,
+    "test_shots": 140,
+    "train_shots_per_side": 1008,
+    "close_shots_within_other_shot": 230,
+    "train_images_per_side": 8932
+   },
+   {
+    "part": 9,
+    "test_shots": 140,
+    "train_shots_per_side": 986,
+    "close_shots_within_other_shot": 236,
+    "train_images_per_side": 8734
+   }
+  ]
+ },
+ "checked": [
+  "no image is repeated within a training set",
+  "part 1: both training sets have the same number of images in every group (kind, label)",
+  "part 1: both training sets have the same number of clusters in every group",
+  "part 1: training images are not in the random test set; scored images are",
+  "part 1: the clean training set has no image of the same cluster as a scored image",
+  "part 1: in the leaky training set exactly the images of the related group have an image of the same cluster, those of the control group do not",
+  "part 1: only one image per cluster is scored",
+  "part 2: the three training sets have the same number of images in every group",
+  "part 2: the three training sets have the same number of shots",
+  "part 2: the training set 'copies' has another version of every test image, but not the image itself",
+  "part 2: the training set 'other_shot' has no version of a test image",
+  "part 2: the training set 'distant' is more than 60 seconds away from every test image of the same kind and shares no cluster",
+  "part 2: every shot of dataset A is tested exactly once"
+ ],
+ "scored_by_group": {
+  "Apple/Fresh": {
+   "False": 750,
+   "True": 654
+  },
+  "Apple/Rotten": {
+   "False": 224,
+   "True": 889
+  },
+  "Banana/Fresh": {
+   "False": 1206,
+   "True": 506
+  },
+  "Banana/Rotten": {
+   "False": 679,
+   "True": 775
+  },
+  "BellPepper/Fresh": {
+   "False": 871,
+   "True": 144
+  },
+  "BellPepper/Rotten": {
+   "False": 904,
+   "True": 67
+  },
+  "BitterGourd/Rotten": {
+   "False": 0,
+   "True": 8
+  },
+  "Carrot/Fresh": {
+   "False": 749,
+   "True": 132
+  },
+  "Carrot/Rotten": {
+   "False": 751,
+   "True": 75
+  },
+  "Cucumber/Fresh": {
+   "False": 625,
+   "True": 246
+  },
+  "Cucumber/Rotten": {
+   "False": 766,
+   "True": 117
+  },
+  "Mango/Fresh": {
+   "False": 1197,
+   "True": 3
+  },
+  "Mango/Rotten": {
+   "False": 1027,
+   "True": 46
+  },
+  "Okra/Fresh": {
+   "False": 345,
+   "True": 60
+  },
+  "Okra/Rotten": {
+   "False": 48,
+   "True": 69
+  },
+  "Orange/Fresh": {
+   "False": 1099,
+   "True": 571
+  },
+  "Orange/Rotten": {
+   "False": 647,
+   "True": 581
+  },
+  "Potato/Fresh": {
+   "False": 1374,
+   "True": 45
+  },
+  "Potato/Rotten": {
+   "False": 1407,
+   "True": 168
+  },
+  "Strawberry/Fresh": {
+   "False": 1031,
+   "True": 8
+  },
+  "Strawberry/Rotten": {
+   "False": 1046,
+   "True": 43
+  },
+  "Tomato/Fresh": {
+   "False": 1904,
+   "True": 123
+  },
+  "Tomato/Rotten": {
+   "False": 1466,
+   "True": 200
+  }
+ },
+ "by_dataset": {
+  "sriramr+swoyam2609": 12744,
+  "muhriddin": 10911,
+  "swoyam2609": 9471,
+  "sriramr+swoyam2609+muhriddin": 855
+ },
+ "by_group": {
+  "Apple/Fresh": 2636,
+  "Apple/Rotten": 3250,
+  "Banana/Fresh": 2585,
+  "Banana/Rotten": 3107,
+  "BellPepper/Fresh": 1590,
+  "BellPepper/Rotten": 1448,
+  "BitterGourd/Fresh": 327,
+  "BitterGourd/Rotten": 357,
+  "Carrot/Fresh": 608,
+  "Carrot/Rotten": 506,
+  "Cucumber/Fresh": 1087,
+  "Cucumber/Rotten": 997,
+  "Mango/Fresh": 605,
+  "Mango/Rotten": 593,
+  "Okra/Fresh": 635,
+  "Okra/Rotten": 338,
+  "Orange/Fresh": 2426,
+  "Orange/Rotten": 2331,
+  "Potato/Fresh": 1146,
+  "Potato/Rotten": 1366,
+  "Strawberry/Fresh": 603,
+  "Strawberry/Rotten": 596,
+  "Tomato/Fresh": 2459,
+  "Tomato/Rotten": 2385
+ },
+ "package_hash": "bd1ea6036a60c50c",
+ "secs": 667
+}

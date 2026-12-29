@@ -1,0 +1,18 @@
+{
+ "plan_hash": "52a7713c18c8d425",
+ "package_hash": "bd1ea6036a60c50c",
+ "source_hash": "a0d6bfb06a3d0ab4",
+ "n_images": 33981,
+ "n_pairs": 373843,
+ "dropped_out_of_time": 0,
+ "threshold": {
+  "score": 0.92,
+  "score_strict": 0.9349,
+  "n_pairs_reaching_threshold": {
+   "other_kind": 4783,
+   "distant": 25377
+  }
+ },
+ "n_gpu": 2,
+ "minute": 110.9
+}

@@ -1,0 +1,66 @@
+{
+ "1_data/PLAN_LABEL_CHECK.md": {
+  "translated": "d21a631988aa531d",
+  "original": "6df1858aef6e8233"
+ },
+ "1_data/PLAN_PAIR_REVIEW.md": {
+  "translated": "e9ec6667f90034a7",
+  "original": "c83f81c2015c384b"
+ },
+ "1_data/PLAN_STAGE_1.md": {
+  "translated": "cceeadae66bc68af",
+  "original": "148808e5909569fb"
+ },
+ "1_data/PLAN_STAGE_CD.md": {
+  "translated": "d8609047fb37181f",
+  "original": "3dc0741344d72c89"
+ },
+ "1_data/PLAN_STAGE_E.md": {
+  "translated": "a7755c054a99deef",
+  "original": "52a7713c18c8d425"
+ },
+ "1_data/PLAN_STAGE_F.md": {
+  "translated": "cb4197f5b59c459e",
+  "original": "a5d1e9342a8bae94"
+ },
+ "1_data/PLAN_STAGE_G.md": {
+  "translated": "2a3b688d7b932cce",
+  "original": "3d6fa0fd7ba32da6"
+ },
+ "1_data/PLAN_STAGE_H.md": {
+  "translated": "a9f8082ec638d1ba",
+  "original": "030b0a1905b03bd2"
+ },
+ "1_data/PLAN_STAGE_V.md": {
+  "translated": "b766c2c733585784",
+  "original": "d36dc904028169f3"
+ },
+ "1_data/label_check_list.csv": {
+  "translated": "3f74dca650f9937e",
+  "original": "d961996d5a22f422"
+ },
+ "2_kaggle/source_code/dg37_detector.py": {
+  "translated": "53b9b9b0bd443c76",
+  "original": "a0d6bfb06a3d0ab4"
+ },
+ "2_kaggle/source_code/dg37_stage_F.py": {
+  "translated": "39e0dc17664de887",
+  "original": "6031de35ec6b3b37"
+ },
+ "2_kaggle/source_code/dg37_stage_G.py": {
+  "translated": "5326744b86c6bc77",
+  "original": "ce6493bbbb354c97"
+ },
+ "2_kaggle/source_code/dg37_stage_H.py": {
+  "translated": "a153db9d95705f79",
+  "original": "66b90595646b7801"
+ },
+ "2_kaggle/source_code/dg37_stage_V.py": {
+  "translated": "982aa8617f2c0985",
+  "original": "4c73ac4e39544bfe"
+ },
+ "2_kaggle/source_code/dg37_stage_cd.py": {
+  "translated": "aec62ba02e30e95d",
+  "original": "7778beb2a1ae73e8"
+ }
+}

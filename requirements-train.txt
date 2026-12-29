@@ -1,0 +1,11 @@
+# Training was run on Kaggle (Tesla T4, PyTorch 2.11). These packages are preinstalled there.
+torch>=2.11
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+opencv-python
+timm
+kagglehub

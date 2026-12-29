@@ -1,0 +1,1255 @@
+{
+ "note": "Exploratory, written after all results were known. 95% interval: resamples the clusters (jointly for the ten splits) and the splits.",
+ "experiment_1": {
+  "name": {
+   "four_configs": {
+    "scored_run": 3941,
+    "cluster": 1318,
+    "right_with_%": 98.79,
+    "right_without_%": 97.7,
+    "gain_points_%": [
+     1.094,
+     0.696,
+     1.549
+    ],
+    "errors_removed_%": [
+     47.514,
+     35.884,
+     57.778
+    ],
+    "n_errors_without_any": [
+     63,
+     41,
+     195,
+     63
+    ],
+    "n_errors_having": [
+     38,
+     2,
+     141,
+     9
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 3941,
+    "cluster": 1318,
+    "right_with_%": 99.57,
+    "right_without_%": 98.49,
+    "gain_points_%": [
+     1.075,
+     0.223,
+     2.044
+    ],
+    "errors_removed_%": [
+     71.186,
+     25.519,
+     92.308
+    ],
+    "n_errors_without_any": [
+     59
+    ],
+    "n_errors_having": [
+     17
+    ]
+   },
+   "dataset_%": {
+    "A": 96.7,
+    "B": 3.3,
+    "C": 0.0
+   }
+  },
+  "sscd": {
+   "four_configs": {
+    "scored_run": 1435,
+    "cluster": 829,
+    "right_with_%": 96.94,
+    "right_without_%": 95.57,
+    "gain_points_%": [
+     1.369,
+     0.506,
+     2.254
+    ],
+    "errors_removed_%": [
+     31.102,
+     13.671,
+     44.57
+    ],
+    "n_errors_without_any": [
+     53,
+     32,
+     125,
+     44
+    ],
+    "n_errors_having": [
+     48,
+     5,
+     107,
+     15
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 1435,
+    "cluster": 829,
+    "right_with_%": 99.38,
+    "right_without_%": 96.9,
+    "gain_points_%": [
+     2.478,
+     0.922,
+     4.212
+    ],
+    "errors_removed_%": [
+     80.0,
+     46.51,
+     97.403
+    ],
+    "n_errors_without_any": [
+     45
+    ],
+    "n_errors_having": [
+     9
+    ]
+   },
+   "dataset_%": {
+    "A": 0.1,
+    "B": 35.2,
+    "C": 64.7
+   }
+  },
+  "rest": {
+   "four_configs": {
+    "scored_run": 154,
+    "cluster": 99,
+    "right_with_%": 93.97,
+    "right_without_%": 91.44,
+    "gain_points_%": [
+     2.533,
+     0.186,
+     5.698
+    ],
+    "errors_removed_%": [
+     28.302,
+     1.997,
+     50.0
+    ],
+    "n_errors_without_any": [
+     19,
+     12,
+     14,
+     8
+    ],
+    "n_errors_having": [
+     16,
+     3,
+     14,
+     5
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 154,
+    "cluster": 99,
+    "right_with_%": 97.61,
+    "right_without_%": 96.95,
+    "gain_points_%": [
+     0.652,
+     -3.469,
+     5.357
+    ],
+    "errors_removed_%": [
+     20.0,
+     NaN,
+     100.0
+    ],
+    "n_errors_without_any": [
+     5
+    ],
+    "n_errors_having": [
+     4
+    ]
+   },
+   "dataset_%": {
+    "A": 0.6,
+    "B": 26.0,
+    "C": 73.4
+   }
+  },
+  "all_related": {
+   "four_configs": {
+    "scored_run": 5530,
+    "cluster": 2190,
+    "right_with_%": 98.18,
+    "right_without_%": 96.98,
+    "gain_points_%": [
+     1.203,
+     0.806,
+     1.64
+    ],
+    "errors_removed_%": [
+     39.761,
+     30.252,
+     48.178
+    ],
+    "n_errors_without_any": [
+     135,
+     85,
+     334,
+     115
+    ],
+    "n_errors_having": [
+     102,
+     10,
+     262,
+     29
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 5530,
+    "cluster": 2190,
+    "right_with_%": 99.46,
+    "right_without_%": 98.03,
+    "gain_points_%": [
+     1.429,
+     0.68,
+     2.286
+    ],
+    "errors_removed_%": [
+     72.477,
+     49.411,
+     86.862
+    ],
+    "n_errors_without_any": [
+     109
+    ],
+    "n_errors_having": [
+     30
+    ]
+   },
+   "dataset_%": {
+    "A": 68.9,
+    "B": 12.2,
+    "C": 18.8
+   }
+  },
+  "control": {
+   "four_configs": {
+    "scored_run": 20116,
+    "cluster": 10207,
+    "right_with_%": 95.66,
+    "right_without_%": 95.49,
+    "gain_points_%": [
+     0.169,
+     -0.076,
+     0.431
+    ],
+    "errors_removed_%": [
+     3.805,
+     -1.749,
+     9.184
+    ],
+    "n_errors_without_any": [
+     861,
+     434,
+     1723,
+     609
+    ],
+    "n_errors_having": [
+     822,
+     426,
+     1627,
+     614
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 20116,
+    "cluster": 10207,
+    "right_with_%": 97.51,
+    "right_without_%": 97.32,
+    "gain_points_%": [
+     0.19,
+     -0.396,
+     0.896
+    ],
+    "errors_removed_%": [
+     7.037,
+     -17.647,
+     27.527
+    ],
+    "n_errors_without_any": [
+     540
+    ],
+    "n_errors_having": [
+     502
+    ]
+   },
+   "dataset_%": {
+    "A": 0.0,
+    "B": 15.9,
+    "C": 84.1
+   }
+  },
+  "control_sscd_not_found_in_both": {
+   "four_configs": {
+    "scored_run": 7982,
+    "cluster": 4366,
+    "right_with_%": 91.98,
+    "right_without_%": 91.87,
+    "gain_points_%": [
+     0.106,
+     -0.366,
+     0.613
+    ],
+    "errors_removed_%": [
+     1.349,
+     -4.678,
+     7.167
+    ],
+    "n_errors_without_any": [
+     651,
+     386,
+     1041,
+     516
+    ],
+    "n_errors_having": [
+     613,
+     384,
+     1026,
+     536
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 7982,
+    "cluster": 4366,
+    "right_with_%": 94.44,
+    "right_without_%": 94.11,
+    "gain_points_%": [
+     0.325,
+     -0.855,
+     1.605
+    ],
+    "errors_removed_%": [
+     5.52,
+     -16.986,
+     23.596
+    ],
+    "n_errors_without_any": [
+     471
+    ],
+    "n_errors_having": [
+     445
+    ]
+   },
+   "dataset_%": {
+    "A": 0.0,
+    "B": 16.4,
+    "C": 83.6
+   }
+  },
+  "control_sscd_found_in_both": {
+   "four_configs": {
+    "scored_run": 11986,
+    "cluster": 6376,
+    "right_with_%": 98.1,
+    "right_without_%": 97.89,
+    "gain_points_%": [
+     0.211,
+     0.027,
+     0.408
+    ],
+    "errors_removed_%": [
+     10.178,
+     1.506,
+     18.276
+    ],
+    "n_errors_without_any": [
+     208,
+     47,
+     669,
+     88
+    ],
+    "n_errors_having": [
+     206,
+     40,
+     587,
+     76
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 11986,
+    "cluster": 6376,
+    "right_with_%": 99.55,
+    "right_without_%": 99.44,
+    "gain_points_%": [
+     0.109,
+     -0.23,
+     0.559
+    ],
+    "errors_removed_%": [
+     19.403,
+     -79.5,
+     58.667
+    ],
+    "n_errors_without_any": [
+     67
+    ],
+    "n_errors_having": [
+     54
+    ]
+   },
+   "dataset_%": {
+    "A": 0.0,
+    "B": 15.3,
+    "C": 84.7
+   }
+  },
+  "name_and_none_left_in_clean_train": {
+   "four_configs": {
+    "scored_run": 3200,
+    "cluster": 1173,
+    "right_with_%": 98.74,
+    "right_without_%": 97.47,
+    "gain_points_%": [
+     1.269,
+     0.78,
+     1.814
+    ],
+    "errors_removed_%": [
+     50.155,
+     37.752,
+     60.617
+    ],
+    "n_errors_without_any": [
+     57,
+     40,
+     165,
+     61
+    ],
+    "n_errors_having": [
+     35,
+     2,
+     117,
+     7
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 3200,
+    "cluster": 1173,
+    "right_with_%": 99.57,
+    "right_without_%": 98.19,
+    "gain_points_%": [
+     1.379,
+     0.361,
+     2.578
+    ],
+    "errors_removed_%": [
+     75.862,
+     35.294,
+     94.667
+    ],
+    "n_errors_without_any": [
+     58
+    ],
+    "n_errors_having": [
+     14
+    ]
+   },
+   "dataset_%": {
+    "A": 96.9,
+    "B": 3.1,
+    "C": 0.0
+   }
+  },
+  "sscd_and_none_left_in_clean_train": {
+   "four_configs": {
+    "scored_run": 668,
+    "cluster": 433,
+    "right_with_%": 95.41,
+    "right_without_%": 92.93,
+    "gain_points_%": [
+     2.487,
+     0.983,
+     4.124
+    ],
+    "errors_removed_%": [
+     35.294,
+     16.556,
+     50.276
+    ],
+    "n_errors_without_any": [
+     43,
+     28,
+     78,
+     38
+    ],
+    "n_errors_having": [
+     39,
+     2,
+     69,
+     11
+    ]
+   },
+   "resnet18_full_network": {
+    "scored_run": 668,
+    "cluster": 433,
+    "right_with_%": 99.06,
+    "right_without_%": 94.28,
+    "gain_points_%": [
+     4.784,
+     1.664,
+     8.263
+    ],
+    "errors_removed_%": [
+     84.211,
+     50.0,
+     100.0
+    ],
+    "n_errors_without_any": [
+     38
+    ],
+    "n_errors_having": [
+     6
+    ]
+   },
+   "dataset_%": {
+    "A": 0.0,
+    "B": 29.5,
+    "C": 70.5
+   }
+  }
+ },
+ "experiment_3": {
+  "name": {
+   "two_nets_24_classes": {
+    "scored_run": 7311,
+    "cluster": 1253,
+    "right_with_%": 99.95,
+    "right_without_%": 98.42,
+    "gain_points_%": [
+     1.531,
+     1.049,
+     2.09
+    ],
+    "errors_removed_%": [
+     96.97,
+     92.347,
+     99.689
+    ],
+    "n_errors_without_any": [
+     148,
+     83
+    ],
+    "n_errors_having": [
+     7,
+     0
+    ]
+   },
+   "r18_2_plain": {
+    "scored_run": 7311,
+    "cluster": 1253,
+    "right_with_%": 99.49,
+    "right_without_%": 98.02,
+    "gain_points_%": [
+     1.479,
+     0.916,
+     2.087
+    ],
+    "errors_removed_%": [
+     74.483,
+     55.262,
+     89.773
+    ],
+    "n_errors_without_any": [
+     145
+    ],
+    "n_errors_having": [
+     37
+    ]
+   },
+   "r18_2_aug": {
+    "scored_run": 7311,
+    "cluster": 1253,
+    "right_with_%": 99.92,
+    "right_without_%": 99.08,
+    "gain_points_%": [
+     0.834,
+     0.414,
+     1.332
+    ],
+    "errors_removed_%": [
+     91.045,
+     73.416,
+     100.0
+    ],
+    "n_errors_without_any": [
+     67
+    ],
+    "n_errors_having": [
+     6
+    ]
+   },
+   "r18_24_aug": {
+    "scored_run": 7311,
+    "cluster": 1253,
+    "right_with_%": 99.9,
+    "right_without_%": 97.98,
+    "gain_points_%": [
+     1.926,
+     1.304,
+     2.627
+    ],
+    "errors_removed_%": [
+     95.27,
+     88.235,
+     99.51
+    ],
+    "n_errors_without_any": [
+     148
+    ],
+    "n_errors_having": [
+     7
+    ]
+   },
+   "cnx_24_aug": {
+    "scored_run": 7311,
+    "cluster": 1253,
+    "right_with_%": 100.0,
+    "right_without_%": 98.86,
+    "gain_points_%": [
+     1.135,
+     0.655,
+     1.717
+    ],
+    "errors_removed_%": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "n_errors_without_any": [
+     83
+    ],
+    "n_errors_having": [
+     0
+    ]
+   },
+   "dataset_%": {
+    "A": 96.6,
+    "B": 3.4,
+    "C": 0.0
+   },
+   "n_produce": 5
+  },
+  "sscd": {
+   "two_nets_24_classes": {
+    "scored_run": 4884,
+    "cluster": 1663,
+    "right_with_%": 99.7,
+    "right_without_%": 96.49,
+    "gain_points_%": [
+     3.208,
+     2.391,
+     4.135
+    ],
+    "errors_removed_%": [
+     91.57,
+     85.124,
+     96.273
+    ],
+    "n_errors_without_any": [
+     207,
+     137
+    ],
+    "n_errors_having": [
+     22,
+     7
+    ]
+   },
+   "r18_2_plain": {
+    "scored_run": 4884,
+    "cluster": 1663,
+    "right_with_%": 99.12,
+    "right_without_%": 95.67,
+    "gain_points_%": [
+     3.448,
+     2.444,
+     4.513
+    ],
+    "errors_removed_%": [
+     79.717,
+     68.205,
+     88.649
+    ],
+    "n_errors_without_any": [
+     212
+    ],
+    "n_errors_having": [
+     43
+    ]
+   },
+   "r18_2_aug": {
+    "scored_run": 4884,
+    "cluster": 1663,
+    "right_with_%": 99.58,
+    "right_without_%": 97.53,
+    "gain_points_%": [
+     2.044,
+     1.261,
+     2.914
+    ],
+    "errors_removed_%": [
+     82.645,
+     68.132,
+     93.22
+    ],
+    "n_errors_without_any": [
+     121
+    ],
+    "n_errors_having": [
+     21
+    ]
+   },
+   "r18_24_aug": {
+    "scored_run": 4884,
+    "cluster": 1663,
+    "right_with_%": 99.54,
+    "right_without_%": 95.77,
+    "gain_points_%": [
+     3.772,
+     2.781,
+     4.836
+    ],
+    "errors_removed_%": [
+     89.372,
+     80.555,
+     96.0
+    ],
+    "n_errors_without_any": [
+     207
+    ],
+    "n_errors_having": [
+     22
+    ]
+   },
+   "cnx_24_aug": {
+    "scored_run": 4884,
+    "cluster": 1663,
+    "right_with_%": 99.86,
+    "right_without_%": 97.21,
+    "gain_points_%": [
+     2.645,
+     1.776,
+     3.669
+    ],
+    "errors_removed_%": [
+     94.891,
+     87.379,
+     100.0
+    ],
+    "n_errors_without_any": [
+     137
+    ],
+    "n_errors_having": [
+     7
+    ]
+   },
+   "dataset_%": {
+    "A": 0.0,
+    "B": 48.6,
+    "C": 51.4
+   },
+   "n_produce": 11
+  },
+  "rest": {
+   "two_nets_24_classes": {
+    "scored_run": 343,
+    "cluster": 186,
+    "right_with_%": 97.24,
+    "right_without_%": 95.25,
+    "gain_points_%": [
+     1.994,
+     -0.654,
+     5.02
+    ],
+    "errors_removed_%": [
+     39.394,
+     -25.0,
+     84.211
+    ],
+    "n_errors_without_any": [
+     21,
+     12
+    ],
+    "n_errors_having": [
+     11,
+     9
+    ]
+   },
+   "r18_2_plain": {
+    "scored_run": 343,
+    "cluster": 186,
+    "right_with_%": 97.58,
+    "right_without_%": 97.36,
+    "gain_points_%": [
+     0.217,
+     -2.555,
+     3.462
+    ],
+    "errors_removed_%": [
+     0.0,
+     -400.0,
+     75.0
+    ],
+    "n_errors_without_any": [
+     9
+    ],
+    "n_errors_having": [
+     9
+    ]
+   },
+   "r18_2_aug": {
+    "scored_run": 343,
+    "cluster": 186,
+    "right_with_%": 98.39,
+    "right_without_%": 98.39,
+    "gain_points_%": [
+     0.0,
+     -1.905,
+     1.935
+    ],
+    "errors_removed_%": [
+     0.0,
+     -300.0,
+     85.714
+    ],
+    "n_errors_without_any": [
+     5
+    ],
+    "n_errors_having": [
+     5
+    ]
+   },
+   "r18_24_aug": {
+    "scored_run": 343,
+    "cluster": 186,
+    "right_with_%": 96.98,
+    "right_without_%": 93.95,
+    "gain_points_%": [
+     3.035,
+     -0.441,
+     7.081
+    ],
+    "errors_removed_%": [
+     47.619,
+     -16.667,
+     89.474
+    ],
+    "n_errors_without_any": [
+     21
+    ],
+    "n_errors_having": [
+     11
+    ]
+   },
+   "cnx_24_aug": {
+    "scored_run": 343,
+    "cluster": 186,
+    "right_with_%": 97.5,
+    "right_without_%": 96.55,
+    "gain_points_%": [
+     0.952,
+     -2.312,
+     4.438
+    ],
+    "errors_removed_%": [
+     25.0,
+     -162.5,
+     88.041
+    ],
+    "n_errors_without_any": [
+     12
+    ],
+    "n_errors_having": [
+     9
+    ]
+   },
+   "dataset_%": {
+    "A": 0.0,
+    "B": 30.3,
+    "C": 69.7
+   },
+   "n_produce": 11
+  },
+  "all_related": {
+   "two_nets_24_classes": {
+    "scored_run": 12538,
+    "cluster": 2916,
+    "right_with_%": 99.78,
+    "right_without_%": 97.58,
+    "gain_points_%": [
+     2.199,
+     1.764,
+     2.67
+    ],
+    "errors_removed_%": [
+     90.789,
+     84.853,
+     95.262
+    ],
+    "n_errors_without_any": [
+     376,
+     232
+    ],
+    "n_errors_having": [
+     40,
+     16
+    ]
+   },
+   "r18_2_plain": {
+    "scored_run": 12538,
+    "cluster": 2916,
+    "right_with_%": 99.29,
+    "right_without_%": 97.08,
+    "gain_points_%": [
+     2.209,
+     1.692,
+     2.743
+    ],
+    "errors_removed_%": [
+     75.683,
+     64.69,
+     85.394
+    ],
+    "n_errors_without_any": [
+     366
+    ],
+    "n_errors_having": [
+     89
+    ]
+   },
+   "r18_2_aug": {
+    "scored_run": 12538,
+    "cluster": 2916,
+    "right_with_%": 99.75,
+    "right_without_%": 98.46,
+    "gain_points_%": [
+     1.284,
+     0.886,
+     1.72
+    ],
+    "errors_removed_%": [
+     83.42,
+     71.698,
+     91.892
+    ],
+    "n_errors_without_any": [
+     193
+    ],
+    "n_errors_having": [
+     32
+    ]
+   },
+   "r18_24_aug": {
+    "scored_run": 12538,
+    "cluster": 2916,
+    "right_with_%": 99.68,
+    "right_without_%": 97.0,
+    "gain_points_%": [
+     2.678,
+     2.131,
+     3.258
+    ],
+    "errors_removed_%": [
+     89.362,
+     82.677,
+     94.678
+    ],
+    "n_errors_without_any": [
+     376
+    ],
+    "n_errors_having": [
+     40
+    ]
+   },
+   "cnx_24_aug": {
+    "scored_run": 12538,
+    "cluster": 2916,
+    "right_with_%": 99.87,
+    "right_without_%": 98.15,
+    "gain_points_%": [
+     1.72,
+     1.265,
+     2.23
+    ],
+    "errors_removed_%": [
+     93.103,
+     85.864,
+     97.976
+    ],
+    "n_errors_without_any": [
+     232
+    ],
+    "n_errors_having": [
+     16
+    ]
+   },
+   "dataset_%": {
+    "A": 56.3,
+    "B": 21.7,
+    "C": 21.9
+   },
+   "n_produce": 11
+  },
+  "name_and_none_left_in_other_train": {
+   "two_nets_24_classes": {
+    "scored_run": 6739,
+    "cluster": 1227,
+    "right_with_%": 99.95,
+    "right_without_%": 98.3,
+    "gain_points_%": [
+     1.653,
+     1.129,
+     2.279
+    ],
+    "errors_removed_%": [
+     97.38,
+     92.683,
+     100.0
+    ],
+    "n_errors_without_any": [
+     146,
+     83
+    ],
+    "n_errors_having": [
+     6,
+     0
+    ]
+   },
+   "r18_2_plain": {
+    "scored_run": 6739,
+    "cluster": 1227,
+    "right_with_%": 99.52,
+    "right_without_%": 97.95,
+    "gain_points_%": [
+     1.575,
+     0.984,
+     2.237
+    ],
+    "errors_removed_%": [
+     76.812,
+     58.601,
+     91.129
+    ],
+    "n_errors_without_any": [
+     138
+    ],
+    "n_errors_having": [
+     32
+    ]
+   },
+   "r18_2_aug": {
+    "scored_run": 6739,
+    "cluster": 1227,
+    "right_with_%": 99.91,
+    "right_without_%": 99.01,
+    "gain_points_%": [
+     0.906,
+     0.451,
+     1.444
+    ],
+    "errors_removed_%": [
+     91.045,
+     72.973,
+     100.0
+    ],
+    "n_errors_without_any": [
+     67
+    ],
+    "n_errors_having": [
+     6
+    ]
+   },
+   "r18_24_aug": {
+    "scored_run": 6739,
+    "cluster": 1227,
+    "right_with_%": 99.91,
+    "right_without_%": 97.84,
+    "gain_points_%": [
+     2.074,
+     1.396,
+     2.842
+    ],
+    "errors_removed_%": [
+     95.89,
+     88.696,
+     100.0
+    ],
+    "n_errors_without_any": [
+     146
+    ],
+    "n_errors_having": [
+     6
+    ]
+   },
+   "cnx_24_aug": {
+    "scored_run": 6739,
+    "cluster": 1227,
+    "right_with_%": 100.0,
+    "right_without_%": 98.77,
+    "gain_points_%": [
+     1.232,
+     0.715,
+     1.872
+    ],
+    "errors_removed_%": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "n_errors_without_any": [
+     83
+    ],
+    "n_errors_having": [
+     0
+    ]
+   },
+   "dataset_%": {
+    "A": 96.8,
+    "B": 3.2,
+    "C": 0.0
+   },
+   "n_produce": 5
+  },
+  "sscd_and_none_left_in_other_train": {
+   "two_nets_24_classes": {
+    "scored_run": 4031,
+    "cluster": 1440,
+    "right_with_%": 99.65,
+    "right_without_%": 95.79,
+    "gain_points_%": [
+     3.86,
+     2.901,
+     4.962
+    ],
+    "errors_removed_%": [
+     91.789,
+     85.461,
+     96.46
+    ],
+    "n_errors_without_any": [
+     204,
+     137
+    ],
+    "n_errors_having": [
+     21,
+     7
+    ]
+   },
+   "r18_2_plain": {
+    "scored_run": 4031,
+    "cluster": 1440,
+    "right_with_%": 99.01,
+    "right_without_%": 94.93,
+    "gain_points_%": [
+     4.078,
+     2.846,
+     5.396
+    ],
+    "errors_removed_%": [
+     80.488,
+     68.085,
+     89.686
+    ],
+    "n_errors_without_any": [
+     205
+    ],
+    "n_errors_having": [
+     40
+    ]
+   },
+   "r18_2_aug": {
+    "scored_run": 4031,
+    "cluster": 1440,
+    "right_with_%": 99.49,
+    "right_without_%": 97.03,
+    "gain_points_%": [
+     2.454,
+     1.518,
+     3.482
+    ],
+    "errors_removed_%": [
+     82.5,
+     67.768,
+     93.105
+    ],
+    "n_errors_without_any": [
+     120
+    ],
+    "n_errors_having": [
+     21
+    ]
+   },
+   "r18_24_aug": {
+    "scored_run": 4031,
+    "cluster": 1440,
+    "right_with_%": 99.47,
+    "right_without_%": 94.95,
+    "gain_points_%": [
+     4.522,
+     3.354,
+     5.792
+    ],
+    "errors_removed_%": [
+     89.706,
+     81.481,
+     96.203
+    ],
+    "n_errors_without_any": [
+     204
+    ],
+    "n_errors_having": [
+     21
+    ]
+   },
+   "cnx_24_aug": {
+    "scored_run": 4031,
+    "cluster": 1440,
+    "right_with_%": 99.83,
+    "right_without_%": 96.63,
+    "gain_points_%": [
+     3.198,
+     2.177,
+     4.459
+    ],
+    "errors_removed_%": [
+     94.891,
+     87.234,
+     100.0
+    ],
+    "n_errors_without_any": [
+     137
+    ],
+    "n_errors_having": [
+     7
+    ]
+   },
+   "dataset_%": {
+    "A": 0.0,
+    "B": 56.7,
+    "C": 43.3
+   },
+   "n_produce": 11
+  }
+ },
+ "rank_24_classes": {
+  "convnext_over_resnet_both_without_%pair": 10,
+  "convnext_over_resnet_both_with_%pair": 10,
+  "resnet_with_relatives_minus_convnext_without": [
+   0.268,
+   7
+  ]
+ },
+ "n_more_right_images_per_pair_exp3": {
+  "r18_2_plain": 27.7,
+  "r18_2_aug": 16.1,
+  "r18_24_aug": 33.6,
+  "cnx_24_aug": 21.6
+ },
+ "n_related_images_per_pair_exp3": 1253.8
+}

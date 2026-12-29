@@ -1,0 +1,227 @@
+{
+ "split_hash_h": "4b48f702af31b6b5",
+ "n_images": 33981,
+ "H1": [
+  {
+   "dataset": "A",
+   "repeat": 0,
+   "original_train_images": 10901,
+   "original_test_images": 2698,
+   "train_per_side": 6294,
+   "cluster_test": 1088,
+   "eligible_clusters": 1088,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 0,
+   "scored": 1084,
+   "scored_name": 1084
+  },
+  {
+   "dataset": "A",
+   "repeat": 1,
+   "original_train_images": 10901,
+   "original_test_images": 2698,
+   "train_per_side": 6294,
+   "cluster_test": 1088,
+   "eligible_clusters": 1088,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 0,
+   "scored": 1084,
+   "scored_name": 1084
+  },
+  {
+   "dataset": "A",
+   "repeat": 2,
+   "original_train_images": 10901,
+   "original_test_images": 2698,
+   "train_per_side": 6294,
+   "cluster_test": 1088,
+   "eligible_clusters": 1088,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 0,
+   "scored": 1084,
+   "scored_name": 1084
+  },
+  {
+   "dataset": "A",
+   "repeat": 3,
+   "original_train_images": 10901,
+   "original_test_images": 2698,
+   "train_per_side": 6299,
+   "cluster_test": 1088,
+   "eligible_clusters": 1088,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 0,
+   "scored": 1084,
+   "scored_name": 1084
+  },
+  {
+   "dataset": "A",
+   "repeat": 4,
+   "original_train_images": 10901,
+   "original_test_images": 2698,
+   "train_per_side": 6294,
+   "cluster_test": 1088,
+   "eligible_clusters": 1088,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 0,
+   "scored": 1084,
+   "scored_name": 1084
+  },
+  {
+   "dataset": "B",
+   "repeat": 0,
+   "original_train_images": 20372,
+   "original_test_images": 6737,
+   "train_per_side": 13904,
+   "cluster_test": 2318,
+   "eligible_clusters": 2293,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 25,
+   "scored": 2286,
+   "scored_byte": 1445,
+   "scored_name": 834,
+   "scored_detector": 7
+  },
+  {
+   "dataset": "B",
+   "repeat": 1,
+   "original_train_images": 20372,
+   "original_test_images": 6737,
+   "train_per_side": 13896,
+   "cluster_test": 2318,
+   "eligible_clusters": 2293,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 25,
+   "scored": 2286,
+   "scored_byte": 1456,
+   "scored_name": 819,
+   "scored_detector": 11
+  },
+  {
+   "dataset": "B",
+   "repeat": 2,
+   "original_train_images": 20372,
+   "original_test_images": 6737,
+   "train_per_side": 13896,
+   "cluster_test": 2318,
+   "eligible_clusters": 2293,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 25,
+   "scored": 2286,
+   "scored_byte": 1464,
+   "scored_name": 816,
+   "scored_detector": 6
+  },
+  {
+   "dataset": "B",
+   "repeat": 3,
+   "original_train_images": 20372,
+   "original_test_images": 6737,
+   "train_per_side": 13896,
+   "cluster_test": 2318,
+   "eligible_clusters": 2293,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 25,
+   "scored": 2286,
+   "scored_byte": 1447,
+   "scored_name": 832,
+   "scored_detector": 7
+  },
+  {
+   "dataset": "B",
+   "repeat": 4,
+   "original_train_images": 20372,
+   "original_test_images": 6737,
+   "train_per_side": 13896,
+   "cluster_test": 2318,
+   "eligible_clusters": 2293,
+   "too_big_clusters": 2,
+   "multi_group_clusters": 25,
+   "scored": 2286,
+   "scored_byte": 1460,
+   "scored_name": 820,
+   "scored_detector": 6
+  }
+ ],
+ "H2": [
+  {
+   "pair": 0,
+   "val": 2243,
+   "cluster_val": 1271,
+   "val_groups": 22,
+   "train_left": 20392
+  },
+  {
+   "pair": 1,
+   "val": 2226,
+   "cluster_val": 1265,
+   "val_groups": 22,
+   "train_left": 20267
+  },
+  {
+   "pair": 2,
+   "val": 2220,
+   "cluster_val": 1275,
+   "val_groups": 22,
+   "train_left": 20246
+  },
+  {
+   "pair": 3,
+   "val": 2225,
+   "cluster_val": 1272,
+   "val_groups": 22,
+   "train_left": 20424
+  },
+  {
+   "pair": 4,
+   "val": 2224,
+   "cluster_val": 1327,
+   "val_groups": 22,
+   "train_left": 20258
+  },
+  {
+   "pair": 5,
+   "val": 2229,
+   "cluster_val": 1294,
+   "val_groups": 22,
+   "train_left": 20314
+  },
+  {
+   "pair": 6,
+   "val": 2243,
+   "cluster_val": 1306,
+   "val_groups": 22,
+   "train_left": 20266
+  },
+  {
+   "pair": 7,
+   "val": 2232,
+   "cluster_val": 1346,
+   "val_groups": 22,
+   "train_left": 20245
+  },
+  {
+   "pair": 8,
+   "val": 2224,
+   "cluster_val": 1299,
+   "val_groups": 22,
+   "train_left": 20231
+  },
+  {
+   "pair": 9,
+   "val": 2252,
+   "cluster_val": 1309,
+   "val_groups": 23,
+   "train_left": 20284
+  }
+ ],
+ "checked": [
+  "H1: both training sets have the same number of images and of clusters in every group",
+  "H1: one scored image per cluster",
+  "H1: every scored image has a certain relative in one set and no image of its cluster in the other",
+  "H1: training images come from the training folder, scored images from the test folder",
+  "H2: the two remaining training sets are still equal in every group, with all 24 classes",
+  "H2: the validation set shares no cluster with the test images or with the rest of the training images",
+  "H2: the validation set lies in the common part of the two training sets"
+ ]
+}
