@@ -1,0 +1,16 @@
+{
+ "F": {
+  "files": 18452,
+  "distinct": 18452,
+  "unreadable": 0,
+  "pairs": 34815,
+  "images_with_a_hash_match": 12793
+ },
+ "S": {
+  "files": 12335,
+  "distinct": 12335,
+  "unreadable": 0,
+  "pairs": 2961,
+  "images_with_a_hash_match": 4249
+ }
+}

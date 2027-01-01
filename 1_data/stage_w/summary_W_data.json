@@ -1,0 +1,92 @@
+{
+ "files": {
+  "F": 18452,
+  "S": 12335
+ },
+ "files_old": {
+  "B": 30357,
+  "A": 27198,
+  "C": 11986
+ },
+ "distinct_old": 33970,
+ "identical_to_A_B_C": {
+  "F": 0,
+  "S": 0
+ },
+ "shared_by_F_and_S": 0,
+ "files_with_two_labels": {},
+ "distinct_images": {
+  "F": 18452,
+  "S": 12335
+ },
+ "F_other_kind": {
+  "pairs": 4981,
+  "share_from_0.5": 0.0,
+  "share_from_0.8": 0.0,
+  "share_from_0.92": 0.0
+ },
+ "F_self_made": {
+  "pairs": 1500,
+  "share_from_0.5": 0.99933,
+  "share_from_0.8": 0.966,
+  "share_from_0.92": 0.13733
+ },
+ "F_pairs_0.8": 35534,
+ "F_pairs_0.65": 5906,
+ "F_pairs_0.5": 6866,
+ "F_pairs_0.35": 10056,
+ "image_list_hash": "dd5e517f3aeaf32f",
+ "detector_hash": "a4eeda03d4357958",
+ "cores": 4,
+ "S_other_kind": {
+  "pairs": 4971,
+  "share_from_0.5": 0.0,
+  "share_from_0.8": 0.0,
+  "share_from_0.92": 0.0
+ },
+ "S_self_made": {
+  "pairs": 1500,
+  "share_from_0.5": 0.99067,
+  "share_from_0.8": 0.92,
+  "share_from_0.92": 0.212
+ },
+ "S_pairs_0.8": 24677,
+ "S_pairs_0.65": 1045,
+ "S_pairs_0.5": 2013,
+ "S_pairs_0.35": 6400,
+ "F_nearest_in_A_B_C": {
+  "pairs": 18452,
+  "share_from_0.5": 0.00011,
+  "share_from_0.8": 0.0,
+  "share_from_0.92": 0.0
+ },
+ "S_nearest_in_A_B_C": {
+  "pairs": 12335,
+  "share_from_0.5": 0.00073,
+  "share_from_0.8": 0.0,
+  "share_from_0.92": 0.0
+ },
+ "found_original": {
+  "F": 0.824,
+  "S": 0.9313
+ },
+ "sessions": [
+  {
+   "part": "F",
+   "minutes": 289.2
+  },
+  {
+   "part": "F",
+   "minutes": 299.7
+  },
+  {
+   "part": "S",
+   "minutes": 391.3
+  },
+  {
+   "part": "X",
+   "minutes": 329.2
+  }
+ ],
+ "pairs_compared": 458839
+}

@@ -1,0 +1,467 @@
+{
+ "split_hash": "7d69baf466c68253",
+ "datasets": {
+  "F": {
+   "images": 18452,
+   "clusters": 6350,
+   "largest_cluster": 91,
+   "single_images": 3854
+  },
+  "S": {
+   "images": 12335,
+   "clusters": 2665,
+   "largest_cluster": 139,
+   "single_images": 26
+  }
+ },
+ "pairs": [
+  {
+   "dataset": "F",
+   "repeat": 0,
+   "part": 0,
+   "test": 3695,
+   "train_per_side": 12356,
+   "cluster_train": [
+    5125,
+    5125
+   ],
+   "test_with_certain_related": 65.68,
+   "cluster_test": 2333,
+   "eligible_clusters": 1314,
+   "too_big_clusters": 1,
+   "possible_clusters_only": 226,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 1,
+   "scored_without": 792,
+   "scored_T": 433,
+   "scored_X": 432,
+   "pair": 0
+  },
+  {
+   "dataset": "F",
+   "repeat": 0,
+   "part": 1,
+   "test": 3693,
+   "train_per_side": 12196,
+   "cluster_train": [
+    5112,
+    5112
+   ],
+   "test_with_certain_related": 66.37,
+   "cluster_test": 2359,
+   "eligible_clusters": 1349,
+   "too_big_clusters": 1,
+   "possible_clusters_only": 217,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 3,
+   "scored_without": 792,
+   "scored_X": 445,
+   "scored_T": 444,
+   "pair": 1
+  },
+  {
+   "dataset": "F",
+   "repeat": 0,
+   "part": 2,
+   "test": 3690,
+   "train_per_side": 12223,
+   "cluster_train": [
+    5097,
+    5097
+   ],
+   "test_with_certain_related": 66.8,
+   "cluster_test": 2362,
+   "eligible_clusters": 1342,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 210,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 2,
+   "scored_without": 809,
+   "scored_T": 444,
+   "scored_X": 442,
+   "pair": 2
+  },
+  {
+   "dataset": "F",
+   "repeat": 0,
+   "part": 3,
+   "test": 3689,
+   "train_per_side": 12213,
+   "cluster_train": [
+    5145,
+    5145
+   ],
+   "test_with_certain_related": 67.23,
+   "cluster_test": 2336,
+   "eligible_clusters": 1337,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 234,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 1,
+   "scored_without": 764,
+   "scored_T": 441,
+   "scored_X": 440,
+   "pair": 3
+  },
+  {
+   "dataset": "F",
+   "repeat": 0,
+   "part": 4,
+   "test": 3685,
+   "train_per_side": 12218,
+   "cluster_train": [
+    5107,
+    5107
+   ],
+   "test_with_certain_related": 65.81,
+   "cluster_test": 2376,
+   "eligible_clusters": 1320,
+   "too_big_clusters": 1,
+   "possible_clusters_only": 248,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 5,
+   "scored_without": 807,
+   "scored_T": 435,
+   "scored_X": 432,
+   "pair": 4
+  },
+  {
+   "dataset": "F",
+   "repeat": 1,
+   "part": 0,
+   "test": 3695,
+   "train_per_side": 12285,
+   "cluster_train": [
+    5139,
+    5139
+   ],
+   "test_with_certain_related": 66.71,
+   "cluster_test": 2347,
+   "eligible_clusters": 1336,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 238,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 4,
+   "scored_without": 772,
+   "scored_X": 439,
+   "scored_T": 435,
+   "pair": 5
+  },
+  {
+   "dataset": "F",
+   "repeat": 1,
+   "part": 1,
+   "test": 3693,
+   "train_per_side": 12237,
+   "cluster_train": [
+    5120,
+    5120
+   ],
+   "test_with_certain_related": 66.07,
+   "cluster_test": 2351,
+   "eligible_clusters": 1318,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 237,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 6,
+   "scored_without": 795,
+   "scored_T": 432,
+   "scored_X": 432,
+   "pair": 6
+  },
+  {
+   "dataset": "F",
+   "repeat": 1,
+   "part": 2,
+   "test": 3690,
+   "train_per_side": 12205,
+   "cluster_train": [
+    5126,
+    5126
+   ],
+   "test_with_certain_related": 66.56,
+   "cluster_test": 2329,
+   "eligible_clusters": 1325,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 216,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 1,
+   "scored_without": 787,
+   "scored_T": 437,
+   "scored_X": 436,
+   "pair": 7
+  },
+  {
+   "dataset": "F",
+   "repeat": 1,
+   "part": 3,
+   "test": 3689,
+   "train_per_side": 12169,
+   "cluster_train": [
+    5120,
+    5120
+   ],
+   "test_with_certain_related": 66.55,
+   "cluster_test": 2356,
+   "eligible_clusters": 1317,
+   "too_big_clusters": 0,
+   "possible_clusters_only": 244,
+   "multi_group_clusters": 1,
+   "lost_by_trimming": 2,
+   "scored_without": 794,
+   "scored_T": 435,
+   "scored_X": 435,
+   "pair": 8
+  },
+  {
+   "dataset": "F",
+   "repeat": 1,
+   "part": 4,
+   "test": 3685,
+   "train_per_side": 12251,
+   "cluster_train": [
+    5082,
+    5082
+   ],
+   "test_with_certain_related": 66.35,
+   "cluster_test": 2406,
+   "eligible_clusters": 1360,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 226,
+   "multi_group_clusters": 0,
+   "lost_by_trimming": 2,
+   "scored_without": 820,
+   "scored_T": 447,
+   "scored_X": 447,
+   "pair": 9
+  },
+  {
+   "dataset": "S",
+   "repeat": 0,
+   "part": 0,
+   "test": 2475,
+   "train_per_side": 8008,
+   "cluster_train": [
+    2126,
+    2126
+   ],
+   "test_with_certain_related": 97.9,
+   "cluster_test": 1605,
+   "eligible_clusters": 1584,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 0,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 0,
+   "scored_T": 521,
+   "scored_X": 521,
+   "scored_without": 18,
+   "pair": 0
+  },
+  {
+   "dataset": "S",
+   "repeat": 0,
+   "part": 1,
+   "test": 2471,
+   "train_per_side": 7991,
+   "cluster_train": [
+    2120,
+    2120
+   ],
+   "test_with_certain_related": 97.73,
+   "cluster_test": 1618,
+   "eligible_clusters": 1595,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 1,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 0,
+   "scored_T": 526,
+   "scored_X": 526,
+   "scored_without": 19,
+   "pair": 1
+  },
+  {
+   "dataset": "S",
+   "repeat": 0,
+   "part": 2,
+   "test": 2466,
+   "train_per_side": 8042,
+   "cluster_train": [
+    2123,
+    2123
+   ],
+   "test_with_certain_related": 98.5,
+   "cluster_test": 1618,
+   "eligible_clusters": 1602,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 0,
+   "multi_group_clusters": 2,
+   "lost_by_trimming": 0,
+   "scored_T": 528,
+   "scored_X": 528,
+   "scored_without": 14,
+   "pair": 2
+  },
+  {
+   "dataset": "S",
+   "repeat": 0,
+   "part": 3,
+   "test": 2462,
+   "train_per_side": 7987,
+   "cluster_train": [
+    2128,
+    2128
+   ],
+   "test_with_certain_related": 98.86,
+   "cluster_test": 1622,
+   "eligible_clusters": 1613,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 0,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 1,
+   "scored_T": 531,
+   "scored_X": 530,
+   "scored_without": 6,
+   "pair": 3
+  },
+  {
+   "dataset": "S",
+   "repeat": 0,
+   "part": 4,
+   "test": 2461,
+   "train_per_side": 8061,
+   "cluster_train": [
+    2132,
+    2132
+   ],
+   "test_with_certain_related": 98.42,
+   "cluster_test": 1591,
+   "eligible_clusters": 1576,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 0,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 1,
+   "scored_T": 521,
+   "scored_X": 520,
+   "scored_without": 12,
+   "pair": 4
+  },
+  {
+   "dataset": "S",
+   "repeat": 1,
+   "part": 0,
+   "test": 2475,
+   "train_per_side": 7970,
+   "cluster_train": [
+    2119,
+    2119
+   ],
+   "test_with_certain_related": 97.94,
+   "cluster_test": 1621,
+   "eligible_clusters": 1598,
+   "too_big_clusters": 1,
+   "possible_clusters_only": 0,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 0,
+   "scored_T": 526,
+   "scored_X": 526,
+   "scored_without": 20,
+   "pair": 5
+  },
+  {
+   "dataset": "S",
+   "repeat": 1,
+   "part": 1,
+   "test": 2471,
+   "train_per_side": 7954,
+   "cluster_train": [
+    2124,
+    2124
+   ],
+   "test_with_certain_related": 99.19,
+   "cluster_test": 1621,
+   "eligible_clusters": 1609,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 0,
+   "multi_group_clusters": 2,
+   "lost_by_trimming": 1,
+   "scored_T": 531,
+   "scored_X": 530,
+   "scored_without": 10,
+   "pair": 6
+  },
+  {
+   "dataset": "S",
+   "repeat": 1,
+   "part": 2,
+   "test": 2466,
+   "train_per_side": 7998,
+   "cluster_train": [
+    2130,
+    2130
+   ],
+   "test_with_certain_related": 98.82,
+   "cluster_test": 1609,
+   "eligible_clusters": 1596,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 2,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 0,
+   "scored_T": 527,
+   "scored_X": 527,
+   "scored_without": 8,
+   "pair": 7
+  },
+  {
+   "dataset": "S",
+   "repeat": 1,
+   "part": 3,
+   "test": 2462,
+   "train_per_side": 7988,
+   "cluster_train": [
+    2118,
+    2118
+   ],
+   "test_with_certain_related": 98.42,
+   "cluster_test": 1633,
+   "eligible_clusters": 1618,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 0,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 0,
+   "scored_T": 535,
+   "scored_X": 535,
+   "scored_without": 12,
+   "pair": 8
+  },
+  {
+   "dataset": "S",
+   "repeat": 1,
+   "part": 4,
+   "test": 2461,
+   "train_per_side": 7973,
+   "cluster_train": [
+    2119,
+    2119
+   ],
+   "test_with_certain_related": 98.33,
+   "cluster_test": 1638,
+   "eligible_clusters": 1621,
+   "too_big_clusters": 2,
+   "possible_clusters_only": 1,
+   "multi_group_clusters": 3,
+   "lost_by_trimming": 0,
+   "scored_T": 533,
+   "scored_X": 533,
+   "scored_without": 13,
+   "pair": 9
+  }
+ ],
+ "checked": [
+  "both training sets have the same number of clusters in every group",
+  "both training sets have the same number of images in every group (kind, label)",
+  "control: no training set has an image of the same cluster",
+  "no image is repeated; training images are not in the test part; scored images are in the test part",
+  "one scored image per cluster",
+  "related images: the other training set has no image of the same cluster, this training set has certain relatives"
+ ]
+}

@@ -111,6 +111,7 @@ The only reliable check is to train again without the relatives and to score the
 | Runs added later, first group | `stage_G` | 100 | Ordinary splits, MobileNetV2, second seed |
 | Runs added later, last group | `stage_H` | 80 | Supplied folders of A and B; 45 epochs |
 | Vision transformer | `stage_V` | 10 | DeiT-S/16 trained in full with 24 classes on the training sets of the main experiment, splits 0 to 4 |
+| Independent datasets | `stage_W` | 80 | **Planned, results not yet available.** The main experiment repeated on two datasets that share no image with A, B and C. Plan, splits and code were published before the first run |
 
 ## Folder guide
 
@@ -138,6 +139,7 @@ The only reliable check is to train again without the relatives and to score the
 | `PLAN_STAGE_F.md` | Plan of the check with SSCD |
 | `PLAN_STAGE_G.md`, `PLAN_STAGE_H.md` | Plans of the runs added later |
 | `PLAN_STAGE_V.md` | Plan of the vision transformer runs. The original was published before any of their results were known |
+| `PLAN_STAGE_W.md` | Plan for two independent datasets, F and S. Published before any network was trained on them |
 | `PLAN_PAIR_REVIEW.md` | Plan of a review of image pairs by eye. The review failed its own test and is not used (see [Analysis plans](#analysis-plans)) |
 | `PLAN_LABEL_CHECK.md` | Plan of the label check of 123 images, written after all training results were known |
 | `label_check_list.csv`, `label_check_key.csv` | Label check: list of the images, and key with group and label |
@@ -146,6 +148,7 @@ The only reliable check is to train again without the relatives and to score the
 | `stage_cd/scored_cd.csv` | Main experiment: scored images with group (`T`, `X`, `without`), weight and type of evidence |
 | `stage_f/` | Pairs compared with SSCD |
 | `stage_h/split_h.npz`, `scored_h.csv` | The same for the supplied folders, and the validation images of the 45-epoch runs |
+| `stage_w/` | Datasets F and S: image list, compared pairs, hash matches, splits (`F__00__test`, `F__00__1`, `F__00__2`, …) and scored images |
 
 ### `2_kaggle/`: notebooks and code
 
@@ -172,6 +175,8 @@ The only reliable check is to train again without the relatives and to score the
 | `dg37_stage_F_data.py`, `dg37_stage_F.py` | Pair list and similarity with SSCD |
 | `dg37_stage_G.py`, `dg37_stage_H_split.py`, `dg37_stage_H.py` | The runs added later |
 | `dg37_stage_V.py`, `analysis_stage_V.py` | Vision transformer: training with the functions of the main experiment, and the planned analysis, written before the runs |
+| `dg37_stage_W_data.py`, `dg37_stage_W_hash.py`, `dg37_stage_W_merge.py`, `dg37_stage_W_split.py` | Datasets F and S: detector, hash matches, joining of the sessions, splits |
+| `dg37_stage_W.py`, `dg37_stage_W_run.py`, `analysis_stage_W.py`, `check_stage_W.py` | Datasets F and S: training, planned analysis (written before the runs) and an independent check of it |
 | `choose_label_check.py`, `label_check_page.html`, `analysis_label_check.py` | Label check: choice of the images, viewing page without photographs, planned analysis |
 | `nb3.py` … `nb12.py` | Cells of the notebooks as plain Python |
 | `dg37_stage1_analysis.py`, `analysis_stage_*.py` | Planned analyses, with bootstrap intervals |
@@ -211,6 +216,8 @@ Download the datasets from Kaggle. They are not redistributed here.
 | A | `sriramr/fruits-fresh-and-rotten-for-classification` | 27,198 | 13,599 | unknown |
 | B | `swoyam2609/fresh-and-stale-classification` | 30,357 | 23,070 | CDLA-Permissive 1.0 |
 | C | `muhriddinmuxiddinov/fruits-and-vegetables-dataset` | 12,000 | 11,768 | CC0 |
+| F | `shashwatwork/fruitnet-indian-fruits-dataset-with-quality`, folders of good and of bad quality | 18,452 | 18,452 | CC BY 4.0 (original: Mendeley Data b6fftwbr2v) |
+| S | `narayanibokde/augmented-dataset-for-fruits-rottenfresh` | 12,335 | 12,335 | CC BY 4.0 (original: Mendeley Data bdd69gyhv8) |
 
 ## Reproduce the numbers without a GPU
 

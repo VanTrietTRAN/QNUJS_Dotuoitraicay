@@ -4,4 +4,4 @@ The files in `1_data/` and `3_results/`, the charts in `4_figures/` and the figu
 
 Copyright (c) 2026 Tran Van Triet, Nguyen Ngoc Anh, Huynh Phuong Linh, Huynh Huu Hung
 
-The photographs in the three Kaggle datasets are not part of this repository and are not covered. The file paths and hashes only refer to them.
+The photographs in the five Kaggle datasets are not part of this repository and are not covered. The file paths and hashes only refer to them.
