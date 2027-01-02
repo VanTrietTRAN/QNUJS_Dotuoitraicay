@@ -1,0 +1,834 @@
+{
+ "hashes": [
+  "7d69baf466c68253",
+  "09b8286e6e1d8a07",
+  "8fa1e42507a69e6a"
+ ],
+ "runs": 80,
+ "F": {
+  "splits": 10,
+  "classes_scored": 12,
+  "ratio_test_train": 0.3016,
+  "r18": {
+   "before": 99.748,
+   "without": 99.646,
+   "d": 99.811,
+   "r": 99.369,
+   "after_all": 99.369,
+   "drop_all": {
+    "value": [
+     0.379,
+     0.201,
+     0.597
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.379,
+     0.093,
+     0.665
+    ],
+    "splits_above_0": 10
+   },
+   "gain": {
+    "value": [
+     0.102,
+     0.015,
+     0.234
+    ],
+    "p": 0.016,
+    "t_corrected": [
+     0.102,
+     -0.021,
+     0.225
+    ],
+    "splits_above_0": 7
+   },
+   "error_all": {
+    "value": [
+     0.277,
+     0.061,
+     0.513
+    ],
+    "p": 0.0142,
+    "t_corrected": [
+     0.277,
+     -0.027,
+     0.581
+    ],
+    "splits_above_0": 9
+   },
+   "w_all": 62.67,
+   "d_hash": 99.847,
+   "after_hash": 99.439,
+   "drop_hash": {
+    "value": [
+     0.309,
+     0.16,
+     0.488
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.309,
+     0.07,
+     0.547
+    ],
+    "splits_above_0": 10
+   },
+   "error_hash": {
+    "value": [
+     0.207,
+     0.012,
+     0.41
+    ],
+    "p": 0.0386,
+    "t_corrected": [
+     0.207,
+     -0.053,
+     0.467
+    ],
+    "splits_above_0": 9
+   },
+   "w_hash": 57.973,
+   "r_hash": 99.368,
+   "gain_left_hash": 0.071,
+   "f1_with": 99.656,
+   "f1_without": 99.526,
+   "f1_gain": {
+    "value": [
+     0.13,
+     0.021,
+     0.298
+    ],
+    "p": 0.0146,
+    "t_corrected": [
+     0.13,
+     -0.028,
+     0.289
+    ],
+    "splits_above_0": 7
+   },
+   "errors_with": 3.5,
+   "errors_without": 25.1,
+   "control_1_minus_2": {
+    "value": [
+     -0.102,
+     -0.35,
+     0.126
+    ],
+    "p": 0.366,
+    "t_corrected": [
+     -0.102,
+     -0.344,
+     0.14
+    ],
+    "splits_above_0": 1
+   },
+   "errors_removed_percent": [
+    86.076,
+    30.327,
+    100.0
+   ],
+   "factor_all": 3.72,
+   "factor_hash": 3.03
+  },
+  "cnx": {
+   "before": 99.849,
+   "without": 99.756,
+   "d": 99.851,
+   "r": 99.597,
+   "after_all": 99.597,
+   "drop_all": {
+    "value": [
+     0.253,
+     0.13,
+     0.411
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.253,
+     0.1,
+     0.405
+    ],
+    "splits_above_0": 10
+   },
+   "gain": {
+    "value": [
+     0.093,
+     0.013,
+     0.219
+    ],
+    "p": 0.0242,
+    "t_corrected": [
+     0.093,
+     -0.043,
+     0.23
+    ],
+    "splits_above_0": 7
+   },
+   "error_all": {
+    "value": [
+     0.159,
+     -0.02,
+     0.342
+    ],
+    "p": 0.075,
+    "t_corrected": [
+     0.159,
+     -0.056,
+     0.375
+    ],
+    "splits_above_0": 9
+   },
+   "w_all": 62.67,
+   "d_hash": 99.863,
+   "after_hash": 99.642,
+   "drop_hash": {
+    "value": [
+     0.207,
+     0.107,
+     0.336
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.207,
+     0.084,
+     0.331
+    ],
+    "splits_above_0": 10
+   },
+   "error_hash": {
+    "value": [
+     0.114,
+     -0.051,
+     0.271
+    ],
+    "p": 0.1536,
+    "t_corrected": [
+     0.114,
+     -0.081,
+     0.309
+    ],
+    "splits_above_0": 7
+   },
+   "w_hash": 57.973,
+   "r_hash": 99.607,
+   "gain_left_hash": 0.035,
+   "f1_with": 99.806,
+   "f1_without": 99.682,
+   "f1_gain": {
+    "value": [
+     0.124,
+     0.015,
+     0.294
+    ],
+    "p": 0.0242,
+    "t_corrected": [
+     0.124,
+     -0.059,
+     0.307
+    ],
+    "splits_above_0": 7
+   },
+   "errors_with": 0.0,
+   "errors_without": 19.9,
+   "control_1_minus_2": {
+    "value": [
+     0.051,
+     -0.149,
+     0.264
+    ],
+    "p": 0.6059,
+    "t_corrected": [
+     0.051,
+     -0.232,
+     0.334
+    ],
+    "splits_above_0": 4
+   },
+   "errors_removed_percent": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "factor_all": 2.72,
+   "factor_hash": 2.23
+  },
+  "mean": {
+   "before": 99.799,
+   "without": 99.701,
+   "d": 99.831,
+   "r": 99.483,
+   "after_all": 99.483,
+   "drop_all": {
+    "value": [
+     0.316,
+     0.181,
+     0.48
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.316,
+     0.129,
+     0.502
+    ],
+    "splits_above_0": 10
+   },
+   "gain": {
+    "value": [
+     0.098,
+     0.025,
+     0.208
+    ],
+    "p": 0.004,
+    "t_corrected": [
+     0.098,
+     0.001,
+     0.194
+    ],
+    "splits_above_0": 9
+   },
+   "error_all": {
+    "value": [
+     0.218,
+     0.04,
+     0.406
+    ],
+    "p": 0.0168,
+    "t_corrected": [
+     0.218,
+     -0.008,
+     0.445
+    ],
+    "splits_above_0": 10
+   },
+   "w_all": 62.67,
+   "d_hash": 99.855,
+   "after_hash": 99.541,
+   "drop_hash": {
+    "value": [
+     0.258,
+     0.146,
+     0.394
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.258,
+     0.103,
+     0.413
+    ],
+    "splits_above_0": 10
+   },
+   "error_hash": {
+    "value": [
+     0.16,
+     -0.0,
+     0.322
+    ],
+    "p": 0.0504,
+    "t_corrected": [
+     0.16,
+     -0.037,
+     0.358
+    ],
+    "splits_above_0": 10
+   },
+   "w_hash": 57.973,
+   "r_hash": 99.488,
+   "gain_left_hash": 0.053,
+   "f1_with": 99.731,
+   "f1_without": 99.604,
+   "f1_gain": {
+    "value": [
+     0.127,
+     0.033,
+     0.269
+    ],
+    "p": 0.003,
+    "t_corrected": [
+     0.127,
+     0.001,
+     0.253
+    ],
+    "splits_above_0": 9
+   },
+   "errors_with": 1.8,
+   "errors_without": 22.5,
+   "control_1_minus_2": {
+    "value": [
+     -0.025,
+     -0.183,
+     0.135
+    ],
+    "p": 0.7285,
+    "t_corrected": [
+     -0.025,
+     -0.244,
+     0.193
+    ],
+    "splits_above_0": 2
+   },
+   "errors_removed_percent": [
+    92.229,
+    57.963,
+    100.0
+   ],
+   "factor_all": 3.22,
+   "factor_hash": 2.63
+  },
+  "drawn_by_series": {
+   "series": 194,
+   "r18": {
+    "drop_all": [
+     0.379,
+     0.141,
+     0.759
+    ],
+    "gain": [
+     0.102,
+     0.007,
+     0.267
+    ],
+    "error_all": [
+     0.277,
+     0.008,
+     0.667
+    ]
+   },
+   "cnx": {
+    "drop_all": [
+     0.253,
+     0.076,
+     0.56
+    ],
+    "gain": [
+     0.093,
+     0.0,
+     0.256
+    ],
+    "error_all": [
+     0.159,
+     -0.084,
+     0.489
+    ]
+   },
+   "mean": {
+    "drop_all": [
+     0.316,
+     0.121,
+     0.644
+    ],
+    "gain": [
+     0.098,
+     0.014,
+     0.247
+    ],
+    "error_all": [
+     0.218,
+     -0.02,
+     0.561
+    ]
+   }
+  },
+  "scored": {
+   "T": {
+    "min": 432,
+    "max": 447
+   },
+   "X": {
+    "min": 432,
+    "max": 447
+   },
+   "without": {
+    "min": 764,
+    "max": 820
+   }
+  },
+  "related_with_hash_match_percent": 92.6
+ },
+ "S": {
+  "splits": 10,
+  "classes_scored": 16,
+  "ratio_test_train": 0.3085,
+  "r18": {
+   "before": 99.944,
+   "without": 99.209,
+   "d": 99.203,
+   "r": 100.0,
+   "after_all": 100.0,
+   "drop_all": {
+    "value": [
+     -0.056,
+     -0.163,
+     0.0
+    ],
+    "p": 0.128,
+    "t_corrected": [
+     -0.056,
+     -0.17,
+     0.058
+    ],
+    "splits_above_0": 0
+   },
+   "gain": {
+    "value": [
+     0.734,
+     0.394,
+     1.139
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.734,
+     0.207,
+     1.262
+    ],
+    "splits_above_0": 10
+   },
+   "error_all": {
+    "value": [
+     -0.791,
+     -1.201,
+     -0.453
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     -0.791,
+     -1.278,
+     -0.303
+    ],
+    "splits_above_0": 0
+   },
+   "w_all": 99.182,
+   "d_hash": 99.281,
+   "after_hash": 99.921,
+   "drop_hash": {
+    "value": [
+     0.023,
+     0.0,
+     0.068
+    ],
+    "p": 0.1284,
+    "t_corrected": [
+     0.023,
+     -0.024,
+     0.07
+    ],
+    "splits_above_0": 4
+   },
+   "error_hash": {
+    "value": [
+     -0.711,
+     -1.116,
+     -0.365
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     -0.711,
+     -1.26,
+     -0.162
+    ],
+    "splits_above_0": 0
+   },
+   "w_hash": 27.679,
+   "r_hash": 99.181,
+   "gain_left_hash": 0.739,
+   "f1_with": 99.944,
+   "f1_without": 99.191,
+   "f1_gain": {
+    "value": [
+     0.753,
+     0.405,
+     1.178
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.753,
+     0.244,
+     1.261
+    ],
+    "splits_above_0": 10
+   },
+   "errors_with": 9.1,
+   "errors_without": 127.7,
+   "control_1_minus_2": {
+    "value": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "t_corrected": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "splits_above_0": 0
+   },
+   "errors_removed_percent": [
+    92.887,
+    78.366,
+    100.0
+   ],
+   "factor_all": -0.08,
+   "factor_hash": 0.03
+  },
+  "cnx": {
+   "before": 99.997,
+   "without": 99.705,
+   "d": 99.705,
+   "r": 99.167,
+   "after_all": 99.167,
+   "drop_all": {
+    "value": [
+     0.83,
+     0.0,
+     4.987
+    ],
+    "p": 1.0,
+    "t_corrected": [
+     0.83,
+     -2.966,
+     4.626
+    ],
+    "splits_above_0": 1
+   },
+   "gain": {
+    "value": [
+     0.292,
+     0.092,
+     0.578
+    ],
+    "p": 0.0006,
+    "t_corrected": [
+     0.292,
+     -0.013,
+     0.597
+    ],
+    "splits_above_0": 10
+   },
+   "error_all": {
+    "value": [
+     0.538,
+     -0.553,
+     4.715
+    ],
+    "p": 0.8219,
+    "t_corrected": [
+     0.538,
+     -3.368,
+     4.444
+    ],
+    "splits_above_0": 1
+   },
+   "w_all": 99.182,
+   "d_hash": 99.796,
+   "after_hash": 99.996,
+   "drop_hash": {
+    "value": [
+     0.001,
+     0.0,
+     0.007
+    ],
+    "p": 1.0,
+    "t_corrected": [
+     0.001,
+     -0.004,
+     0.006
+    ],
+    "splits_above_0": 1
+   },
+   "error_hash": {
+    "value": [
+     -0.291,
+     -0.577,
+     -0.087
+    ],
+    "p": 0.0006,
+    "t_corrected": [
+     -0.291,
+     -0.598,
+     0.016
+    ],
+    "splits_above_0": 0
+   },
+   "w_hash": 27.679,
+   "r_hash": 99.67,
+   "gain_left_hash": 0.326,
+   "f1_with": 99.997,
+   "f1_without": 99.684,
+   "f1_gain": {
+    "value": [
+     0.313,
+     0.094,
+     0.631
+    ],
+    "p": 0.0006,
+    "t_corrected": [
+     0.313,
+     0.016,
+     0.61
+    ],
+    "splits_above_0": 10
+   },
+   "errors_with": 0.0,
+   "errors_without": 47.2,
+   "control_1_minus_2": {
+    "value": [
+     -1.667,
+     -10.0,
+     0.0
+    ],
+    "p": 1.0,
+    "t_corrected": [
+     -1.667,
+     -9.287,
+     5.953
+    ],
+    "splits_above_0": 0
+   },
+   "errors_removed_percent": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "factor_all": 2.84,
+   "factor_hash": 0.0
+  },
+  "mean": {
+   "before": 99.97,
+   "without": 99.457,
+   "d": 99.454,
+   "r": 99.583,
+   "after_all": 99.583,
+   "drop_all": {
+    "value": [
+     0.387,
+     -0.075,
+     2.468
+    ],
+    "p": 0.8961,
+    "t_corrected": [
+     0.387,
+     -1.526,
+     2.3
+    ],
+    "splits_above_0": 1
+   },
+   "gain": {
+    "value": [
+     0.513,
+     0.269,
+     0.825
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.513,
+     0.141,
+     0.885
+    ],
+    "splits_above_0": 10
+   },
+   "error_all": {
+    "value": [
+     -0.126,
+     -0.829,
+     1.964
+    ],
+    "p": 0.5963,
+    "t_corrected": [
+     -0.126,
+     -2.182,
+     1.929
+    ],
+    "splits_above_0": 1
+   },
+   "w_all": 99.182,
+   "d_hash": 99.539,
+   "after_hash": 99.958,
+   "drop_hash": {
+    "value": [
+     0.012,
+     0.0,
+     0.034
+    ],
+    "p": 0.0688,
+    "t_corrected": [
+     0.012,
+     -0.011,
+     0.035
+    ],
+    "splits_above_0": 5
+   },
+   "error_hash": {
+    "value": [
+     -0.501,
+     -0.811,
+     -0.256
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     -0.501,
+     -0.881,
+     -0.121
+    ],
+    "splits_above_0": 0
+   },
+   "w_hash": 27.679,
+   "r_hash": 99.426,
+   "gain_left_hash": 0.532,
+   "f1_with": 99.971,
+   "f1_without": 99.438,
+   "f1_gain": {
+    "value": [
+     0.533,
+     0.274,
+     0.87
+    ],
+    "p": 0.0002,
+    "t_corrected": [
+     0.533,
+     0.176,
+     0.89
+    ],
+    "splits_above_0": 10
+   },
+   "errors_with": 4.5,
+   "errors_without": 87.5,
+   "control_1_minus_2": {
+    "value": [
+     -0.833,
+     -5.0,
+     0.0
+    ],
+    "p": 1.0,
+    "t_corrected": [
+     -0.833,
+     -4.643,
+     2.977
+    ],
+    "splits_above_0": 0
+   },
+   "errors_removed_percent": [
+    94.807,
+    84.512,
+    100.0
+   ],
+   "factor_all": 0.75,
+   "factor_hash": 0.02
+  },
+  "scored": {
+   "T": {
+    "min": 521,
+    "max": 535
+   },
+   "X": {
+    "min": 520,
+    "max": 535
+   },
+   "without": {
+    "min": 6,
+    "max": 20
+   }
+  },
+  "related_with_hash_match_percent": 27.9
+ }
+}

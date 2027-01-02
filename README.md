@@ -11,7 +11,8 @@ Public image collections of fresh and rotten fruit and vegetables reuse one anot
 
 1. find such *relatives* in three public Kaggle datasets,
 2. measure how much they raise the test score, on fixed test images and with matched training sets,
-3. check whether deleting the related images from the test set, a common shortcut, measures the same thing. It does not.
+3. check whether deleting the related images from the test set, a common shortcut, measures the same thing. It does not,
+4. repeat steps 2 and 3 on two further datasets that share no image with the first three.
 
 **There are no photographs in this repository.** Images are identified by their SHA-256 hash and by their path inside the Kaggle datasets.
 
@@ -52,6 +53,8 @@ Dataset B contains **all** 13,599 distinct images of dataset A. In the test fold
 | Vision transformer (DeiT-S/16) trained in full, 24 classes, five of the ten splits | 1.51 | 1.07 to 2.02 |
 | Supplied folders of dataset A (single split) | 1.19 | 0.75 to 1.70 |
 | Supplied folders of dataset B (single split) | 5.63 | 4.81 to 6.55 |
+| Independent dataset F (12 classes), mean of ResNet18 and ConvNeXt-Tiny | 0.13 | 0.03 to 0.27 |
+| Independent dataset S (16 classes), mean of ResNet18 and ConvNeXt-Tiny | 0.53 | 0.27 to 0.87 |
 
 With 24 classes, relatives removed 85% to 95% of the errors of four networks on the affected images. **Do not compare the rows directly.** They differ in classes, images and share of affected images.
 
@@ -97,6 +100,19 @@ For accuracy, the error of the shortcut can be written down. Let *w* be the weig
 
 The only reliable check is to train again without the relatives and to score the same test images.
 
+### 4. The same on two independent datasets
+
+The plan, the splits and the code were published in this repository (commit `86a2af9`, 1 January 2027, 20:19 UTC+7) before any network was trained on datasets F and S. All 80 runs were made. Accuracy in points, mean of ResNet18 and ConvNeXt-Tiny over ten splits, 95% intervals:
+
+| Dataset | Deleted images | Drop after deletion | Gain by retraining | Drop − gain | Corrected *t* interval |
+|---|---|---|---|---|---|
+| F | all related images | 0.32 (0.18 to 0.48) | 0.10 (0.03 to 0.21) | **0.22** (0.04 to 0.41) | −0.01 to 0.45 |
+| S | images with a hash match | 0.01 (0.00 to 0.03) | 0.51 (0.27 to 0.82) | **−0.50** (−0.81 to −0.26) | −0.88 to −0.12 |
+
+Deletion misjudged the gain on both, in the direction that the plan expected: too large on F, almost nothing on S.
+
+**How sure is this?** On S the result is clear. On F it is **not certain**: the corrected *t* interval includes zero, and so does the interval that resamples whole series of photographs instead of clusters (−0.02 to 0.56). Scores on both datasets are close to the ceiling (99.4% to 100%), and the gains rest on few images: without relatives, 29 of 17,526 predictions for related images were wrong on F (20 different images) and 115 of 21,110 on S (84 images); with relatives 2 and 6. Most images of F, control images included, have a photograph of the same class taken within ten seconds in training, so F shows the effect of near copies only.
+
 ## How the effect is measured
 
 ![Design of the main experiment](4_figures/design.png)
@@ -111,7 +127,7 @@ The only reliable check is to train again without the relatives and to score the
 | Runs added later, first group | `stage_G` | 100 | Ordinary splits, MobileNetV2, second seed |
 | Runs added later, last group | `stage_H` | 80 | Supplied folders of A and B; 45 epochs |
 | Vision transformer | `stage_V` | 10 | DeiT-S/16 trained in full with 24 classes on the training sets of the main experiment, splits 0 to 4 |
-| Independent datasets | `stage_W` | 80 | **Planned, results not yet available.** The main experiment repeated on two datasets that share no image with A, B and C. Plan, splits and code were published before the first run |
+| Independent datasets | `stage_W` | 80 | The main experiment repeated on F and S, two datasets that share no image with A, B and C. Plan, splits and code were published before the first run |
 
 ## Folder guide
 
@@ -176,7 +192,7 @@ The only reliable check is to train again without the relatives and to score the
 | `dg37_stage_G.py`, `dg37_stage_H_split.py`, `dg37_stage_H.py` | The runs added later |
 | `dg37_stage_V.py`, `analysis_stage_V.py` | Vision transformer: training with the functions of the main experiment, and the planned analysis, written before the runs |
 | `dg37_stage_W_data.py`, `dg37_stage_W_hash.py`, `dg37_stage_W_merge.py`, `dg37_stage_W_split.py` | Datasets F and S: detector, hash matches, joining of the sessions, splits |
-| `dg37_stage_W.py`, `dg37_stage_W_run.py`, `analysis_stage_W.py`, `check_stage_W.py` | Datasets F and S: training, planned analysis (written before the runs) and an independent check of it |
+| `dg37_stage_W.py`, `dg37_stage_W_run.py`, `analysis_stage_W.py`, `check_stage_W.py`, `count_errors_stage_W.py` | Datasets F and S: training, planned analysis (written before the runs), an independent check of it, and the number of misclassified images (exploratory) |
 | `choose_label_check.py`, `label_check_page.html`, `analysis_label_check.py` | Label check: choice of the images, viewing page without photographs, planned analysis |
 | `nb3.py` … `nb12.py` | Cells of the notebooks as plain Python |
 | `dg37_stage1_analysis.py`, `analysis_stage_*.py` | Planned analyses, with bootstrap intervals |
@@ -192,7 +208,7 @@ The only reliable check is to train again without the relatives and to score the
 | `notebook_3/images.csv` | **The central table:** one row for each of the 33,981 distinct images |
 | `notebook_3/split.npz`, `scored.csv`, `pair_near_duplicate.csv.gz` | Splits, scored images and hash links of the hash experiment |
 | `notebook_4/` | Predictions, losses and settings of 190 runs; `results_stage1.json` |
-| `stage_cd/`, `stage_G/`, `stage_H/`, `stage_V/` | The same for the later runs, one folder for each run |
+| `stage_cd/`, `stage_G/`, `stage_H/`, `stage_V/`, `stage_W/` | The same for the later runs, one folder for each run |
 | `stage_E/`, `stage_F/` | Scores of the second detector and of SSCD |
 | `label_check/` | Answers of the two viewers (`person_1`, `person_2`) and the result of the label check |
 | `numbers_*.json` | Further numbers used in the paper |
@@ -246,6 +262,10 @@ python -B analysis_stage_V.py         # vision transformer, about 1 min
 python -B further_checks_v16.py          # kinds of produce, what drives the drop after deletion, sources of the images, 45 against 15 epochs
 python -B further_checks_v17.py          # deletion against gain from the same pairs of models, several minutes
 python -B further_checks_v18.py          # the same with proven copies and without doubtful control images, unchecked labels, bitter gourd, several minutes
+W=../../1_data/stage_w; R=../../3_results/stage_W
+python -B analysis_stage_W.py $W $W $R $W $R/results_stage_W.json          # datasets F and S, under 1 min
+python -B check_stage_W.py $W $W $R $W $R/results_stage_W.json             # the same numbers by a separate program
+python -B count_errors_stage_W.py $W $W $R $W $R/error_counts_stage_W.json
 cd ../..
 python -B check_package.py after            # prints the largest difference between stored and new numbers (0.0, or up to 0.001 from rounding)
 python -B 4_figures/draw_figures.py          # draws the charts of this README
@@ -269,9 +289,10 @@ Each analysis script overwrites its own JSON file in `3_results/`. On some machi
 | Deletion against gain from the same pairs of models (Table 6, Figure 4), share of errors removed, images missed by one to four models (Section 3.2) | `numbers_further_checks_v17.json` | `further_checks_v17.py` |
 | Bitter gourd (Section 2.3), gain if unchecked labels were wrong as well (Section 3.2), deletion with proven copies and without control images that have an SSCD match (Section 3.5) | `numbers_further_checks_v18.json` | `further_checks_v18.py` |
 | Deletion with ordinary models (Section 3.5) | `numbers_further_checks_v13.json` | `further_checks_v13.py` |
-| Gain by SSCD similarity (Section 3.2), folders of B by type of copy (not in the paper), check against published labels (Section 3.7) | `numbers_further_checks_v14.json` | `further_checks_v14.py` |
+| Gain by SSCD similarity (Section 3.2), folders of B by type of copy (not in the paper), check against published labels (Section 3.8) | `numbers_further_checks_v14.json` | `further_checks_v14.py` |
 | Deletion if more labels were wrong (Section 3.5) | `../5_addendum/label_effects_on_deletion.txt` | `label_effects_on_deletion.py` |
-| Detectors (Table 7) | `stage_E/*.json`, `stage_F/results_stage_F.json` | `analysis_stage_E.py`, `analysis_stage_F.py` |
+| Datasets F and S (Table 7, Section 3.6) | `stage_W/results_stage_W.json`, `stage_W/error_counts_stage_W.json` | `analysis_stage_W.py`, `check_stage_W.py`, `count_errors_stage_W.py` |
+| Detectors (Table 8) | `stage_E/*.json`, `stage_F/results_stage_F.json` | `analysis_stage_E.py`, `analysis_stage_F.py` |
 
 ## Train again
 
@@ -348,14 +369,14 @@ Values such as `[1.72, 1.35, 2.18]` are estimate, lower and upper limit of the 9
 - Labels come from folder names. Only 123 were checked by eye, by two viewers, one of them an author. When the labels judged wrong were corrected for scoring, the gain with 24 classes fell from 1.72 to 1.42 points. Another 588 images, missed by one to three models, were not checked. If wrong labels were as frequent among them as among the 83 checked images that all models missed, the gain would be about 0.9 points, and about 0.4 if the unclear images were counted as wrong as well. These two values are estimates, not measurements.
 - Okra contributes about a third of the gain with 24 classes. Without it the gain is 1.15 points. It is a small and hard kind, and none of its scored images has a relative proven by a file name.
 - The vision transformer is small, was pretrained on ImageNet-1K only and covers five splits. No large network and no network pretrained on more data was trained in full.
-- The three datasets share many images. No independently collected test set was used.
+- Datasets A, B and C share many images. F and S share none with them, but they were tested with two networks and one recipe only, and no model of one dataset was tested on photographs of another.
 - The value for dataset B rests on a single split. There 64% of the scored images have an identical file in training; on the random splits identical files were removed first.
 - With 24 classes only 22 are scored, because all images of bitter gourd belong to clusters that are too large: by file name, its 684 images are versions of only 25 photographs.
 - No published model was run again, so nothing here says how far a published score is inflated.
 
 ## Analysis plans
 
-Each step had a written plan. Its hash is stored in the `metrics.json` of every run (`plan_hash`), and the analysis scripts refuse results with another hash. Except for the last one, the plans were **not** published before the runs, and later plans were written when earlier results were known. The plan of the vision transformer runs (`PLAN_STAGE_V.md`) was made public before any of their results were known: on 29 December 2026 at 12:43 (UTC+7), commit `92af557` of the first version of this repository, `NNA11111111/DG37_Dotuoitraicay`. The plans here are full translations and contain the working notes of the originals.
+Each step had a written plan. Its hash is stored in the `metrics.json` of every run (`plan_hash`), and the analysis scripts refuse results with another hash. Except for the last two, the plans were **not** published before the runs, and later plans were written when earlier results were known. The plan of the vision transformer runs (`PLAN_STAGE_V.md`) was made public before any of their results were known: on 29 December 2026 at 12:43 (UTC+7), commit `92af557` of the first version of this repository, `NNA11111111/DG37_Dotuoitraicay`. The plan for datasets F and S (`PLAN_STAGE_W.md`) was published here on 1 January 2027 at 20:19 (UTC+7), commit `86a2af9`, before the first run on 2 January 2027. The plans here are full translations and contain the working notes of the originals.
 
 **The paper departs from the plans in its main result.** The plans of the main experiment, of the check with SSCD and of the two groups of runs added later state that the value of the hash experiment, 0.64 points, remains the main result. The paper uses the main experiment, 1.72 points, as its main measurement instead, because its links are better founded and every related image is scored both with and without its relatives. This was decided after both results were known. Both values are reported.
 

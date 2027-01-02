@@ -1,0 +1,24 @@
+{
+ "F": {
+  "predictions": 17526,
+  "wrong_without_relatives": 29,
+  "different_images": 20,
+  "different_clusters": 14,
+  "wrong_with_relatives": 2,
+  "wrong_without_by_network": {
+   "cnx": 13,
+   "r18": 16
+  }
+ },
+ "S": {
+  "predictions": 21110,
+  "wrong_without_relatives": 115,
+  "different_images": 84,
+  "different_clusters": 48,
+  "wrong_with_relatives": 6,
+  "wrong_without_by_network": {
+   "cnx": 31,
+   "r18": 84
+  }
+ }
+}
